@@ -254,6 +254,20 @@ describe("エラーと対象外", () => {
   });
 });
 
+describe("見出しの配列は呼び出し側から共有されない", () => {
+  it.each([
+    ["single", 1, ["1", "2", "3", "4"]],
+    ["combo", 2, ["ア", "イ", "ウ", "エ"]],
+    ["count", 1, ["ア", "イ", "ウ", "エ"]],
+  ] as const)("%s: statementLabels を書き換えても、次の変換結果に影響しない", (format, n, expected) => {
+    const first = buildExamQuestion(fake("q1", n), DATE, format);
+    first.statementLabels.reverse();
+    first.statementLabels.push("x");
+    const second = buildExamQuestion(fake("q1", n), DATE, format);
+    expect(second.statementLabels).toEqual(expected);
+  });
+});
+
 describe("jstDateKey", () => {
   it("UTC の日付ではなく JST の日付を返す", () => {
     expect(jstDateKey(new Date("2026-11-28T15:00:00Z"))).toBe("2026-11-29");

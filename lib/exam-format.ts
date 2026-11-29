@@ -191,7 +191,7 @@ function buildSingle(q: Question & { choices: NonNullable<Question["choices"]> }
     format: "single",
     ask,
     stem: stemOf(q, ask === "correct" ? "正しいものはどれか。" : "誤っているものはどれか。"),
-    statementLabels: NUMBER_LABELS,
+    statementLabels: [...NUMBER_LABELS],
     options: NUMBER_LABELS.map((label, i) => ({ label, choiceIndices: [i] })),
     answerIndex: answer,
   };
@@ -222,7 +222,7 @@ function buildCombo(q: Question & { choices: NonNullable<Question["choices"]> })
       q,
       ask === "correct" ? "正しいものの組合せはどれか。" : "誤っているものの組合せはどれか。",
     ),
-    statementLabels: KANA_LABELS,
+    statementLabels: [...KANA_LABELS],
     options: chosen.map((p) => ({
       label: `${KANA_LABELS[p[0]]}・${KANA_LABELS[p[1]]}`,
       choiceIndices: [p[0], p[1]],
@@ -242,7 +242,7 @@ function buildCount(q: Question & { choices: NonNullable<Question["choices"]> })
     format: "count",
     ask: "correct",
     stem: stemOf(q, "正しいものはいくつあるか。"),
-    statementLabels: KANA_LABELS,
+    statementLabels: [...KANA_LABELS],
     options: words.map((label, i) => ({ label, choiceIndices: [], count: counts[i] })),
     answerIndex: counts.indexOf(n),
   };
