@@ -63,7 +63,14 @@ export function BackupPanel({
       const latestFavorites = exportFavorites
         ? await storage.getFavorites()
         : undefined;
-      const json = serializeBackup(latestAttempts, new Date(), latestFavorites);
+      // 本試験形式の問題単位の記録も、肢の記録と一緒に書き出す(復元で両方を戻す)
+      const latestQuestionAttempts = await storage.getQuestionAttempts();
+      const json = serializeBackup(
+        latestAttempts,
+        new Date(),
+        latestFavorites,
+        latestQuestionAttempts,
+      );
       const blob = new Blob([json], { type: "application/json" });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
@@ -112,9 +119,10 @@ export function BackupPanel({
     if (!ok) return;
 
     // 2. 置換。保存が失敗したのに「復元しました」と誤表示しないよう、
-    //    replaceAttempts の例外(容量超過・プライベートモード等)を捕まえる
+    //    replaceHistory の例外(容量超過・プライベートモード等)を捕まえる。
+    //    肢の記録と問題単位の記録は、まとめて置き換える(片方だけ戻った状態を残さない)
     try {
-      await storage.replaceAttempts(restored.attempts);
+      await storage.replaceHistory(restored.attempts, restored.questionAttempts);
     } catch {
       setMsg({
         kind: "error",

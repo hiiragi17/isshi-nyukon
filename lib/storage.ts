@@ -8,7 +8,7 @@
  * アプリ側は `StorageAdapter` だけを見る。localStorage → Neon の移行は
  * このファイルの Adapter 差し替えのみで完了する(design-v1.md 3.2)。
  */
-import type { Attempt } from "@/types";
+import type { Attempt, QuestionAttempt } from "@/types";
 import { toggleFavorite, toggleFavoriteGroup } from "@/lib/favorites";
 
 /**
@@ -32,6 +32,25 @@ export interface StorageAdapter {
    * 「保存経路は Adapter だけ」の原則を保つために置く。
    */
   replaceAttempts(attempts: Attempt[]): Promise<void>;
+  /**
+   * 本試験形式の問題単位の記録(`QuestionAttempt`)を全件、記録順で返す。
+   * 肢の `Attempt` と同じく、版番号が合わない記録も含めて返す(絞るのは
+   * `lib/attempts.ts` の `loadQuestionAttempts` / `currentQuestionAttempts`)。
+   */
+  getQuestionAttempts(): Promise<QuestionAttempt[]>;
+  /** 問題単位の記録を1件、末尾に追記する(既存は上書きしない) */
+  saveQuestionAttempt(qa: QuestionAttempt): Promise<void>;
+  /**
+   * 肢の記録と問題単位の記録を、**まとめて**丸ごと置き換える(控えからの復元で使う)。
+   * 片方だけが書き換わった状態を残さない: 後から書く側が失敗したら、先に書いた側を
+   * 元に戻したうえで reject する。
+   * `questionAttempts` が null のときは、問題単位の記録に触れない(控えに含まれない
+   * 旧形式の控えの復元。お気に入りと同じ扱い)。
+   */
+  replaceHistory(
+    attempts: Attempt[],
+    questionAttempts: QuestionAttempt[] | null,
+  ): Promise<void>;
   /** お気に入り登録した肢(itemKey)を全件返す */
   getFavorites(): Promise<string[]>;
   /** お気に入り(itemKey の集合)を丸ごと置き換える */
@@ -67,6 +86,12 @@ export const STORAGE_KEY = "isshi-nyukon:attempts:v2";
  * 引き継がずに空から始める)。
  */
 const FAVORITES_STORAGE_KEY = "isshi-nyukon:favorites:v2";
+/**
+ * 本試験形式の問題単位の記録(`QuestionAttempt`)の保存キー。肢の成績とは別キーで
+ * 持つ(新設なので v1。肢の成績のキーは変えない=今の成績は消えない)。
+ */
+export const QUESTION_ATTEMPTS_STORAGE_KEY =
+  "isshi-nyukon:question-attempts:v1";
 
 /**
  * 肢(item)を一意に指す文字列キー。
@@ -128,13 +153,16 @@ export function latestByItem(attempts: Attempt[]): Map<string, Attempt> {
 export class LocalStorageAdapter implements StorageAdapter {
   private readonly key: string;
   private readonly favoritesKey: string;
+  private readonly questionAttemptsKey: string;
 
   constructor(
     key: string = STORAGE_KEY,
     favoritesKey: string = FAVORITES_STORAGE_KEY,
+    questionAttemptsKey: string = QUESTION_ATTEMPTS_STORAGE_KEY,
   ) {
     this.key = key;
     this.favoritesKey = favoritesKey;
+    this.questionAttemptsKey = questionAttemptsKey;
   }
 
   /** localStorage が使える環境か(SSR / 無効化ブラウザを弾く) */
@@ -187,6 +215,59 @@ export class LocalStorageAdapter implements StorageAdapter {
     // 外部からの後続変更が保存内容に波及しないようにする。
     // persist() の例外はそのまま伝播させる(BackupPanel が失敗を表示する)。
     this.persist([...attempts]);
+  }
+
+  private readQuestionAttempts(): QuestionAttempt[] {
+    if (!this.available()) return [];
+    const raw = window.localStorage.getItem(this.questionAttemptsKey);
+    if (!raw) return [];
+    try {
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? (parsed as QuestionAttempt[]) : [];
+    } catch {
+      return [];
+    }
+  }
+
+  /** 問題単位の記録の書き込み。書けない環境・容量超過では例外を投げる(握りつぶさない) */
+  private persistQuestionAttempts(list: QuestionAttempt[]): void {
+    if (!this.available()) {
+      throw new Error("localStorage が利用できないため保存できません");
+    }
+    window.localStorage.setItem(this.questionAttemptsKey, JSON.stringify(list));
+  }
+
+  async getQuestionAttempts(): Promise<QuestionAttempt[]> {
+    return this.readQuestionAttempts();
+  }
+
+  async saveQuestionAttempt(qa: QuestionAttempt): Promise<void> {
+    if (typeof window === "undefined") return;
+    const list = this.readQuestionAttempts();
+    list.push(qa);
+    this.persistQuestionAttempts(list);
+  }
+
+  async replaceHistory(
+    attempts: Attempt[],
+    questionAttempts: QuestionAttempt[] | null,
+  ): Promise<void> {
+    // 先に、元に戻すための今の値を控える(読み取りは例外を投げない)
+    const prevAttempts = this.read();
+    this.persist([...attempts]);
+    if (questionAttempts === null) return;
+    try {
+      this.persistQuestionAttempts([...questionAttempts]);
+    } catch (e) {
+      // 問題単位の記録が書けなかったら、先に書いた肢の記録を戻す。
+      // 戻すのも失敗しうるが、その例外で元の失敗を隠さない
+      try {
+        this.persist(prevAttempts);
+      } catch {
+        /* 元の例外を優先して伝える */
+      }
+      throw e;
+    }
   }
 
   private readFavorites(): string[] {

@@ -10,13 +10,16 @@
  * 復元はまず「置換(上書き)」方針(design の判断どおり)で、
  * 不正・非対応の JSON は書き戻す前に BackupError で弾く。
  */
-import type { Attempt } from "@/types";
+import type { Attempt, ExamFormat, QuestionAttempt } from "@/types";
 import { parseItemKey } from "@/lib/storage";
 
 /**
  * 控えのスキーマ識別子。storage.ts の保存キー(:v2)と歩調を合わせ、
  * スキーマを変えたときに古い控えを判別できるようにする。
  * v2 で `Attempt` に `questionRevision`(回答時の問題の版番号)を足した(#592)。
+ * 本試験形式の問題単位の記録(`questionAttempts`)と、肢の `Attempt` の共通ID
+ * (`questionAttemptId`)は、どちらも**任意項目**として同じ v2 に足した(#641)。
+ * 持たない控え(この追加より前に書き出したもの)も、そのまま復元できる。
  */
 export const BACKUP_SCHEMA = "isshi-nyukon:attempts:v2";
 
@@ -36,6 +39,8 @@ export type BackupFile = {
   exportedAt: string; // ISO日時(書き出した時刻)
   attempts: Attempt[];
   favorites?: string[];
+  /** 本試験形式の問題単位の記録。持たない旧い控えも読める(#641) */
+  questionAttempts?: QuestionAttempt[];
 };
 
 /**
@@ -45,6 +50,11 @@ export type BackupFile = {
 export type BackupContents = {
   attempts: Attempt[];
   favorites: string[] | null;
+  /**
+   * null は「控えに問題単位の記録が含まれない」(旧い控え)。この場合は復元しても
+   * 今の問題単位の記録に触れない(お気に入りと同じ扱い)。配列(空を含む)なら置換する。
+   */
+  questionAttempts: QuestionAttempt[] | null;
 };
 
 /** 控えの不正(壊れた JSON・非対応スキーマ・欠けた項目)を表す例外 */
@@ -74,8 +84,71 @@ function isAttempt(v: unknown): v is Attempt {
     // SRS(nextReviewDate → dueAt の toISOString)が Invalid Date で
     // 例外を投げ、ダッシュボードが描画できなくなるため、ここで弾く。
     typeof a.answeredAt === "string" &&
+    !Number.isNaN(Date.parse(a.answeredAt)) &&
+    // 共通ID(本試験形式の回答だけが持つ)は、あるなら空でない文字列。持たない記録
+    // (通常の出題・calc・spot・本試験形式でない回答)は、正当な記録としてそのまま通す
+    (a.questionAttemptId === undefined ||
+      (typeof a.questionAttemptId === "string" && a.questionAttemptId !== ""))
+  );
+}
+
+const EXAM_FORMATS: readonly ExamFormat[] = ["single", "combo", "count"];
+
+/** QuestionAttempt として妥当な形か(型の不一致を弾く。IDの重複は別に調べる) */
+function isQuestionAttempt(v: unknown): v is QuestionAttempt {
+  if (typeof v !== "object" || v === null) return false;
+  const a = v as Record<string, unknown>;
+  return (
+    typeof a.id === "string" &&
+    a.id !== "" &&
+    typeof a.questionId === "string" &&
+    typeof a.format === "string" &&
+    (EXAM_FORMATS as readonly string[]).includes(a.format) &&
+    typeof a.selectedIndex === "number" &&
+    Number.isInteger(a.selectedIndex) &&
+    a.selectedIndex >= 0 &&
+    typeof a.selectedLabel === "string" &&
+    typeof a.correct === "boolean" &&
+    typeof a.questionRevision === "number" &&
+    Number.isInteger(a.questionRevision) &&
+    a.questionRevision >= 1 &&
+    typeof a.answeredAt === "string" &&
     !Number.isNaN(Date.parse(a.answeredAt))
   );
+}
+
+/**
+ * 問題単位の記録と、共通IDで結ばれた肢の記録の突き合わせ(docs/design-exam-format.md 5章)。
+ * 食い違い(`questionId` / `questionRevision`)は、正当な操作では起きず、記録の破損か
+ * 改ざんを示す。そのまま取り込むと、別の問題の「本試験として正解」でこの問題が
+ * 習熟になってしまうので、**インポート全体を断る**。
+ *
+ * 断らないもの(どれも正当な記録。1件も落とさない):
+ * - 共通IDを持たない肢の記録(通常の出題・calc・spot・本試験形式でない回答)
+ * - 肢の記録がない問題単位の記録(①のあとで中断した挑戦)
+ * - 対応する問題単位の記録がない、共通IDつきの肢の記録(保存失敗など)
+ */
+function assertLinkedRecordsAgree(
+  attempts: Attempt[],
+  questionAttempts: QuestionAttempt[],
+): void {
+  const byId = new Map<string, QuestionAttempt>();
+  for (const qa of questionAttempts) {
+    if (byId.has(qa.id)) {
+      throw new BackupError("控えの問題単位の記録に、IDが重複したものがあります。");
+    }
+    byId.set(qa.id, qa);
+  }
+  for (const a of attempts) {
+    if (a.questionAttemptId === undefined) continue;
+    const qa = byId.get(a.questionAttemptId);
+    if (!qa) continue;
+    if (qa.questionId !== a.questionId || qa.questionRevision !== a.questionRevision) {
+      throw new BackupError(
+        "控えの成績に、同じ挑戦を指す記録どうしで問題や版が食い違うものがあります。",
+      );
+    }
+  }
 }
 
 /**
@@ -98,12 +171,14 @@ export function serializeBackup(
   attempts: Attempt[],
   now: Date = new Date(),
   favorites?: string[],
+  questionAttempts?: QuestionAttempt[],
 ): string {
   const file: BackupFile = {
     schema: BACKUP_SCHEMA,
     exportedAt: now.toISOString(),
     attempts,
     ...(favorites ? { favorites } : {}),
+    ...(questionAttempts ? { questionAttempts } : {}),
   };
   return JSON.stringify(file, null, 2);
 }
@@ -150,9 +225,22 @@ export function parseBackupFile(json: string): BackupContents {
   if ("favorites" in file && !isFavoriteList(file.favorites)) {
     throw new BackupError("控えに壊れたお気に入りデータが含まれています。");
   }
+  // 問題単位の記録は旧い控えには無い。キーがあるのに形式が不正なら、控え全体を断る
+  if (
+    "questionAttempts" in file &&
+    !(Array.isArray(file.questionAttempts) && file.questionAttempts.every(isQuestionAttempt))
+  ) {
+    throw new BackupError("控えに壊れた問題単位の記録が含まれています。");
+  }
+  const questionAttempts =
+    "questionAttempts" in file ? (file.questionAttempts as QuestionAttempt[]) : null;
+  if (questionAttempts) {
+    assertLinkedRecordsAgree(file.attempts as Attempt[], questionAttempts);
+  }
   return {
     attempts: file.attempts as Attempt[],
     favorites: "favorites" in file ? (file.favorites as string[]) : null,
+    questionAttempts,
   };
 }
 

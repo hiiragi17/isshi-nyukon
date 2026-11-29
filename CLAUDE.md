@@ -100,7 +100,8 @@ v1 にRDBは無い。データは「静的な問題データ(バンドル)」+�
 | `CalcSpec` | 計算問題(報酬・建蔽率容積率・相続分)。given / answer / steps / distractors |
 | `SpotSpec` / `AdElement` | マイソク間違い探し。layout / errors / errorCount |
 | `Term` | 用語辞書エントリ(word / aliases / def / category) |
-| `Attempt` | 成績1件(questionId / choiceIndex / pts / max / answeredAt / questionRevision) |
+| `Attempt` | 成績1件(questionId / choiceIndex / pts / max / answeredAt / questionRevision。本試験形式の回答だけ `questionAttemptId`) |
+| `QuestionAttempt` | 本試験形式(#529)の問題単位の記録(id / questionId / format / selectedIndex / selectedLabel / correct / questionRevision / answeredAt)。肢の `Attempt` とは `id` ↔ `questionAttemptId` で結ぶ。保存は `StorageAdapter` の `getQuestionAttempts` / `saveQuestionAttempt` / `replaceHistory`、集計は `lib/attempts.ts` の `loadQuestionAttempts` を通す |
 | `SourceRef` | 照合に使ったソースの強さ(`level`: primary / mirrored / secondary / unverified)。様式なら `fileId` も |
 | `LawVersion` | 照合に用いた法令の版と試験の法令基準日の関係(`revisionId` / `verifiedAgainst` / `examBasisDate` / `driftChecked`) |
 | `MasteryState` | `perfect` / `learning` / `untouched` |
