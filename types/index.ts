@@ -375,6 +375,39 @@ export type Attempt = {
    * 返す Service Worker のために、時刻の比較が成り立たないため(#592)。
    */
   questionRevision: number;
+  /**
+   * 本試験形式(#529)で回答した肢だけが持つ、同じ挑戦を指す共通のID。
+   * 同じ値を `QuestionAttempt.id` に持つ問題単位の記録と結ぶ。通常の出題・`calc`・
+   * `spot` の回答は持たない(省略)。省略は正当な記録で、習熟の判定では
+   * 「本試験形式の正解を求めない」記録として扱う(docs/design-exam-format.md 5章)。
+   */
+  questionAttemptId?: string;
+};
+
+/** 本試験形式の3種類(`lib/exam-format.ts` が変換する) */
+export type ExamFormat = "single" | "combo" | "count";
+
+/**
+ * 本試験形式で1問に回答した記録(問題単位)。肢ごとの `Attempt` とは別に持つ。
+ * 1問の回答が4件の肢の記録に重複すると、同じ挑戦を確実に判別できないため、
+ * 別の型にして、肢の `Attempt` とは `id` ↔ `Attempt.questionAttemptId` で結ぶ
+ * (docs/design-exam-format.md 5章)。
+ * 本試験形式の正解そのものには得点を付けない(勘で点が伸びない、という核を保つ)。
+ */
+export type QuestionAttempt = {
+  /** 挑戦ごとに一意なID。肢の `Attempt.questionAttemptId` がこれを指す */
+  id: string;
+  questionId: string;
+  format: ExamFormat;
+  /** 選んだ選択肢の添字(`ExamQuestion.options` の中) */
+  selectedIndex: number;
+  /** 選んだ選択肢の見出し(「ア・イ」「二つ」など)。読み返し用 */
+  selectedLabel: string;
+  /** 本試験として正解だったか */
+  correct: boolean;
+  /** 回答時に画面が表示した問題データの版番号(`Attempt.questionRevision` と同じ意味) */
+  questionRevision: number;
+  answeredAt: string; // ISO日時
 };
 
 export type MasteryState = "perfect" | "learning" | "untouched";

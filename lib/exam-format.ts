@@ -11,10 +11,10 @@
  *
  * 画面・記録には依存しない(React / localStorage を使わない)。
  */
-import type { Category, Question } from "@/types";
+import type { Category, ExamFormat, Question } from "@/types";
 
-/** 本試験形式の3種類 */
-export type ExamFormat = "single" | "combo" | "count";
+/** 本試験形式の3種類(型は `types/` に置く。問題単位の記録 `QuestionAttempt` が使う) */
+export type { ExamFormat };
 
 /** 第一版は4肢のみ(記述が3つの個数問題は出さない) */
 const CHOICE_COUNT = 4;

@@ -11,14 +11,15 @@
  * 復元は「置換(上書き)」方針。不正・非対応の控えは parseBackup が storage を
  * 書き換える前に弾くので、読み込み失敗で既存の記録が壊れることはない。
  */
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Attempt } from "@/types";
-import { storage } from "@/lib/storage";
+import { storage, PartialRestoreError } from "@/lib/storage";
 import {
   serializeBackup,
   parseBackupFile,
   backupFilename,
   BackupError,
+  restoreConfirmMessage,
   type BackupContents,
 } from "@/lib/backup";
 import { Eyebrow } from "@/components/Eyebrow";
@@ -42,6 +43,30 @@ export function BackupPanel({
 }) {
   const fileRef = useRef<HTMLInputElement>(null);
   const [msg, setMsg] = useState<Msg>(null);
+  // 本試験形式の問題単位の記録の件数。成績もお気に入りも空でも、問題単位の記録
+  // (①のあとで中断した挑戦など)だけが残っていることがあるので、書き出せるかの判定に使う。
+  // 読み込みが終わるまでは 0 とみなす(他の2つが空のときは、読み込みが終わるまで書き出せない)
+  const [questionAttemptCount, setQuestionAttemptCount] = useState(0);
+  const loadQuestionAttemptCount = () =>
+    storage
+      .getQuestionAttempts()
+      .then((list) => setQuestionAttemptCount(list.length))
+      .catch(() => setQuestionAttemptCount(0));
+  // 親が成績を読み込み直したとき(復元のあとなど)にも、数え直す
+  useEffect(() => {
+    let alive = true;
+    storage
+      .getQuestionAttempts()
+      .then((list) => {
+        if (alive) setQuestionAttemptCount(list.length);
+      })
+      .catch(() => {
+        if (alive) setQuestionAttemptCount(0);
+      });
+    return () => {
+      alive = false;
+    };
+  }, [attempts]);
 
   // お気に入りの読み込み前に書き出すと、未読み込みを「0件」として控えに入れてしまい、
   // 復元で本来のお気に入りが消える。読み込みが終わるまで書き出さない。
@@ -49,9 +74,11 @@ export function BackupPanel({
   const favoritesLoading = favorites === null;
   const exportFavorites =
     favorites !== null && !favoritesError ? favorites : undefined;
-  // 成績もお気に入りも無いときだけ、書き出す中身が無い
+  // 成績・お気に入り・本試験形式の記録のどれも無いときだけ、書き出す中身が無い
   const nothingToExport =
-    attempts.length === 0 && (exportFavorites?.length ?? 0) === 0;
+    attempts.length === 0 &&
+    (exportFavorites?.length ?? 0) === 0 &&
+    questionAttemptCount === 0;
   const exportDisabled = favoritesLoading || nothingToExport;
 
   const handleExport = async () => {
@@ -63,7 +90,14 @@ export function BackupPanel({
       const latestFavorites = exportFavorites
         ? await storage.getFavorites()
         : undefined;
-      const json = serializeBackup(latestAttempts, new Date(), latestFavorites);
+      // 本試験形式の問題単位の記録も、肢の記録と一緒に書き出す(復元で両方を戻す)
+      const latestQuestionAttempts = await storage.getQuestionAttempts();
+      const json = serializeBackup(
+        latestAttempts,
+        new Date(),
+        latestFavorites,
+        latestQuestionAttempts,
+      );
       const blob = new Blob([json], { type: "application/json" });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
@@ -105,23 +139,31 @@ export function BackupPanel({
     }
 
     const ok = window.confirm(
-      restored.favorites
-        ? `いまの記録を、控え(成績${restored.attempts.length}件・お気に入り${restored.favorites.length}肢)で置き換えます。\nこの端末の現在の成績とお気に入りは失われます。よろしいですか?`
-        : `いまの成績を、控え(${restored.attempts.length}件)で置き換えます。\nこの端末の現在の成績は失われます(この控えにお気に入りは含まれないため、お気に入りはそのまま残ります)。よろしいですか?`,
+      restoreConfirmMessage(restored, questionAttemptCount),
     );
     if (!ok) return;
 
     // 2. 置換。保存が失敗したのに「復元しました」と誤表示しないよう、
-    //    replaceAttempts の例外(容量超過・プライベートモード等)を捕まえる
+    //    replaceHistory の例外(容量超過・プライベートモード等)を捕まえる。
+    //    肢の記録と問題単位の記録は、まとめて置き換える(片方だけ戻った状態を残さない)
     try {
-      await storage.replaceAttempts(restored.attempts);
-    } catch {
+      await storage.replaceHistory(restored.attempts, restored.questionAttempts);
+    } catch (err) {
+      // 巻き戻しにも失敗して、成績だけが置き換わった(中途半端な)状態は、汎用の保存失敗の
+      // 文ではなく、どこまで復元できたかを伝える
+      if (err instanceof PartialRestoreError) {
+        setMsg({ kind: "error", text: err.message });
+        void loadQuestionAttemptCount();
+        onImported();
+        return;
+      }
       setMsg({
         kind: "error",
         text: STORAGE_WRITE_ERROR,
       });
       return;
     }
+    void loadQuestionAttemptCount();
     // お気に入りは、控えに含まれているときだけ置き換える(旧形式の控えでは触らない)。
     // 成績は復元済みなので、ここで失敗したら「成績だけ戻った」と正直に伝える
     if (restored.favorites) {

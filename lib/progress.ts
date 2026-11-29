@@ -9,12 +9,41 @@
  * データ源は必ず StorageAdapter 経由の全件履歴(latestByItem で最新化したもの)。
  * getResult の形は Attempt にも play 画面の history エントリにも合わせてある。
  */
-import type { Question } from "@/types";
+import type { Question, QuestionAttempt } from "@/types";
 import { itemCountOf } from "@/lib/items";
 import { questionMax } from "@/lib/scoring";
 
 /** 肢1件の最新結果。answeredAt は最終審理日の導出に使う(省略可) */
-export type ItemResult = { pts: number; max: number; answeredAt?: string };
+export type ItemResult = {
+  pts: number;
+  max: number;
+  answeredAt?: string;
+  /**
+   * 本試験形式の回答だけが持つ共通ID(`Attempt.questionAttemptId`)。通常の出題・
+   * `calc`・`spot` の回答は持たない。習熟(`level`)の判定で、本試験形式の正解を
+   * 求めるかどうかを決める。
+   */
+  questionAttemptId?: string;
+};
+
+/**
+ * 共通ID(`QuestionAttempt.id`)が「本試験として正解」かを返す関数。
+ * 対応する問題単位の記録がない(保存失敗など・版が合わず集計から外れた)ときは false。
+ */
+export type ExamCorrectLookup = (questionAttemptId: string) => boolean;
+
+/**
+ * 問題単位の記録から `ExamCorrectLookup` を作る。**`lib/attempts.ts` の
+ * `currentQuestionAttempts` を通した記録**を渡すこと(版が合わない記録で習熟に
+ * しないため)。
+ */
+export function examCorrectLookup(
+  questionAttempts: QuestionAttempt[],
+): ExamCorrectLookup {
+  const correct = new Map<string, boolean>();
+  for (const qa of questionAttempts) correct.set(qa.id, qa.correct);
+  return (id) => correct.get(id) === true;
+}
 
 /** 論点(問題)1件の習熟統計 */
 export type TopicProgress = {
@@ -41,10 +70,25 @@ export type TopicProgress = {
 /**
  * 論点1件の習熟統計を「肢ごとの最新結果」から導く。
  * getResult は肢番号 ci の最新結果を返す(未挑戦は undefined)。
+ *
+ * **習熟(`level` = 2)の条件**(docs/design-exam-format.md 5章「勘の扱い」):
+ * - 全肢の最新が満点であること(これまでどおり必須)
+ * - 最新の記録のどれも共通ID(`questionAttemptId`)を持たないとき(通常の出題・`calc`・
+ *   `spot`)は、これだけ。本試験形式の正解は求めない
+ * - 最新の記録に共通IDを持つもの(本試験形式の回答)が含まれるときは、**含まれる
+ *   すべての共通IDが「本試験として正解」**(`examCorrect`)であること。1つでも不正解、
+ *   または対応する問題単位の記録がないときは、満点でも習熟にしない(`level` = 1)
+ *   - 一部の肢が、あとから通常の出題で回答し直されて共通IDを失っても、残りの肢の
+ *     共通IDがすべて正解なら習熟のまま(通常の復習で習熟が取り消されない)
+ *   - 4肢すべてが共通IDを持たない記録に更新されたら、これまでの条件(満点)で判定する
+ * - 共通IDがあるのに `examCorrect` が渡されないときは、習熟にしない(fail-closed)
+ *
+ * 肢ごとの満点・失点(`perfect` / `weak`)と得点は、本試験形式の正解の影響を受けない。
  */
 export function topicProgress(
   q: Question,
   getResult: (ci: number) => ItemResult | undefined,
+  examCorrect?: ExamCorrectLookup,
 ): TopicProgress {
   const n = itemCountOf(q);
   let tried = 0;
@@ -52,16 +96,22 @@ export function topicProgress(
   let weak = 0;
   let pts = 0;
   let lastAt: string | null = null;
+  const examIds = new Set<string>();
   for (let ci = 0; ci < n; ci++) {
     const r = getResult(ci);
     if (!r) continue;
+    if (r.questionAttemptId) examIds.add(r.questionAttemptId);
     tried++;
     pts += r.pts;
     if (r.pts >= r.max) perfect++;
     else weak++;
     if (r.answeredAt && (!lastAt || r.answeredAt > lastAt)) lastAt = r.answeredAt;
   }
-  const level = tried === 0 ? 0 : perfect === n ? 2 : 1;
+  // 全肢が満点でも、本試験形式の回答を含むときは、その本試験形式の正解を求める
+  const examOk =
+    examIds.size === 0 ||
+    (examCorrect !== undefined && [...examIds].every((id) => examCorrect(id)));
+  const level = tried === 0 ? 0 : perfect === n && examOk ? 2 : 1;
   return {
     n,
     tried,

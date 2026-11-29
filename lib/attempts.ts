@@ -15,7 +15,7 @@
  * フィルタは StorageAdapter の外に置く(Adapter は全件をそのまま返す保管庫のまま。
  * 控えの書き出しは全件を使うため、Adapter 側では絞らない)。
  */
-import type { Attempt, Question } from "@/types";
+import type { Attempt, Question, QuestionAttempt } from "@/types";
 import type { StorageAdapter } from "@/lib/storage";
 import { itemCountOf } from "@/lib/items";
 
@@ -74,4 +74,42 @@ export async function loadAttempts(
 ): Promise<LoadedAttempts> {
   const all = await adapter.getAttempts();
   return { all, current: currentAttempts(all, questions) };
+}
+
+/**
+ * 問題単位の記録(本試験形式の回答)から、**現在の問題データと版番号が一致する記録だけ**を
+ * 返す(順序は保つ)。肢の `currentAttempts` と同じ考え方(docs/design-exam-format.md 5章)。
+ *
+ * 落とすもの(どれも履歴には残り、集計に使わないだけ):
+ * - 版番号が現在の問題と一致しない記録
+ * - 現在の問題データにない問題IDの記録(問題の入れ替え前の記録)
+ * - 全肢判定(`zenshi`)でない問題の記録(本試験形式は zenshi だけが対象)
+ * - 版番号を持たない記録(壊れた保存データ。fail-closed)
+ */
+export function currentQuestionAttempts(
+  questionAttempts: QuestionAttempt[],
+  questions: Question[],
+): QuestionAttempt[] {
+  const current = new Map<string, Question>();
+  for (const q of questions) current.set(q.id, q);
+  return questionAttempts.filter((qa) => {
+    const q = current.get(qa.questionId);
+    if (!q) return false;
+    return (q.type ?? "zenshi") === "zenshi" && qa.questionRevision === revisionOf(q);
+  });
+}
+
+/** 読み込んだ問題単位の記録。`all`=保存されている全件 / `current`=集計に使ってよい記録 */
+export type LoadedQuestionAttempts = {
+  all: QuestionAttempt[];
+  current: QuestionAttempt[];
+};
+
+/** 問題単位の記録を読み、集計に使ってよい記録(`current`)を添えて返す */
+export async function loadQuestionAttempts(
+  adapter: Pick<StorageAdapter, "getQuestionAttempts">,
+  questions: Question[],
+): Promise<LoadedQuestionAttempts> {
+  const all = await adapter.getQuestionAttempts();
+  return { all, current: currentQuestionAttempts(all, questions) };
 }
