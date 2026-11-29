@@ -19,6 +19,7 @@ import {
   parseBackupFile,
   backupFilename,
   BackupError,
+  restoreConfirmMessage,
   type BackupContents,
 } from "@/lib/backup";
 import { Eyebrow } from "@/components/Eyebrow";
@@ -138,9 +139,7 @@ export function BackupPanel({
     }
 
     const ok = window.confirm(
-      restored.favorites
-        ? `いまの記録を、控え(成績${restored.attempts.length}件・お気に入り${restored.favorites.length}肢)で置き換えます。\nこの端末の現在の成績とお気に入りは失われます。よろしいですか?`
-        : `いまの成績を、控え(${restored.attempts.length}件)で置き換えます。\nこの端末の現在の成績は失われます(この控えにお気に入りは含まれないため、お気に入りはそのまま残ります)。よろしいですか?`,
+      restoreConfirmMessage(restored, questionAttemptCount),
     );
     if (!ok) return;
 

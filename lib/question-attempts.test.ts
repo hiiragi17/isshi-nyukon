@@ -19,6 +19,7 @@ import {
 import {
   BackupError,
   parseBackup,
+  restoreConfirmMessage,
   parseBackupFile,
   serializeBackup,
 } from "@/lib/backup";
@@ -54,6 +55,16 @@ function zenshi(id: string, revision?: number): Question {
 }
 
 const AT = "2026-11-29T00:00:00.000Z";
+const SAMPLE_ATTEMPTS: Attempt[] = [
+  {
+    questionId: "q1",
+    choiceIndex: 0,
+    pts: 2,
+    max: 2,
+    answeredAt: "2026-11-29T00:00:00.000Z",
+    questionRevision: 1,
+  },
+];
 
 function attempt(
   questionId: string,
@@ -652,5 +663,53 @@ describe("SRS(召喚状)— 本試験形式の記録の影響を受けない", (
     const [state] = buildSummonQueue(targets, exam, now);
     expect(state.intervalDays).toBe(4);
     expect(state.bucket).not.toBe("weak");
+  });
+});
+
+describe("restoreConfirmMessage — 復元の確認の文言", () => {
+  const contents = (
+    attempts: Attempt[],
+    favorites: string[] | null,
+    questionAttempts: QuestionAttempt[] | null,
+  ) => ({ attempts, favorites, questionAttempts });
+
+  it("問題単位の記録だけの控えでも、その件数と、置き換わることを書く", () => {
+    const m = restoreConfirmMessage(contents([], null, [qa("a"), qa("b")]), 0);
+    expect(m).toContain("成績0件・本試験形式の記録2件");
+    expect(m).toContain("成績と本試験形式の記録は失われます");
+  });
+
+  it("空配列でも、端末の記録が空に置き換わることを書く", () => {
+    const m = restoreConfirmMessage(contents([], [], []), 5);
+    expect(m).toContain("本試験形式の記録0件");
+    expect(m).toContain("成績、お気に入りと本試験形式の記録は失われます");
+    expect(m).not.toContain("そのまま残ります");
+  });
+
+  it("旧い控え(本試験形式の記録なし)で、端末に記録があれば、そのまま残ると書く", () => {
+    const m = restoreConfirmMessage(contents(SAMPLE_ATTEMPTS, [], null), 3);
+    expect(m).toContain("成績とお気に入りは失われます");
+    expect(m).toContain("この控えに本試験形式の記録は含まれないため、そのまま残ります");
+  });
+
+  it("旧い控えで、端末に本試験形式の記録がなければ、本試験形式には触れない", () => {
+    const m = restoreConfirmMessage(contents(SAMPLE_ATTEMPTS, [], null), 0);
+    expect(m).not.toContain("本試験形式");
+  });
+
+  it("お気に入りも本試験形式の記録も含まない控えは、両方が残ると書く", () => {
+    const m = restoreConfirmMessage(contents(SAMPLE_ATTEMPTS, null, null), 2);
+    expect(m).toContain("成績1件");
+    expect(m).toContain("成績は失われます");
+    expect(m).toContain("この控えにお気に入りと本試験形式の記録は含まれないため、そのまま残ります");
+  });
+
+  it("3つとも含む控えは、残るものがない", () => {
+    const m = restoreConfirmMessage(
+      contents(SAMPLE_ATTEMPTS, ["q1-0"], [qa("a")]),
+      9,
+    );
+    expect(m).toContain("成績1件・お気に入り1肢・本試験形式の記録1件");
+    expect(m).not.toContain("そのまま残ります");
   });
 });

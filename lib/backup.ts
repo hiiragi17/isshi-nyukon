@@ -220,6 +220,49 @@ export function parseBackupFile(json: string): BackupContents {
   };
 }
 
+/** 「AとB」「A、BとC」の形にする(項目が1つならそのまま) */
+function joinJa(items: string[]): string {
+  if (items.length <= 1) return items.join("");
+  if (items.length === 2) return `${items[0]}と${items[1]}`;
+  return `${items.slice(0, -1).join("、")}と${items[items.length - 1]}`;
+}
+
+/**
+ * 復元の前に出す確認の文言。**この復元で何が置き換わり、何がそのまま残るか**を書く。
+ * 控えに含まれるもの(成績・お気に入り・本試験形式の記録)は置き換わり、含まれない
+ * 旧い控えのお気に入り・本試験形式の記録には触れない(`BackupContents` の null)。
+ * 本試験形式の記録は、控えに空配列があれば、端末の記録を空に置き換える。
+ *
+ * @param existingQuestionAttempts いま端末にある本試験形式の記録の件数。控えに含まれない
+ *   ときに「そのまま残ります」と書くかどうかの判定に使う(0件なら書かない)
+ */
+export function restoreConfirmMessage(
+  contents: BackupContents,
+  existingQuestionAttempts: number,
+): string {
+  const { attempts, favorites, questionAttempts } = contents;
+  const included = [`成績${attempts.length}件`];
+  const replaced = ["成績"];
+  const kept: string[] = [];
+  if (favorites) {
+    included.push(`お気に入り${favorites.length}肢`);
+    replaced.push("お気に入り");
+  } else {
+    kept.push("お気に入り");
+  }
+  if (questionAttempts) {
+    included.push(`本試験形式の記録${questionAttempts.length}件`);
+    replaced.push("本試験形式の記録");
+  } else if (existingQuestionAttempts > 0) {
+    kept.push("本試験形式の記録");
+  }
+  const keptNote =
+    kept.length > 0
+      ? `(この控えに${joinJa(kept)}は含まれないため、そのまま残ります)`
+      : "";
+  return `いまの記録を、控え(${included.join("・")})で置き換えます。\nこの端末の現在の${joinJa(replaced)}は失われます${keptNote}。よろしいですか?`;
+}
+
 /** 成績だけが必要な呼び出し側向け。お気に入りは読み捨てる */
 export function parseBackup(json: string): Attempt[] {
   return parseBackupFile(json).attempts;
