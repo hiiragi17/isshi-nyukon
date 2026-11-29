@@ -180,3 +180,73 @@ describe("BackupPanel — 書き出し(お気に入りを含める)", () => {
     expect(exportButton()).toBeDisabled();
   });
 });
+
+describe("BackupPanel — 本試験形式の問題単位の記録(#641)", () => {
+  const QUESTION_ATTEMPTS_KEY = "isshi-nyukon:question-attempts:v1";
+  const QA = {
+    id: "qa1",
+    questionId: "q1",
+    format: "single",
+    selectedIndex: 0,
+    selectedLabel: "1",
+    correct: true,
+    questionRevision: 1,
+    answeredAt: "2026-07-20T00:00:00.000Z",
+  };
+
+  it("成績もお気に入りも無くても、問題単位の記録だけがあれば書き出せる(読み込み後)", async () => {
+    window.localStorage.setItem(QUESTION_ATTEMPTS_KEY, JSON.stringify([QA]));
+    render(
+      <BackupPanel
+        attempts={[]}
+        favorites={[]}
+        favoritesError={false}
+        onImported={() => {}}
+      />,
+    );
+    await waitFor(() => expect(exportButton()).toBeEnabled());
+  });
+
+  it("問題単位の記録だけが残る状態でも、その記録を控えに書き出す", async () => {
+    window.localStorage.setItem(QUESTION_ATTEMPTS_KEY, JSON.stringify([QA]));
+    render(
+      <BackupPanel
+        attempts={[]}
+        favorites={[]}
+        favoritesError={false}
+        onImported={() => {}}
+      />,
+    );
+    await waitFor(() => expect(exportButton()).toBeEnabled());
+    const json = await clickExportAndReadJson();
+    expect(json.questionAttempts).toEqual([QA]);
+    expect(json.attempts).toEqual([]);
+  });
+
+  it("成績・お気に入り・問題単位の記録のどれも無いときは、書き出せない", async () => {
+    render(
+      <BackupPanel
+        attempts={[]}
+        favorites={[]}
+        favoritesError={false}
+        onImported={() => {}}
+      />,
+    );
+    // 問題単位の記録の読み込みが終わっても、無効のまま
+    await new Promise((r) => setTimeout(r, 0));
+    expect(exportButton()).toBeDisabled();
+  });
+
+  it("成績があれば、問題単位の記録が無くても、読み込みを待たずに書き出せる", () => {
+    seedStorage([ATTEMPT], []);
+    render(
+      <BackupPanel
+        attempts={[ATTEMPT]}
+        favorites={[]}
+        favoritesError={false}
+        onImported={() => {}}
+      />,
+    );
+    expect(exportButton()).toBeEnabled();
+  });
+});

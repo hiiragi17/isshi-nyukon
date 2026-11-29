@@ -10,7 +10,12 @@
  */
 import { describe, it, expect, afterEach } from "vitest";
 import type { Attempt, Question, QuestionAttempt } from "@/types";
-import { LocalStorageAdapter, latestByItem, itemKey } from "@/lib/storage";
+import {
+  LocalStorageAdapter,
+  PartialRestoreError,
+  latestByItem,
+  itemKey,
+} from "@/lib/storage";
 import {
   BackupError,
   parseBackup,
@@ -158,6 +163,43 @@ describe("LocalStorageAdapter — 問題単位の記録", () => {
     await expect(s.saveQuestionAttempt(qa("a"))).resolves.toBeUndefined();
   });
 
+  describe("保存データの検証(読み込み)", () => {
+    it("壊れた要素(null・型の違うもの)は取り除き、正しい記録を元の順序で返す", async () => {
+      const store = new Map<string, string>([
+        [
+          QKEY,
+          JSON.stringify([
+            qa("a"),
+            null,
+            "x",
+            { ...qa("bad"), correct: "yes" },
+            { ...qa("bad2"), format: "multi" },
+            qa("b"),
+          ]),
+        ],
+      ]);
+      globals.window = fakeLocalStorage(store);
+      const s = new LocalStorageAdapter(AKEY, FKEY, QKEY);
+      expect((await s.getQuestionAttempts()).map((x) => x.id)).toEqual(["a", "b"]);
+    });
+
+    it("壊れた要素があっても、集計(currentQuestionAttempts)が例外を投げない", async () => {
+      const store = new Map<string, string>([
+        [QKEY, JSON.stringify([null, qa("a"), 1])],
+      ]);
+      globals.window = fakeLocalStorage(store);
+      const s = new LocalStorageAdapter(AKEY, FKEY, QKEY);
+      const loaded = await loadQuestionAttempts(s, [zenshi("q1")]);
+      expect(loaded.current.map((x) => x.id)).toEqual(["a"]);
+    });
+
+    it("配列でない保存データは空として扱う", async () => {
+      globals.window = fakeLocalStorage(new Map([[QKEY, '{"a":1}']]));
+      const s = new LocalStorageAdapter(AKEY, FKEY, QKEY);
+      expect(await s.getQuestionAttempts()).toEqual([]);
+    });
+  });
+
   describe("replaceHistory — まとめて置き換える", () => {
     it("肢の記録と問題単位の記録の両方を置き換える", async () => {
       globals.window = fakeLocalStorage(new Map());
@@ -199,6 +241,49 @@ describe("LocalStorageAdapter — 問題単位の記録", () => {
       );
       const after = (await s.getAttempts()).map((a) => a.questionId);
       expect(after).toEqual(["q9"]);
+    });
+
+    it("巻き戻しにも失敗したら、どこまで書けたかを伝える例外を投げる(元のエラーは cause)", async () => {
+      const store = new Map<string, string>();
+      globals.window = fakeLocalStorage(store);
+      const before = new LocalStorageAdapter(AKEY, FKEY, QKEY);
+      await before.saveAttempt(attempt("q9", 0, 1, 2));
+      // 肢の記録は1回目(置換)だけ書ける。問題単位の記録と、肢の記録の巻き戻しは書けない
+      let attemptWrites = 0;
+      globals.window = {
+        localStorage: {
+          getItem: (k: string) => store.get(k) ?? null,
+          setItem: (k: string, v: string) => {
+            if (k === QKEY) throw new Error("QuotaExceededError");
+            if (k === AKEY && ++attemptWrites >= 2) throw new Error("rollback failed");
+            store.set(k, v);
+          },
+        },
+      };
+      const s = new LocalStorageAdapter(AKEY, FKEY, QKEY);
+      const err = await s
+        .replaceHistory(FULL_EXAM, [qa("qa1")])
+        .catch((e: unknown) => e);
+      expect(err).toBeInstanceOf(PartialRestoreError);
+      const partial = err as PartialRestoreError;
+      expect(partial.message).toContain("成績は控えの内容に置き換わりました");
+      expect(partial.message).toContain("置き換わっていません");
+      expect((partial.cause as Error).message).toBe("QuotaExceededError");
+      // 肢の記録は置き換わったまま、問題単位の記録は元のまま(書けていない)
+      expect((await s.getAttempts()).map((a) => a.questionId)).toEqual(
+        FULL_EXAM.map((a) => a.questionId),
+      );
+      expect(await s.getQuestionAttempts()).toEqual([]);
+    });
+
+    it("巻き戻しに成功したときは、元の例外をそのまま投げる(中途半端な状態の例外にしない)", async () => {
+      globals.window = fakeLocalStorage(new Map(), QKEY);
+      const s = new LocalStorageAdapter(AKEY, FKEY, QKEY);
+      const err = await s
+        .replaceHistory(FULL_EXAM, [qa("qa1")])
+        .catch((e: unknown) => e);
+      expect(err).not.toBeInstanceOf(PartialRestoreError);
+      expect((err as Error).message).toBe("QuotaExceededError");
     });
   });
 });
@@ -408,7 +493,8 @@ describe("currentQuestionAttempts — 版番号が一致する記録だけを使
       attempt("q1", 0, 2, 2, { questionAttemptId: "qa1" }),
       attempt("q1", 1, 3, 3, { questionAttemptId: "qa1", questionRevision: 2 }),
     ];
-    expect(currentAttempts(attempts, questions)).toHaveLength(1);
+    // 現在の版(revision 1)の記録が残り、古い版(revision 2)の記録が除かれる
+    expect(currentAttempts(attempts, questions)).toEqual([attempts[0]]);
   });
 });
 

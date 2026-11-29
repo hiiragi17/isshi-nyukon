@@ -10,8 +10,9 @@
  * 復元はまず「置換(上書き)」方針(design の判断どおり)で、
  * 不正・非対応の JSON は書き戻す前に BackupError で弾く。
  */
-import type { Attempt, ExamFormat, QuestionAttempt } from "@/types";
+import type { Attempt, QuestionAttempt } from "@/types";
 import { parseItemKey } from "@/lib/storage";
+import { isQuestionAttempt } from "@/lib/question-attempt-guards";
 
 /**
  * 控えのスキーマ識別子。storage.ts の保存キー(:v2)と歩調を合わせ、
@@ -89,31 +90,6 @@ function isAttempt(v: unknown): v is Attempt {
     // (通常の出題・calc・spot・本試験形式でない回答)は、正当な記録としてそのまま通す
     (a.questionAttemptId === undefined ||
       (typeof a.questionAttemptId === "string" && a.questionAttemptId !== ""))
-  );
-}
-
-const EXAM_FORMATS: readonly ExamFormat[] = ["single", "combo", "count"];
-
-/** QuestionAttempt として妥当な形か(型の不一致を弾く。IDの重複は別に調べる) */
-function isQuestionAttempt(v: unknown): v is QuestionAttempt {
-  if (typeof v !== "object" || v === null) return false;
-  const a = v as Record<string, unknown>;
-  return (
-    typeof a.id === "string" &&
-    a.id !== "" &&
-    typeof a.questionId === "string" &&
-    typeof a.format === "string" &&
-    (EXAM_FORMATS as readonly string[]).includes(a.format) &&
-    typeof a.selectedIndex === "number" &&
-    Number.isInteger(a.selectedIndex) &&
-    a.selectedIndex >= 0 &&
-    typeof a.selectedLabel === "string" &&
-    typeof a.correct === "boolean" &&
-    typeof a.questionRevision === "number" &&
-    Number.isInteger(a.questionRevision) &&
-    a.questionRevision >= 1 &&
-    typeof a.answeredAt === "string" &&
-    !Number.isNaN(Date.parse(a.answeredAt))
   );
 }
 

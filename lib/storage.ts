@@ -10,6 +10,24 @@
  */
 import type { Attempt, QuestionAttempt } from "@/types";
 import { toggleFavorite, toggleFavoriteGroup } from "@/lib/favorites";
+import { isQuestionAttempt } from "@/lib/question-attempt-guards";
+
+/**
+ * `replaceHistory` で、問題単位の記録が書けず、肢の記録を元に戻すのにも失敗したときの
+ * 例外。肢の記録は控えの内容に置き換わったが、問題単位の記録は置き換わっていない
+ * (中途半端な状態)。同じ控えをもう一度読み込めば、最後まで復元できる。
+ * 元の失敗(容量超過など)は `cause` に持つ。
+ */
+export class PartialRestoreError extends Error {
+  readonly cause: unknown;
+  constructor(cause: unknown) {
+    super(
+      "成績は控えの内容に置き換わりましたが、本試験形式の記録は置き換わっていません。同じ控えをもう一度読み込むと、最後まで復元できます。",
+    );
+    this.name = "PartialRestoreError";
+    this.cause = cause;
+  }
+}
 
 /**
  * 成績ストア。実装は localStorage(v1)/ Neon(v3)で差し替える。
@@ -223,7 +241,11 @@ export class LocalStorageAdapter implements StorageAdapter {
     if (!raw) return [];
     try {
       const parsed = JSON.parse(raw);
-      return Array.isArray(parsed) ? (parsed as QuestionAttempt[]) : [];
+      // 壊れた要素(null・型の違うもの)があっても、集計側(`currentQuestionAttempts` など)
+      // が例外を投げないよう、形式が正しい記録だけを、元の順序のまま返す。
+      // 控えの復元の検証(`lib/backup.ts`。不正があれば全体を断る)とは別で、こちらは
+      // 壊れた保存データから、読める記録を守るためのもの
+      return Array.isArray(parsed) ? parsed.filter(isQuestionAttempt) : [];
     } catch {
       return [];
     }
@@ -259,12 +281,13 @@ export class LocalStorageAdapter implements StorageAdapter {
     try {
       this.persistQuestionAttempts([...questionAttempts]);
     } catch (e) {
-      // 問題単位の記録が書けなかったら、先に書いた肢の記録を戻す。
-      // 戻すのも失敗しうるが、その例外で元の失敗を隠さない
+      // 問題単位の記録が書けなかったら、先に書いた肢の記録を戻す
       try {
         this.persist(prevAttempts);
       } catch {
-        /* 元の例外を優先して伝える */
+        // 戻すのも失敗した。肢の記録は置き換わったまま、問題単位の記録は元のまま、
+        // という中途半端な状態になる。元の失敗を隠さず、どこまで書けたかを伝える
+        throw new PartialRestoreError(e);
       }
       throw e;
     }
