@@ -72,10 +72,11 @@ export default function ExamPage() {
   }, []);
 
   const toTop = () => router.push("/");
-  /** 通常の出題(範囲選択)へ。解いた肢の成績は保存されている */
+  /** 通常の出題(範囲選択)へ */
   const toNormal = () => router.push("/play");
   const leave = (to: () => void, where: string) => {
-    if (window.confirm(`中断して${where}へ移ります。\n解いた肢の成績は保存されています。よろしいですか?`)) to();
+    // 保存の成否はここでは断定しない(保存に失敗していると、画面の警告と食い違うため)
+    if (window.confirm(`中断して${where}へ移ります。\nよろしいですか?`)) to();
   };
   const nextQuestion = () => {
     // 直前の問題の成績は保存済み。読み直して、次の問題を優先度で選ぶ
