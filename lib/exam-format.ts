@@ -265,3 +265,36 @@ export function buildExamQuestion(q: Question, dateKey: string, format?: ExamFor
   if (f === "combo") return buildCombo(q);
   return buildCount(q);
 }
+
+/**
+ * ②の判定(各肢を○×で独立に判定したもの)から、**①の問いにそう答えるはずの選択肢**を導く。
+ * 結果画面で、①の答えと②の判定が食い違っていないかを示すのに使う
+ * (docs/design-exam-format.md 2章・3章。②の途中では使わない=①の正誤を推測させないため)。
+ *
+ * - 単一選択・組合せ: 問いの向き(`ask`)に当てはまると判定した肢の集合と、選択肢が指す肢が
+ *   一致するものを返す
+ * - 個数: ○と判定した肢の数と、個数が一致する選択肢を返す
+ *
+ * 判定の組が、どの選択肢にも当てはまらないとき(単一選択で2肢を「正しい」と判定した、
+ * 個数で「四つ」のない選択肢の問いに4肢とも○と判定した、など)は null。
+ *
+ * @param judgments 肢ごとの判定(true=○ 正しい / false=× 誤り)。`Question.choices` と同じ順
+ */
+export function impliedAnswerIndex(
+  exam: ExamQuestion,
+  judgments: readonly boolean[],
+): number | null {
+  if (exam.format === "count") {
+    const n = judgments.filter(Boolean).length;
+    const i = exam.options.findIndex((o) => o.count === n);
+    return i < 0 ? null : i;
+  }
+  const wantsCorrect = exam.ask === "correct";
+  const targets = judgments.flatMap((j, i) => (j === wantsCorrect ? [i] : []));
+  const i = exam.options.findIndex(
+    (o) =>
+      o.choiceIndices.length === targets.length &&
+      o.choiceIndices.every((c, k) => c === targets[k]),
+  );
+  return i < 0 ? null : i;
+}
