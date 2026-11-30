@@ -989,6 +989,22 @@ export default function Home() {
               範囲を選んで始める(少量モードも)
             </button>
 
+            {/* 本試験形式(4肢を比べて選ぶ→全肢決着)で1問解く入口。通常の出題とは別画面で、
+                そこから通常の出題へも戻れる(#643) */}
+            <button
+              onClick={() => router.push("/exam")}
+              style={{
+                ...outlineButton,
+                width: "100%",
+                minHeight: 48,
+                marginBottom: 12,
+                fontSize: 14,
+                letterSpacing: 3,
+              }}
+            >
+              本試験形式で解く(1問)
+            </button>
+
             {/* 参考書モード(論点の読み物一覧)の入口。検地帳の論点詳細を経由しなくても入れる */}
             {READINGS.size > 0 && (
               <button

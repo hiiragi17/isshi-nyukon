@@ -78,6 +78,7 @@ afterEach(() => {
 function setup(question = makeQuestion()) {
   const onNextQuestion = vi.fn();
   const onToTop = vi.fn();
+  const onToNormal = vi.fn();
   render(
     <ExamFlow
       question={question}
@@ -87,9 +88,10 @@ function setup(question = makeQuestion()) {
       onToggleLesson={() => {}}
       onNextQuestion={onNextQuestion}
       onToTop={onToTop}
+      onToNormal={onToNormal}
     />,
   );
-  return { onNextQuestion, onToTop, question };
+  return { onNextQuestion, onToTop, onToNormal, question };
 }
 
 /** ①で選択肢(単一選択は「1」〜「4」)を選んで決める */
@@ -372,15 +374,17 @@ describe("③結果", () => {
     expect(screen.getByText(/全肢決着:/)).toHaveTextContent("全肢決着: 9 / 11点");
   });
 
-  it("「もう1問」と「検地帳へ戻る」を親に伝える", () => {
-    const { onNextQuestion, onToTop } = setup();
+  it("「もう1問」「検地帳へ戻る」「通常の出題へ」を親に伝える", () => {
+    const { onNextQuestion, onToTop, onToNormal } = setup();
     pickAndConfirm("1");
     judgeAllCorrectly();
     solveAllPerfectly();
     fireEvent.click(screen.getByRole("button", { name: "もう1問、本試験形式で解く" }));
     fireEvent.click(screen.getByRole("button", { name: "検地帳へ戻る" }));
+    fireEvent.click(screen.getByRole("button", { name: "通常の出題へ(範囲を選ぶ)" }));
     expect(onNextQuestion).toHaveBeenCalledTimes(1);
     expect(onToTop).toHaveBeenCalledTimes(1);
+    expect(onToNormal).toHaveBeenCalledTimes(1);
   });
 });
 

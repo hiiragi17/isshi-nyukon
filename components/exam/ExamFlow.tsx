@@ -106,6 +106,7 @@ export function ExamFlow({
   onToggleLesson,
   onNextQuestion,
   onToTop,
+  onToNormal,
 }: {
   question: Question;
   /** 出題日(JST)。形式の選び方(分野ごとの重み)の疑似乱数に使う */
@@ -115,6 +116,8 @@ export function ExamFlow({
   onToggleLesson: () => void;
   onNextQuestion: () => void;
   onToTop: () => void;
+  /** 通常の出題(範囲選択)へ戻る(#643) */
+  onToNormal: () => void;
 }) {
   const exam: ExamQuestion = useMemo(
     () => buildExamQuestion(question, dateKey),
@@ -521,6 +524,20 @@ export function ExamFlow({
           }}
         >
           検地帳へ戻る
+        </button>
+        <button
+          type="button"
+          onClick={onToNormal}
+          style={{
+            ...primaryButton,
+            color: AI_BLUE,
+            background: CARD,
+            border: `2px solid ${AI_BLUE}`,
+            fontFamily: SANS,
+            letterSpacing: 1,
+          }}
+        >
+          通常の出題へ(範囲を選ぶ)
         </button>
       </div>
     </>
