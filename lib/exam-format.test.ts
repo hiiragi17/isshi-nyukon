@@ -5,6 +5,7 @@ import {
   availableFormats,
   buildExamQuestion,
   chooseExamFormat,
+  impliedAnswerIndex,
   jstDateKey,
   type ExamFormat,
 } from "./exam-format";
@@ -292,5 +293,74 @@ describe("実データ: 全 zenshi 問題を変換できる", () => {
       }
       expect(() => buildExamQuestion(q, DATE)).not.toThrow();
     }
+  });
+});
+
+describe("impliedAnswerIndex(②の判定から、①でそう答えるはずの選択肢)", () => {
+  /** 指定した形式・○の位置で、問題と変換結果を作る */
+  function exam(flags: boolean[], format: ExamFormat) {
+    const q = fake("qx", flags.filter(Boolean).length, "宅建業法", flags);
+    return buildExamQuestion(q, DATE, format);
+  }
+  /** 正しく判定したときの判定(=問題の○×そのまま) */
+  const truth = (flags: boolean[]) => flags;
+
+  it("単一選択(○1つ): 正しく判定すれば、正解の選択肢になる", () => {
+    for (const flags of patterns(1)) {
+      const e = exam(flags, "single");
+      expect(impliedAnswerIndex(e, truth(flags))).toBe(e.answerIndex);
+    }
+  });
+
+  it("単一選択(○3つ=誤っているもの): 正しく判定すれば、正解の選択肢になる", () => {
+    for (const flags of patterns(3)) {
+      const e = exam(flags, "single");
+      expect(e.ask).toBe("wrong");
+      expect(impliedAnswerIndex(e, truth(flags))).toBe(e.answerIndex);
+    }
+  });
+
+  it("単一選択: 当てはまる肢が2つ以上(または0)の判定は、どの選択肢にもならない", () => {
+    const e = exam([true, false, false, false], "single"); // 「正しいもの」を1つ
+    expect(impliedAnswerIndex(e, [true, true, false, false])).toBeNull();
+    expect(impliedAnswerIndex(e, [false, false, false, false])).toBeNull();
+  });
+
+  it("単一選択: 判定を取り違えると、別の選択肢になる", () => {
+    const e = exam([true, false, false, false], "single");
+    // 肢2(0始まりで1)を「正しい」、肢1を「誤り」と判定した
+    expect(impliedAnswerIndex(e, [false, true, false, false])).toBe(1);
+  });
+
+  it("組合せ: 正しく判定すれば、正解の選択肢になる(問いの向きによらず)", () => {
+    for (let i = 0; i < 20; i++) {
+      for (const flags of patterns(2)) {
+        const q = fake(`q${i}`, 2, "宅建業法", flags);
+        const e = buildExamQuestion(q, DATE, "combo");
+        expect(impliedAnswerIndex(e, truth(flags))).toBe(e.answerIndex);
+      }
+    }
+  });
+
+  it("組合せ: 判定が選択肢のどれにも当たらなければ null", () => {
+    const e = exam([true, true, false, false], "combo");
+    // 3肢を「向きに当てはまる」と判定した
+    expect(impliedAnswerIndex(e, [true, true, true, false])).toBeNull();
+  });
+
+  it("個数: ○と判定した肢の数の選択肢になる", () => {
+    for (let n = 1; n <= 3; n++) {
+      const flags = [0, 1, 2, 3].map((i) => i < n);
+      const e = exam(flags, "count");
+      expect(impliedAnswerIndex(e, truth(flags))).toBe(e.answerIndex);
+    }
+  });
+
+  it("個数: ○0は「なし」、○4で「四つ」がなければ null", () => {
+    const none = exam([false, false, false, false], "count");
+    expect(none.options[none.answerIndex].label).toBe("なし");
+    expect(impliedAnswerIndex(none, [false, false, false, false])).toBe(none.answerIndex);
+    // 「一つ・二つ・三つ・なし」の問いに4肢とも○と判定した → 該当なし
+    expect(impliedAnswerIndex(none, [true, true, true, true])).toBeNull();
   });
 });

@@ -185,3 +185,94 @@ describe("ZenshiEngine — お気に入りの保存失敗(#473)", () => {
     spy.mockRestore();
   });
 });
+
+describe("ZenshiEngine — 判定を先に済ませているとき(preJudge。本試験形式の②)", () => {
+  /** preJudge を渡して描画する。通常の出題と同じ props に、判定済みの値を足すだけ */
+  function setupPre(ci: number, preJudge: boolean) {
+    const onComplete = vi.fn();
+    const onNext = vi.fn();
+    render(
+      <ZenshiEngine
+        question={question}
+        ci={ci}
+        preJudge={preJudge}
+        onTerm={() => {}}
+        lessonOpen={false}
+        onToggleLesson={() => {}}
+        onComplete={onComplete}
+        nextLabel="次へ"
+        onNext={onNext}
+      />,
+    );
+    return { onComplete, onNext };
+  }
+
+  it("判定のボタンを出さない(判定は済んでいる)", () => {
+    setupPre(0, true);
+    expect(screen.queryByRole("button", { name: "◯ 正しい" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "✕ 誤り" })).not.toBeInTheDocument();
+  });
+
+  it("○肢を○と判定済み: 理由の選択から始まり、正しい根拠で満点2/2", () => {
+    const { onComplete } = setupPre(0, true);
+    expect(onComplete).not.toHaveBeenCalled(); // 理由を選ぶまで完了しない
+    fireEvent.click(screen.getByRole("button", { name: "正しい根拠アルファ" }));
+    expect(onComplete).toHaveBeenCalledTimes(1);
+    expect(onComplete).toHaveBeenCalledWith({ pts: 2, max: 2 });
+  });
+
+  it("×肢を×と判定済み: 誤り箇所の選択から始まり、箇所・理由が正しければ3/3", () => {
+    const { onComplete } = setupPre(1, false);
+    fireEvent.click(screen.getByRole("button", { name: "この中間部分が誤り" }));
+    fireEvent.click(screen.getByRole("button", { name: "正しい理由エックス" }));
+    expect(onComplete).toHaveBeenCalledTimes(1);
+    expect(onComplete).toHaveBeenCalledWith({ pts: 3, max: 3 });
+  });
+
+  it("×肢を×と判定済み: 箇所を外すと2/3(通常の出題と同じ配点)", () => {
+    const { onComplete } = setupPre(1, false);
+    fireEvent.click(screen.getByRole("button", { name: "前半は妥当だが" }));
+    fireEvent.click(screen.getByRole("button", { name: "正しい理由エックス" }));
+    expect(onComplete).toHaveBeenCalledWith({ pts: 2, max: 3 });
+  });
+
+  it("○肢を×と判定済み(判定ミス): 開いた時点で0/2で完了し、解説から始まる(1回だけ)", () => {
+    const { onComplete } = setupPre(0, false);
+    expect(onComplete).toHaveBeenCalledTimes(1);
+    expect(onComplete).toHaveBeenCalledWith({ pts: 0, max: 2 });
+    expect(screen.getByRole("button", { name: "次へ" })).toBeInTheDocument();
+    // 解説の見出し(読み上げ用の欄にも同じ文言が出るので、見出しの <b> を指定する)
+    expect(screen.getAllByText(/判定ミス/).some((el) => el.tagName === "B")).toBe(true);
+  });
+
+  it("×肢を○と判定済み(判定ミス): 開いた時点で0/3で完了する", () => {
+    const { onComplete } = setupPre(1, true);
+    expect(onComplete).toHaveBeenCalledTimes(1);
+    expect(onComplete).toHaveBeenCalledWith({ pts: 0, max: 3 });
+  });
+
+  it("判定ミスの肢は、再描画しても二重に完了しない", () => {
+    const onComplete = vi.fn();
+    const props = {
+      question,
+      ci: 0,
+      preJudge: false,
+      onTerm: () => {},
+      lessonOpen: false,
+      onToggleLesson: () => {},
+      nextLabel: "次へ",
+      onNext: () => {},
+    };
+    const { rerender } = render(<ZenshiEngine {...props} onComplete={onComplete} />);
+    // 親が再描画して、onComplete の関数の identity が変わっても、完了は1回だけ
+    rerender(<ZenshiEngine {...props} onComplete={(r) => onComplete(r)} />);
+    rerender(<ZenshiEngine {...props} onComplete={(r) => onComplete(r)} />);
+    expect(onComplete).toHaveBeenCalledTimes(1);
+  });
+
+  it("preJudge を渡さない通常の出題は、これまでどおり判定のボタンから始まる", () => {
+    setup(0);
+    expect(screen.getByRole("button", { name: "◯ 正しい" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "✕ 誤り" })).toBeInTheDocument();
+  });
+});

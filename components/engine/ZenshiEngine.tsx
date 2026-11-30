@@ -33,17 +33,36 @@ type Phase = "judge" | "locate" | "reason" | "explain";
 export function ZenshiEngine({
   question,
   ci,
+  preJudge,
   onTerm,
   lessonOpen,
   onToggleLesson,
   onComplete,
   nextLabel,
   onNext,
-}: EngineCommonProps & { ci: number }) {
+}: EngineCommonProps & {
+  ci: number;
+  /**
+   * 本試験形式(#529)の②用。この肢の判定(○=true / ×=false)を**先に**済ませてあるとき
+   * に渡す。判定の段階を飛ばして、判定の結果に応じた段階(誤り箇所 / 理由 / 解説)から
+   * 始める。判定を誤っていた肢は、開いた時点で 0 点として完了する。
+   * 渡さない(通常の出題)ときの挙動は変わらない。
+   */
+  preJudge?: boolean;
+}) {
   const choice = question.choices![ci];
 
-  const [phase, setPhase] = useState<Phase>("judge");
-  const [judgePick, setJudgePick] = useState<boolean | null>(null);
+  // 判定を先に済ませてあるとき(本試験形式の②)は、判定の段階を飛ばす
+  const initialPhase: Phase =
+    preJudge === undefined
+      ? "judge"
+      : preJudge !== choice.correct
+        ? "explain"
+        : choice.correct
+          ? "reason"
+          : "locate";
+  const [phase, setPhase] = useState<Phase>(initialPhase);
+  const [judgePick, setJudgePick] = useState<boolean | null>(preJudge ?? null);
   const [locatePick, setLocatePick] = useState<number | null>(null);
   const [reasonPick, setReasonPick] = useState<number | null>(null);
   // 理由の並びは item ごとに固定(remount で切り替わる)
@@ -126,6 +145,17 @@ export function ZenshiEngine({
   const finishChoice = (pts: number) => {
     onComplete({ pts, max: choice.correct ? 2 : 3 });
   };
+
+  // 判定を先に済ませていて、その判定が誤りだった肢は、開いた時点で 0 点で完了する
+  // (通常は判定ボタンを押した瞬間に完了する。画面を開くことが、その瞬間にあたる)。
+  // 1回だけ呼ぶ(開発時の effect の二重実行でも二重に保存しない)
+  const preJudgeMissDone = useRef(false);
+  useEffect(() => {
+    if (preJudge === undefined || preJudge === choice.correct) return;
+    if (preJudgeMissDone.current) return;
+    preJudgeMissDone.current = true;
+    onComplete({ pts: 0, max: choice.correct ? 2 : 3 });
+  }, [preJudge, choice.correct, onComplete]);
 
   const currentPts = () => {
     let pts = 0;
