@@ -5,19 +5,19 @@ export const jikoKeiyaku: Question = {
   id: "q146",
   topicId: "q3",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#650 で肢3を×→○に反転(revision 2)。反転後の肢3は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "primary",
+    answerLevel: "primary",
+    note: "【#650 で肢3を×→○に反転(revision 2)。反転後の肢3は、2026-11-30 に AI が e-Gov 法令API v2(asof=2026-04-01・同版)から取得した民法108条1項ただし書の原文と見比べ、条文どおりと確認した。原文は会話で提示し、hiiragi17 が verified: true にするよう指示した。以下は照合の記録】"
       + "Issue #117: 民法108条1項(自己契約・双方代理は、債務の履行と本人があらかじめ許諾した行為を除き、代理権を有しない者がした行為とみなす)・113条1項(無権代理行為は本人の追認がなければ本人に効力を生じない)を根拠に作問した。2026-10-29 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した108条・113条・116条の原文と突き合わせた(AIの下書き照合。hiiragi17 が承認し 2026-10-29 に verified を true にした)。肢の正誤は条文の文言だけで決まり、数値肢は無い(F8 非該当)。kenri-verification.md q146 参照",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】照合に用いた版(RevisionId 129AC0000000089_20260401_506AC0000000033)の施行日が基準日(2026-04-01)と一致するため差分は生じ得ない",
+    driftChecked: "not_required",
+    note: "照合に用いた版(RevisionId 129AC0000000089_20260401_506AC0000000033)の施行日が基準日(2026-04-01)と一致するため差分は生じ得ない",
   },
   category: "権利関係(民法)",
   topic: "自己契約・双方代理",
