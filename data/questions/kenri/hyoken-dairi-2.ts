@@ -5,19 +5,19 @@ export const hyokenDairi2: Question = {
   id: "q103",
   topicId: "q63",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#650 で肢4を×→○に反転(revision 2)。反転後の肢4は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "primary",
+    answerLevel: "primary",
+    note: "【#650 で肢4を×→○に反転(revision 2)。反転後の肢4は、2026-11-30 に AI が e-Gov 法令API v2(asof=2026-04-01・同版)から取得した民法109条2項の原文と見比べ、条文どおりと確認した。原文は会話で提示し、hiiragi17 が verified: true にするよう指示した。以下は照合の記録】"
       + "e-Gov原文で109条1項・2項を確認。1項「第三者に対して他人に代理権を与えた旨を表示した者は、その代理権の範囲内においてその他人が第三者との間でした行為について、その責任を負う。ただし、第三者が、その他人が代理権を与えられていないことを知り、又は過失によって知らなかったときは、この限りでない。」/ 2項「…その他人が第三者との間でその代理権の範囲外の行為をしたときは、第三者がその行為についてその他人の代理権があると信ずべき正当な理由があるときに限り、その行為についての責任を負う。」いずれも一字一句一致。数値そのものが答えになる肢は無いため F8 非該当。docs/verification/kenri-verification.md の照合表を確認し承認(2026-09-14)。",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】既存 hyoken-dairi.ts(q63)と同じ令和8年4月1日施行版。照合に用いた版の施行日が基準日と一致するため差分は生じ得ない",
+    driftChecked: "not_required",
+    note: "既存 hyoken-dairi.ts(q63)と同じ令和8年4月1日施行版。照合に用いた版の施行日が基準日と一致するため差分は生じ得ない",
   },
   category: "権利関係(民法)",
   topic: "表見代理・復代理",
