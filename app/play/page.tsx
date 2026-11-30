@@ -568,6 +568,21 @@ export default function PlayPage() {
             </p>
           </div>
 
+          {/* 本試験形式(4肢を比べて選ぶ→全肢決着)で1問解く入口(#643)。通常の出題とは別画面 */}
+          <button
+            onClick={() => router.push("/exam")}
+            style={{
+              ...outlineButton,
+              width: "100%",
+              minHeight: 48,
+              marginBottom: 16,
+              fontSize: 14,
+              letterSpacing: 3,
+            }}
+          >
+            本試験形式で解く(1問)
+          </button>
+
           {totalItems >= 5 && (
             <div style={{ ...card, marginBottom: 16 }}>
               <Eyebrow>少量で始める</Eyebrow>
