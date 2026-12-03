@@ -4,19 +4,19 @@ import type { Question } from "@/types";
 export const baikaiKeiyaku: Question = {
   id: "q14",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#650 で肢2を×→○に反転(revision 2)。反転後の肢2は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "primary",
+    answerLevel: "primary",
+    note: "【#650 で肢2を×→○に反転(revision 2)。2026-12-03 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した宅建業法34条の2第3項と、反転後の肢2を見比べ、34条の2第3項と一致(専任媒介契約の有効期間は三月を超えることができず、これより長い期間を定めたときは、その期間は三月とする)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "肢1=34条の2第9項(専属専任は1週間に1回以上報告)/肢2=同3項(3か月を超える定めは3か月に短縮・契約は有効)/肢3=施行規則15条の10第1項(専任は7日・専属専任は5日)・同2項(休業日は算入しない)/肢4=34条の2第1項(売買・交換の媒介契約は一般を含め書面の作成・交付義務。記名押印は宅建業者)を条文原文で確認。gyoho-verification.md #138 塊B 参照",
   },
   lawVersion: {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】本則(34条の2)は上記版、登録期間の施行規則15条の10は 332M50004000012_20260401_507M60000802002。いずれも施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない",
+    driftChecked: "not_required",
+    note: "【#650 の反転(revision 2)後、2026-12-03 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の宅建業法34条の2第3項を取得して照合し、not_required に戻した。以下は反転前の記録】本則(34条の2)は上記版、登録期間の施行規則15条の10は 332M50004000012_20260401_507M60000802002。いずれも施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない",
   },
   category: "宅建業法",
   topic: "媒介契約(一般・専任・専属専任)",
