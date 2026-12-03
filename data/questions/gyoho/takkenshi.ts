@@ -4,19 +4,19 @@ import type { Question } from "@/types";
 export const takkenshi: Question = {
   id: "q16",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#650 で肢3を×→○に反転(revision 2)。反転後の肢3は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "primary",
+    answerLevel: "primary",
+    note: "【#650 で肢3を×→○に反転(revision 2)。2026-12-03 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した宅建業法35条4項と、反転後の肢3を見比べ、35条4項と一致(説明をするときは、相手方に対し、宅建士証を提示しなければならない。相手方の請求を要件としない)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "肢1=19条の2(登録の移転は「できる」任意)/肢2=22条の2第3項(有効期間5年)・同2項(交付申請前6月以内の指定講習)/肢3=35条4項(重説時は請求がなくても宅建士証を提示)/肢4=21条柱書・1号(死亡は相続人が知った日から30日)、lesson の登録先=18条1項を条文原文で確認。gyoho-verification.md #138 塊A 参照",
   },
   lawVersion: {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない",
+    driftChecked: "not_required",
+    note: "【#650 の反転(revision 2)後、2026-12-03 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の宅建業法35条4項を取得して照合し、not_required に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない",
   },
   category: "宅建業法",
   topic: "宅建士(登録・宅建士証)",
