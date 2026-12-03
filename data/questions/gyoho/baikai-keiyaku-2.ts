@@ -5,19 +5,19 @@ export const baikaiKeiyaku2: Question = {
   id: "q83",
   revision: 2,
   topicId: "q14",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#650 で肢2を×→○に反転(revision 2)。反転後の肢2は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "primary",
+    answerLevel: "primary",
+    note: "【#650 で肢2を×→○に反転(revision 2)。2026-12-03 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した宅建業法34条の2第9項と、反転後の肢2を見比べ、34条の2第9項と一致(専任媒介契約の業務処理状況の報告は二週間に一回以上。かっこ書の特約を含む専任媒介契約=専属専任は一週間に一回以上)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "34条の2第1項・第3項・第9項(全12項)、施行規則15条の10第1項・第2項の完全な逐語全文を提示(2026-08-10)。省略記号なしで全肢を突合せ済み。docs/verification/gyoho-verification.md #q83 に依拠条文の全文と照合表あり。",
   },
   lawVersion: {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】本則(34条の2)は上記版、登録期間の施行規則15条の10は 332M50004000012_20260401_507M60000802002(q14と同一版)。いずれも施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない",
+    driftChecked: "not_required",
+    note: "【#650 の反転(revision 2)後、2026-12-03 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の宅建業法34条の2第9項を取得して照合し、not_required に戻した。以下は反転前の記録】本則(34条の2)は上記版、登録期間の施行規則15条の10は 332M50004000012_20260401_507M60000802002(q14と同一版)。いずれも施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない",
   },
   category: "宅建業法",
   topic: "媒介契約(一般・専任・専属専任)",
