@@ -5,19 +5,19 @@ export const hachishuSeigen2: Question = {
   id: "q82",
   revision: 2,
   topicId: "q17",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#650 で肢4を×→○に反転(revision 2)。反転後の肢4は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "primary",
+    answerLevel: "primary",
+    note: "【#650 で肢4を×→○に反転(revision 2)。2026-12-03 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した宅建業法39条2項と、反転後の肢4を見比べ、39条2項と一致(買主は手付を放棄して契約を解除できる。解除できなくなるのは「その相手方が契約の履行に着手した後」で、契約締結後の日数による制限は置かれていない)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "38〜42条原文で確認(2026-08-09)。肢1・2=41条の2第1項ただし書(完成物件の保全措置は代金の10分の1超で必要。未完成物件〔41条〕の20分の1〔5%〕とは基準が異なる)/肢3・4=39条2項ただし書(手付による解除は『その相手方が契約の履行に着手した後』はできなくなる。期間の定めはない)。q17(未完成物件・5%基準、Aが着手するまではBが解除できる側)とは逆側(完成物件・10%基準、Bが着手した後はAが解除できなくなる側)を扱う。",
   },
   lawVersion: {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない",
+    driftChecked: "not_required",
+    note: "【#650 の反転(revision 2)後、2026-12-03 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の宅建業法39条2項を取得して照合し、not_required に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない",
   },
   category: "宅建業法",
   topic: "8種制限(手付・保全措置)",
