@@ -4,19 +4,19 @@ import type { Question } from "@/types";
 export const hachishuSeigen: Question = {
   id: "q17",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#650 で肢3を×→○に反転(revision 2)。反転後の肢3は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "primary",
+    answerLevel: "primary",
+    note: "【#650 で肢3を×→○に反転(revision 2)。2026-12-03 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した宅建業法38条1項・2項と、反転後の肢3を見比べ、38条1項・2項と一致(合算額が代金の十分の二をこえる定めはしてはならず、これに反する特約は十分の二をこえる部分について無効)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "肢1=39条1項(代金の2割超の手付は受領不可)・同3項(買主に不利な特約は無効)→承諾でも1,000万〔4000万の2割=800万超〕は不可/肢2=39条2項(自ら売主の手付は解約手付。相手方の履行着手前は買主放棄・売主倍額提供で解除)/肢3=38条(損害賠償予定+違約金は2割まで・超過部分のみ無効)/肢4=41条1項ただし書(未完成は手付金等が代金の百分の五以下かつ政令で定める額以下でなければ保全必要。300万>5%の200万で必要)を条文原文で確認。lesson の保全不要額『1,000万円』は施行令3条の5(法41条1項ただし書及び41条の2第1項ただし書の政令で定める額=千万円)の原文で確認済み。gyoho-verification.md #139 塊D・E 参照",
   },
   lawVersion: {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】本則(38・39・41・41条の2)は基準日版。施行令3条の5(保全不要額1,000万)は原文にRevisionIdの記載がなく、宅地建物取引業法施行令(昭和39年政令第383号)の現在施行版として識別(基準日と一致)",
+    driftChecked: "not_required",
+    note: "【#650 の反転(revision 2)後、2026-12-03 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の宅建業法38条1項・2項を取得して照合し、not_required に戻した。以下は反転前の記録】本則(38・39・41・41条の2)は基準日版。施行令3条の5(保全不要額1,000万)は原文にRevisionIdの記載がなく、宅地建物取引業法施行令(昭和39年政令第383号)の現在施行版として識別(基準日と一致)",
   },
   category: "宅建業法",
   topic: "8種制限(手付・保全措置)",
