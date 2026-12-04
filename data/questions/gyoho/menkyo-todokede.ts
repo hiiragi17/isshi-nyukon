@@ -4,15 +4,15 @@ import type { Question } from "@/types";
 export const menkyoTodokede: Question = {
   id: "q72",
   revision: 2,
-  verified: false,
-  source: { level: "unverified", note: "【#650 で肢3を×→○に反転(revision 2)。反転後の肢3は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+  verified: true,
+  source: { level: "primary", note: "【#650 で肢3を×→○に反転(revision 2)。2026-12-04 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した宅建業法11条と、反転後の肢3を見比べ、11条1項5号・2項と一致(宅建業を廃止した場合は1項5号に該当し、1項3号から5号までの規定により届出があったときは免許は効力を失う。肢の「廃業の届出をした場合、免許はその届出があった時に効力を失う」と整合)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "宅建業法の条文原文を提示し突合せ" },
   lawVersion: {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日と一致するため、差分は生じない",
+    driftChecked: "not_required",
+    note: "【#650 の反転(revision 2)後、2026-12-04 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の宅建業法11条を取得して照合し、not_required に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日と一致するため、差分は生じない",
   },
   category: "宅建業法",
   topic: "免許の届出・免許換え(変更・廃業・取引結了)",
