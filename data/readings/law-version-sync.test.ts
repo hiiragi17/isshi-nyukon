@@ -111,10 +111,10 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
   },
   "q34/q89": {
     diff: {
-      driftChecked: { reading: "checked", question: "not_required" },
+      driftChecked: { reading: "checked", question: "unchecked" },
     },
     reason:
-      "q89 は宅建業法本則(70条・79条・84条)だけに依拠し、版の施行日が基準日と一致するので not_required。読み物は q34 と同じく行政手続法13条(基準日より前に施行された版)も引用するため checked。",
+      "#650 で q89 の肢3を×→○に反転(revision 2)し、反転後の肢3を原文で照合し直すまで driftChecked を unchecked に戻している(反転前は not_required: q89 は宅建業法本則(70条・79条・84条)だけに依拠し、版の施行日が基準日と一致していた)。読み物は q34 と同じく行政手続法13条(基準日より前に施行された版)も引用するため checked のまま。q89 が人の承認を経て verified: true に戻るとき、この例外を not_required の記述に戻す(question: \"not_required\")。",
   },
   "q48/q97": {
     diff: {
