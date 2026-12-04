@@ -4,19 +4,19 @@ import type { Question } from "@/types";
 export const juugyoushaMeibo: Question = {
   id: "q75",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#650 で肢4を×→○に反転(revision 2)。反転後の肢4は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "mirrored",
+    answerLevel: "primary",
+    note: "【#650 で肢4を×→○に反転(revision 2)。2026-12-04 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した宅建業法50条2項・施行規則19条3項と、反転後の肢4を見比べ、法50条2項・施行規則19条3項と一致(案内所等の届出は、あらかじめ、業務を開始する日の十日前までに提出する)。肢の「契約の申込みを受ける案内所」が31条の3第1項の省令で定める場所(規則15条の5の2)に当たる点は、15条の5の2の原文で確認したことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "4肢の根拠(法48条・50条、規則17条の2・19条)と標識6種の様式は primary で照合済み。ただし lesson の従業者名簿の運用2点(一時的従事者も記載 / 事由発生から2週間以内)は自治体配布版の様式第8号の2 に依拠しており mirrored。問題単位では弱い側に倒す",
   },
   lawVersion: {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】宅建業法・施行規則とも施行日が法令基準日と一致(施行規則 332M50004000012_20260401_507M60000802002)",
+    driftChecked: "not_required",
+    note: "【#650 の反転(revision 2)後、2026-12-04 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の宅建業法50条2項・施行規則19条3項を取得して照合し、not_required に戻した。以下は反転前の記録】宅建業法・施行規則とも施行日が法令基準日と一致(施行規則 332M50004000012_20260401_507M60000802002)",
   },
   category: "宅建業法",
   topic: "従業者名簿の記載事項・標識の様式",
