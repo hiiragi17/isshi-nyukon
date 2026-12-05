@@ -4,15 +4,15 @@ import type { Question } from "@/types";
 export const gyoushaMeibo: Question = {
   id: "q74",
   revision: 2,
-  verified: false,
-  source: { level: "unverified", note: "【#650 で肢2を×→○に反転(revision 2)。反転後の肢2は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+  verified: true,
+  source: { level: "primary", note: "【#650 で肢2を×→○に反転(revision 2)。2026-12-05 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した宅建業法9条1項・4条1項と、反転後の肢2を見比べ、9条1項・4条1項6号と一致(変更の届出の対象は4条1項1号から5号までに掲げる事項で、6号の「他に事業を行つているときは、その事業の種類」は含まれない)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "宅建業法・同施行規則の条文原文を提示し突合せ(各肢の結論を決める文言は逐語で照合)" },
   lawVersion: {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】宅建業法・施行規則とも施行日が法令基準日と一致(施行規則 332M50004000012_20260401_507M60000802002)",
+    driftChecked: "not_required",
+    note: "【#650 の反転(revision 2)後、2026-12-05 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の宅建業法9条1項・4条1項を取得して照合し、not_required に戻した。以下は反転前の記録】宅建業法・施行規則とも施行日が法令基準日と一致(施行規則 332M50004000012_20260401_507M60000802002)",
   },
   category: "宅建業法",
   topic: "宅建業者名簿と変更の届出",
