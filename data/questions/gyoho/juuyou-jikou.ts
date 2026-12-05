@@ -4,19 +4,19 @@ import type { Question } from "@/types";
 export const juuyouJikou: Question = {
   id: "q12",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#650 で肢2を×→○に反転(revision 2)。反転後の肢2は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "primary",
+    answerLevel: "primary",
+    note: "【#650 で肢2を×→○に反転(revision 2)。2026-12-05 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した宅建業法35条6項と、反転後の肢2を見比べ、35条6項と一致(相手方等が宅建業者の場合、1項の「宅地建物取引士をして…交付して説明をさせなければ」は「交付しなければ」と読み替えられ、説明は不要となるが書面の交付は必要)。表のセル対応は取得した原文の並びからの読み取りことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "肢1=35条4項(重説時は請求がなくても宅建士証を提示)/肢2=35条6項(相手方が業者のとき前二項〔4項提示・5項記名〕は不適用、第一項は「交付して説明をさせ」→「交付し」に読替え=書面交付は必要)/肢3=35条1項柱書(相手方は「取得し、又は借りようとしている」者=買主・借主で売主は対象外)/肢4=35条1項4号(飲用水・電気・ガス等の供給施設の整備状況は貸借の除外がない)を条文原文で確認。gyoho-verification.md #138 塊C 参照",
   },
   lawVersion: {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない",
+    driftChecked: "not_required",
+    note: "【#650 の反転(revision 2)後、2026-12-05 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の宅建業法35条6項を取得して照合し、not_required に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない",
   },
   category: "宅建業法",
   topic: "重要事項の説明(35条)",
