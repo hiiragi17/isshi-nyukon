@@ -4,19 +4,19 @@ import type { Question } from "@/types";
 export const juugyoushaHyoushiki: Question = {
   id: "q38",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#650 で肢3を×→○に反転(revision 2)。反転後の肢3は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "primary",
+    answerLevel: "primary",
+    note: "【#650 で肢3を×→○に反転(revision 2)。2026-12-05 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した施行規則18条3項と、反転後の肢3を見比べ、施行規則18条3項と一致(各事業年度の末日をもつて閉鎖し、閉鎖後五年間〔自ら売主となる新築住宅に係るものにあつては十年間〕保存)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "肢1=48条(従業者証明書の携帯・提示を義務づけ、宅建士証による代替の定めはない=代替不可)/肢2=48条3項・4項+施行規則17条の2第4項(名簿は最終記載日から10年保存・請求で閲覧)/肢3=施行規則18条3項(帳簿は各事業年度末日に閉鎖し閉鎖後5年、自ら売主の新築住宅に係るものは10年。肢は原則と例外が逆)/肢4=50条1項+施行規則19条(標識は事務所のほか一団の分譲の物件所在地にも)を条文原文で確認。F8: 肢3の誤り箇所『10年/5年』は規則18条3項で確定。48条・50条・規則17条の2・19条は #121、49条・規則18条 は #139 で受領。gyoho-verification.md #139 塊F 参照",
   },
   lawVersion: {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】本則(48条・49条・50条)および施行規則(17条の2・18条・19条)の版はいずれも基準日一致(規則 332M50004000012_20260401_507M60000802002)",
+    driftChecked: "not_required",
+    note: "【#650 の反転(revision 2)後、2026-12-05 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の施行規則18条3項を取得して照合し、not_required に戻した。以下は反転前の記録】本則(48条・49条・50条)および施行規則(17条の2・18条・19条)の版はいずれも基準日一致(規則 332M50004000012_20260401_507M60000802002)",
   },
   category: "宅建業法",
   topic: "従業者証明書・名簿・帳簿・標識",
