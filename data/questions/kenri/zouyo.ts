@@ -4,19 +4,19 @@ import type { Question } from "@/types";
 export const zouyo: Question = {
   id: "q144",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#650 で肢4を×→○に反転(revision 2)。反転後の肢4は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "primary",
+    answerLevel: "primary",
+    note: "【#650 で肢4を×→○に反転(revision 2)。2026-12-06 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した民法552条と、反転後の肢4を見比べ、552条と一致(定期の給付を目的とする贈与は、贈与者又は受贈者の死亡によって効力を失う。受贈者が死亡したときも失う)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "民法549条〜554条の原文を e-Gov 法令API v2(2026-10-28、asof=2026-04-01 で取得。law_revision_id=129AC0000000089_20260401_506AC0000000033)で確認。AI が取得した原文との照合。承認者(hiiragi17)の指示により verified: true(2026-10-28)。肢1=550条/肢2=553条/肢3=554条/肢4=552条。kenri-verification.md q144 参照",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない。改正の経緯(改正法・施行日)は取得した条文に記載がないため、問題・解説に書いていない",
+    driftChecked: "not_required",
+    note: "【#650 の反転(revision 2)後、2026-12-06 に同じ版(RevisionId 129AC0000000089_20260401_506AC0000000033)の民法552条を取得して照合し、not_required に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない。改正の経緯(改正法・施行日)は取得した条文に記載がないため、問題・解説に書いていない",
   },
   category: "権利関係(民法)",
   topic: "贈与(書面によらない贈与の解除・負担付贈与・死因贈与・定期贈与)",
