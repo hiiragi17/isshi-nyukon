@@ -121,7 +121,7 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     diff: {
       revisionId: { reading: "325AC0000000226_20260605_508AC0000000031", question: "325AC0000000226_20260401_508AC0000000002" },
       verifiedAgainst: { reading: "2026-06-05", question: "2026-04-01" },
-      driftChecked: { reading: "checked", question: "unchecked" },
+      driftChecked: { reading: "checked", question: "not_required" },
     },
     reason:
       "読み物と q28 は地方税法の令和8年6月5日施行版で照合し、基準日版と該当条が逐語一致することを確認して checked。q110・q167・q168 は基準日版(令和8年4月1日施行)そのもので照合したので not_required。照合に使った版が違うだけで、基準日時点の内容は同じことを確認済み。",
