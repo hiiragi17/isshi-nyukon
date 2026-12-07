@@ -4,19 +4,19 @@ import type { Question } from "@/types";
 export const futouRitoku: Question = {
   id: "q143",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#650 で肢4を×→○に反転(revision 2)。反転後の肢4は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "primary",
+    answerLevel: "primary",
+    note: "【#650 で肢4を×→○に反転(revision 2)。2026-12-06 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した民法702条1項・3項と、反転後の肢4を見比べ、702条1項・3項と一致(本人の意思に反して事務管理をしたときは、本人が現に利益を受けている限度においてのみ、有益な費用の償還請求の規定を適用する)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "民法697条〜702条・703条〜708条の原文を e-Gov 法令API v2(2026-10-28、asof=2026-04-01 で取得。law_revision_id=129AC0000000089_20260401_506AC0000000033)で確認。AI が取得した原文との照合。承認者(hiiragi17)の指示により verified: true(2026-10-28)。肢1=705条/肢2=708条/肢3=704条/肢4=702条1項・3項。kenri-verification.md q143 参照",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない。改正の経緯(改正法・施行日)は取得した条文に記載がないため、問題・解説に書いていない",
+    driftChecked: "not_required",
+    note: "【#650 の反転(revision 2)後、2026-12-06 に同じ版(RevisionId 129AC0000000089_20260401_506AC0000000033)の民法702条1項・3項を取得して照合し、not_required に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない。改正の経緯(改正法・施行日)は取得した条文に記載がないため、問題・解説に書いていない",
   },
   category: "権利関係(民法)",
   topic: "不当利得・事務管理(返還請求の制限・費用償還)",
