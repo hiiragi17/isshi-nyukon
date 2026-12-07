@@ -155,7 +155,7 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     diff: {
       revisionId: { reading: "332AC0000000026_20260625_508AC0000000012", question: "332AC0000000026_20260401_508AC0000000012" },
       verifiedAgainst: { reading: "2026-06-25", question: "2026-04-01" },
-      driftChecked: { reading: "analysed", question: "unchecked" },
+      driftChecked: { reading: "analysed", question: "not_required" },
     },
     reason:
       "読み物と q52 は所得税法(令和8年6月25日施行版。analysed)。q111 は租税特別措置法36条の2(基準日版。not_required)に依拠しており、法令が違う。",
