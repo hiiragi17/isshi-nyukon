@@ -14,19 +14,19 @@ import type { Question } from "@/types";
 export const chiekiken: Question = {
   id: "q126",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#650 で肢2を×→○に反転(revision 2)。反転後の肢2は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "primary",
+    answerLevel: "primary",
+    note: "【#650 で肢2を×→○に反転(revision 2)。2026-12-08 に AI が e-Gov 法令API v2(RevisionId 129AC0000000089_20260401_506AC0000000033)から取得した民法281条2項と、反転後の肢2を見比べ、281条2項と一致(地役権は、要役地から分離して譲り渡すことができない。承諾の有無や有償・無償による例外は条文に無い)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "4肢の正誤とも、提示された民法の原文(e-Gov。2026-10-15提示)で確認した: 肢1=281条1項 / 肢2=281条2項 / 肢3=283条 / 肢4=284条1項。lesson の280条(地役権の内容)も原文で確認。時効取得の期間を定める163条は原文が未提示のため、問題・解説には書いていない。数値そのものが答えになる肢は無いため F8 非該当。kenri-verification.md q126 参照",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】照合に用いた版の施行日(令和8年4月1日)が試験の法令基準日(2026-04-01)と一致するため、版ドリフトは生じ得ない",
+    driftChecked: "not_required",
+    note: "【#650 の反転(revision 2)後、2026-12-08 に同じ版(RevisionId 129AC0000000089_20260401_506AC0000000033)の民法281条2項を取得して照合し、not_required に戻した。以下は反転前の記録】照合に用いた版の施行日(令和8年4月1日)が試験の法令基準日(2026-04-01)と一致するため、版ドリフトは生じ得ない",
   },
   category: "権利関係(民法)",
   topic: "地役権",
