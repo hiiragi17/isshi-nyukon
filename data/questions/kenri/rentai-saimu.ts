@@ -4,10 +4,10 @@ import type { Question } from "@/types";
 export const rentaiSaimu: Question = {
   id: "q68",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "【#650 で肢4を×→○に反転(revision 2)。反転後の肢4は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "mirrored",
+    note: "【#650 で肢4を×→○に反転(revision 2)。2026-12-08 に AI が e-Gov 法令API v2(RevisionId 129AC0000000089_20260401_506AC0000000033)から取得した民法441条と、反転後の肢4を見比べ、441条と一致(免除は438条・439条1項・440条の例外に当たらないため、Bに対する免除はC・Dに効力を生じない。ただし書の別段の意思表示がある場合を除く)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "条文・判例とも複数の独立した公開ソースで文言一致を確認(e-Gov に到達できず)",
   },
   category: "権利関係(民法)",
