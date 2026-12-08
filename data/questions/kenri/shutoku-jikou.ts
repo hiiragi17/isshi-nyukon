@@ -4,10 +4,10 @@ import type { Question } from "@/types";
 export const shutokuJikou: Question = {
   id: "q66",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "【#650 で肢3を×→○に反転(revision 2)。反転後の肢3は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "mirrored",
+    note: "【#650 で肢3を×→○に反転(revision 2)。2026-12-08 に AI が e-Gov 法令API v2(RevisionId 129AC0000000089_20260401_506AC0000000033)から取得した民法162条2項と、反転後の肢3を見比べ、162条2項と一致(善意無過失は「その占有の開始の時に」求められ、期間満了まで継続することは要件とされていない)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "条文・判例とも複数の独立した公開ソースで文言一致を確認(e-Gov に到達できず)",
   },
   category: "権利関係(民法)",
