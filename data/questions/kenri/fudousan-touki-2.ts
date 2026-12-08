@@ -56,9 +56,9 @@ export const fudousanTouki2: Question = {
     },
     {
       segments: [
-        "AB間で合意があっても、",
-        "抵当権設定登記について、",
-        "Bが単独で申請することはできない。",
+        "AB間でBが単独で申請してよい旨の合意をしても、",
+        "その合意だけを理由として、",
+        "Bが抵当権設定登記を単独で申請することはできない。",
       ],
       correct: true,
       reasons: [
