@@ -4,18 +4,18 @@ import type { Question } from "@/types";
 export const shakuchi: Question = {
   id: "q70",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "【#650 で肢4を×→○に反転(revision 2)。反転後の肢4は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "primary",
+    note: "【#650 で肢4を×→○に反転(revision 2)。2026-12-08 に AI が e-Gov 法令API v2(RevisionId 403AC0000000090_20260521_504AC0000000048)から取得した借地借家法22条1項と、反転後の肢4を見比べ、22条1項と一致(存続期間50年は「五十年以上」に当たり、更新・築造による延長・買取請求をしない旨を定めることができる)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "借地借家法の条文原文を提示し突合せ",
   },
   lawVersion: {
     revisionId: "403AC0000000090_20260521",
     verifiedAgainst: "2026-05-21",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】照合に用いた版は基準日より50日新しい。差分は第4章のみで本問に影響しないと判断したが、時点指定による機械的な差分取得は未実施",
+    driftChecked: "analysed",
+    note: "【#650 の反転(revision 2)後、2026-12-08 に同じ版(RevisionId 403AC0000000090_20260521_504AC0000000048)の借地借家法22条1項を取得して照合し、analysed に戻した。以下は反転前の記録】照合に用いた版は基準日より50日新しい。差分は第4章のみで本問に影響しないと判断したが、時点指定による機械的な差分取得は未実施",
   },
   category: "権利関係(民法)",
   topic: "借地借家法(借地の対抗力・建物買取請求権・定期借地権)",
