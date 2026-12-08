@@ -4,18 +4,18 @@ import type { Question } from "@/types";
 export const shakka: Question = {
   id: "q71",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "【#650 で肢2を×→○に反転(revision 2)。反転後の肢2は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "primary",
+    note: "【#650 で肢2を×→○に反転(revision 2)。2026-12-08 に AI が e-Gov 法令API v2(RevisionId 403AC0000000090_20260521_504AC0000000048)から取得した借地借家法26条1項・28条と、反転後の肢2を見比べ、26条1項・28条と一致(賃貸人の更新拒絶の通知は期間満了の1年前から6か月前までの間にする必要があり、かつ、正当の事由があると認められる場合でなければすることができない)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "借地借家法の条文原文を提示し突合せ",
   },
   lawVersion: {
     revisionId: "403AC0000000090_20260521",
     verifiedAgainst: "2026-05-21",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】照合に用いた版は基準日より50日新しい。差分は第4章のみで本問に影響しないと判断したが、時点指定による機械的な差分取得は未実施",
+    driftChecked: "analysed",
+    note: "【#650 の反転(revision 2)後、2026-12-08 に同じ版(RevisionId 403AC0000000090_20260521_504AC0000000048)の借地借家法26条1項・28条を取得して照合し、analysed に戻した。以下は反転前の記録】照合に用いた版は基準日より50日新しい。差分は第4章のみで本問に影響しないと判断したが、時点指定による機械的な差分取得は未実施",
   },
   category: "権利関係(民法)",
   topic: "借地借家法(借家の対抗力・正当事由・造作買取請求権)",
