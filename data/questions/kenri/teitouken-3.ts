@@ -5,19 +5,19 @@ export const teitouken3: Question = {
   id: "q147",
   revision: 2,
   topicId: "q19",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#650 で肢4を×→○に反転(revision 2)。反転後の肢4は未照合のため unverified に戻した。以下は反転前(revision 1)の照合記録】"
+    level: "primary",
+    answerLevel: "primary",
+    note: "【#650 で肢4を×→○に反転(revision 2)。2026-12-09 に AI が e-Gov 法令API v2(RevisionId 129AC0000000089_20260401_506AC0000000033)から取得した民法380条と、反転後の肢4を見比べ、380条と一致(保証人は、抵当不動産を買い受けた場合でも、抵当権消滅請求をすることができない)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "Issue #117: 民法389条1項(抵当権設定後に築造された建物の一括競売。優先権は土地の代価についてのみ)・379条(第三取得者の抵当権消滅請求)・380条(主たる債務者・保証人とその承継人は請求できない)・382条(差押えの効力が生ずる前にしなければならない)を根拠に作問した。2026-10-29 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した379条・380条・382条・386条・389条の原文と突き合わせた(AIの下書き照合。hiiragi17 が承認し 2026-10-29 に verified を true にした)。肢の正誤は条文の文言だけで決まり、数値肢は無い(F8 非該当)。kenri-verification.md q147 参照",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#650 の反転(revision 2)に伴い、照合し直すまで unchecked に戻した。以下は反転前の記録】照合に用いた版(RevisionId 129AC0000000089_20260401_506AC0000000033)の施行日が基準日(2026-04-01)と一致するため差分は生じ得ない",
+    driftChecked: "not_required",
+    note: "【#650 の反転(revision 2)後、2026-12-09 に同じ版(RevisionId 129AC0000000089_20260401_506AC0000000033)の民法380条を取得して照合し、not_required に戻した。以下は反転前の記録】照合に用いた版(RevisionId 129AC0000000089_20260401_506AC0000000033)の施行日が基準日(2026-04-01)と一致するため差分は生じ得ない",
   },
   category: "権利関係(民法)",
   topic: "抵当権(一括競売・抵当権消滅請求)",
