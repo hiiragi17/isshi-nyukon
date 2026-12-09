@@ -171,9 +171,10 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     diff: {
       revisionId: { reading: "419AC0000000066_20251001_505AC0000000053", question: "411AC0000000081_20250601_504AC0000000068" },
       verifiedAgainst: { reading: "2025-10-01", question: "2025-06-01" },
+      driftChecked: { reading: "checked", question: "unchecked" },
     },
     reason:
-      "q122 は品確法2条2項(令和7年6月1日施行版)を代表の版として記録している。読み物は q35・q175 と同じ住宅瑕疵担保履行法の版を代表にしている。",
+      "q122 は品確法2条2項(令和7年6月1日施行版)を代表の版として記録している。読み物は q35・q175 と同じ住宅瑕疵担保履行法の版を代表にしている。#650 で q122 の肢1を×→○に反転(revision 2)し、反転後の肢1を原文で照合し直すまで driftChecked を unchecked に戻しているので、driftChecked も読み物(checked)と食い違う。q122 が人の承認を経て verified: true に戻るとき、driftChecked の行とこの説明を消す。",
   },
   "q65/q65": {
     diff: {
