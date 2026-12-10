@@ -204,6 +204,13 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "問題 q67 の lawVersion が未記録(版の記録を入れる前の問題)。読み物だけが版を記録している。",
   },
+  "q20/q20": {
+    diff: {
+      driftChecked: { reading: "unchecked", question: "checked" },
+    },
+    reason:
+      "読み物は38条1項・2項・4項を版の記載のない提示原文で引用しており、照合した版との一致が未確認のため unchecked。問題は照合した版の条文だけに依拠して checked。",
+  },
   "q70/q70": {
     diff: {
       revisionId: { reading: undefined, question: "403AC0000000090_20260521" },
