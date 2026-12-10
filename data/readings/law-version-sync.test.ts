@@ -118,13 +118,6 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q97 は都市計画法の別の条文(8条・15条・15条の2・18条)に依拠し、現行版(令和8年5月27日施行)を版として記録している(基準日時点の版との突き合わせの経緯は q97 の note)。読み物は q48 と同じ令和7年6月4日施行版を記録している。扱う条文と照合の経緯が違う。#698 で q97 の肢2を反転前に戻し、肢3を○→×に反転(revision 3)し、反転後の肢3を原文で照合し直すまで driftChecked を unchecked に戻している(読み物は checked のまま)。q97 が承認を経て verified: true に戻るとき、driftChecked の行とこの一文を消す。",
   },
-  "q69/q98": {
-    diff: {
-      driftChecked: { reading: "unchecked", question: "checked" },
-    },
-    reason:
-      "読み物は昭和55年建設省告示第1800号(採光の緩和)に依拠し、告示の基準日時点の版を特定できていないため unchecked。q98 は告示に依拠せず、建築基準法・同施行令の版で checked。",
-  },
   "q28/q110": {
     diff: {
       revisionId: { reading: "325AC0000000226_20260605_508AC0000000031", question: "325AC0000000226_20260401_508AC0000000002" },
