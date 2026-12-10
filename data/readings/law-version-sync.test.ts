@@ -113,9 +113,10 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     diff: {
       revisionId: { reading: "343AC0000000100_20250604_507AC0000000051", question: "343AC0000000100_20260527_508AC0000000023" },
       verifiedAgainst: { reading: "2025-06-04", question: "2026-05-27" },
+      driftChecked: { reading: "checked", question: "unchecked" },
     },
     reason:
-      "q97 は都市計画法の別の条文(8条・15条・15条の2・18条)に依拠し、現行版(令和8年5月27日施行)を版として記録している(基準日時点の版との突き合わせの経緯は q97 の note)。読み物は q48 と同じ令和7年6月4日施行版を記録している。扱う条文と照合の経緯が違う。",
+      "q97 は都市計画法の別の条文(8条・15条・15条の2・18条)に依拠し、現行版(令和8年5月27日施行)を版として記録している(基準日時点の版との突き合わせの経緯は q97 の note)。読み物は q48 と同じ令和7年6月4日施行版を記録している。扱う条文と照合の経緯が違う。#698 で q97 の肢2を反転前に戻し、肢3を○→×に反転(revision 3)し、反転後の肢3を原文で照合し直すまで driftChecked を unchecked に戻している(読み物は checked のまま)。q97 が承認を経て verified: true に戻るとき、driftChecked の行とこの一文を消す。",
   },
   "q69/q98": {
     diff: {
