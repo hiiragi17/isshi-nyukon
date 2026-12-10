@@ -88,13 +88,6 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "#698 で q9 の肢4を反転前に戻し、肢2を○→×に反転(revision 3)し、反転後の肢2を原文で照合し直すまで driftChecked を unchecked に戻している。読み物の記述は変えていないので not_required のまま。q9 が承認を経て verified: true に戻るとき、この例外を消す。",
   },
-  "q8/q8": {
-    diff: {
-      driftChecked: { reading: "checked", question: "unchecked" },
-    },
-    reason:
-      "#698 で q8 の肢4を反転前に戻し、肢1を○→×に反転(revision 3)し、反転後の肢1を原文で照合し直すまで driftChecked を unchecked に戻している。読み物の記述は変えていないので checked のまま。q8 が承認を経て verified: true に戻るとき、この例外を消す。",
-  },
   "q34/q89": {
     diff: {
       driftChecked: { reading: "checked", question: "not_required" },
