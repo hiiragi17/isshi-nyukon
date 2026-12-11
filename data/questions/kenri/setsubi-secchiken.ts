@@ -15,11 +15,11 @@ import type { Question } from "@/types";
 export const setsubiSecchiken: Question = {
   id: "q127",
   revision: 3,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#698 で、#650 で×→○に反転していた肢2を反転前(revision 1)の文言に戻し、肢3を○→×に反転した(revision 3)。反転後の肢3は未照合のため unverified に戻した。以下はそれまでの照合記録】"
+    level: "primary",
+    answerLevel: "primary",
+    note: "【#698 で、#650 で×→○に反転していた肢2を反転前(revision 1)の文言に戻し、肢3を○→×に反転した(revision 3)。2026-12-11 に AI が e-Gov 法令API v2(RevisionId 129AC0000000089_20260401_506AC0000000033)から取得した民法213条の2第5項(令和8年4月1日施行時点)と、反転後の肢3を見比べ、213条の2第5項ただし書と一致(他の土地に設備を設置する者は「一年ごとにその償金を支払うことができる」ので、一年ごとに支払うことはできないとする本肢は誤り)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。肢2は revision 1 の文言・照合のとおり。以下はそれまでの照合記録】"
       + "【#650 で肢2を×→○に反転(revision 2)。2026-12-09 に AI が e-Gov 法令API v2(RevisionId 129AC0000000089_20260401_506AC0000000033)から取得した民法213条の2第2項と、反転後の肢2を見比べ、213条の2第2項と一致(設備の設置の場所及び方法は、他の土地等のために損害が最も少ないものを選ばなければならない)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "4肢の正誤とも、提示された民法の原文(e-Gov。2026-10-15提示)で確認した: 肢1=213条の2第1項・3項 / 肢2=同条2項 / 肢3=同条5項 / 肢4=同条7項。解説の同条4項・6項も原文で確認。数値そのものが答えになる肢は無いため F8 非該当(肢3の『一年ごと』は、正しい(○)肢の記述)。kenri-verification.md q127 参照",
   },
@@ -27,8 +27,8 @@ export const setsubiSecchiken: Question = {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#698 の反転(revision 3)に伴い、照合し直すまで unchecked に戻した。以下はそれまでの記録】【#650 の反転(revision 2)後、2026-12-09 に同じ版(RevisionId 129AC0000000089_20260401_506AC0000000033)の民法213条の2第2項を取得して照合し、not_required に戻した。以下は反転前の記録】照合に用いた版の施行日(令和8年4月1日)が試験の法令基準日(2026-04-01)と一致するため、版ドリフトは生じ得ない",
+    driftChecked: "not_required",
+    note: "【#698 の反転(revision 3)後、2026-12-11 に同じ版(RevisionId 129AC0000000089_20260401_506AC0000000033)の民法213条の2第5項(令和8年4月1日施行時点)を取得して照合し、not_required に戻した。以下はそれまでの記録】【#650 の反転(revision 2)後、2026-12-09 に同じ版(RevisionId 129AC0000000089_20260401_506AC0000000033)の民法213条の2第2項を取得して照合し、not_required に戻した。以下は反転前の記録】照合に用いた版の施行日(令和8年4月1日)が試験の法令基準日(2026-04-01)と一致するため、版ドリフトは生じ得ない",
   },
   category: "権利関係(民法)",
   topic: "継続的給付のための設備の設置権等",
