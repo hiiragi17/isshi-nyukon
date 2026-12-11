@@ -4,8 +4,8 @@ import type { Question } from "@/types";
 export const shiyouTaishaku: Question = {
   id: "q67",
   revision: 3,
-  verified: false,
-  source: { level: "unverified", note: "【#698 で、#650 で×→○に反転していた肢2を反転前(revision 1)の文言に戻し、肢1を○→×に反転した(revision 3)。反転後の肢1は未照合のため unverified に戻した。以下はそれまでの照合記録】"
+  verified: true,
+  source: { level: "mirrored", note: "【#698 で、#650 で×→○に反転していた肢2を反転前(revision 1)の文言に戻し、肢1を○→×に反転した(revision 3)。2026-12-11 に AI が e-Gov 法令API v2(RevisionId 129AC0000000089_20260401_506AC0000000033)から取得した民法593条(令和8年4月1日施行時点)と、反転後の肢1を見比べ、593条と一致(使用貸借は、当事者の一方がある物を引き渡すことを約し、相手方が返還をすることを約することによって「その効力を生ずる」諾成契約なので、目的物の受取りで初めて効力を生ずる要物契約とする本肢は誤り)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。肢2は revision 1 の文言・照合のとおり。以下はそれまでの照合記録】"
       + "【#650 で肢2を×→○に反転(revision 2)。2026-12-08 に AI が e-Gov 法令API v2(RevisionId 129AC0000000089_20260401_506AC0000000033)から取得した民法597条3項と、反転後の肢2を見比べ、597条3項と一致(使用貸借は、借主の死亡によって終了する)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "条文・判例とも複数の独立した公開ソースで文言一致を確認(e-Gov に到達できず)" },
   category: "権利関係(民法)",
