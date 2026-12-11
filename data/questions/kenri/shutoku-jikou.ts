@@ -4,10 +4,10 @@ import type { Question } from "@/types";
 export const shutokuJikou: Question = {
   id: "q66",
   revision: 3,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "【#698 で、#650 で×→○に反転していた肢3を反転前(revision 1)の文言に戻し、肢4を○→×に反転した(revision 3)。反転後の肢4は未照合のため unverified に戻した。以下はそれまでの照合記録】"
+    level: "mirrored",
+    note: "【#698 で、#650 で×→○に反転していた肢3を反転前(revision 1)の文言に戻し、肢4を○→×に反転した(revision 3)。2026-12-10 に AI が e-Gov 法令API v2(RevisionId 129AC0000000089_20260401_506AC0000000033)から取得した民法187条(令和8年4月1日施行時点)と、反転後の肢4を見比べ、187条2項と一致(前の占有者の占有を併せて主張する場合には「その瑕疵をも承継する」ので、併せて主張しても瑕疵は承継しないとする本肢は誤り)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。肢3は revision 1 の文言・照合のとおり。以下はそれまでの照合記録】"
       + "【#650 で肢3を×→○に反転(revision 2)。2026-12-08 に AI が e-Gov 法令API v2(RevisionId 129AC0000000089_20260401_506AC0000000033)から取得した民法162条2項と、反転後の肢3を見比べ、162条2項と一致(善意無過失は「その占有の開始の時に」求められ、期間満了まで継続することは要件とされていない)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "条文・判例とも複数の独立した公開ソースで文言一致を確認(e-Gov に到達できず)",
   },
