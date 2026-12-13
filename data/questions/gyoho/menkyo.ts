@@ -4,11 +4,11 @@ import type { Question } from "@/types";
 export const menkyo: Question = {
   id: "q15",
   revision: 3,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#698 で、#650 で×→○に反転していた肢1を反転前(revision 1)の文言に戻し、肢4を○→×に反転した(revision 3)。反転後の肢4は未照合のため unverified に戻した。以下はそれまでの照合記録】"
+    level: "secondary",
+    answerLevel: "primary",
+    note: "【#698 で、#650 で×→○に反転していた肢1を反転前(revision 1)の文言に戻し、肢4を○→×に反転した(revision 3)。2026-12-13 に AI が e-Gov 法令API v2(RevisionId 327AC1000000176_20260401_507AC0000000068)から取得した宅建業法4条1項2号・8条2項2号・9条1項(令和8年4月1日施行時点)と、反転後の肢4を見比べ、4条1項2号・8条2項2号・9条1項と一致(法人の役員の氏名は免許申請書の記載事項〔4条1項2号〕で、名簿の登載事項〔8条2項2号〕でもあり、変更があったときは30日以内に届け出なければならない〔9条1項〕ので、名簿の登載事項でないから届出は不要とする本肢は誤り)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。肢1は revision 1 の文言・照合のとおり。以下はそれまでの照合記録】"
       + "【#650 で肢1を×→○に反転(revision 2)。2026-12-03 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した宅建業法3条1項と、反転後の肢1を見比べ、3条1項と一致(二以上の都道府県の区域内に事務所を設置する場合は国土交通大臣の免許)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "肢の正誤(answerLevel=primary)は肢1=3条1項/肢2=5条1項1号(破産・復権)/肢3=5条1項6号(罰金刑欠格の罪の範囲)/肢4=9条を条文原文で確認。ただし level は問題全体の最弱点をとる規則により secondary: lesson の『執行猶予付きは猶予期間満了で直ちに欠格解消』は刑法27条(猶予期間経過で刑の言渡しが失効)に依拠するが、その原文は当セッション未取得(標準的帰結・二次資料水準)。刑法27条の原文を取得すれば level を primary に戻せる。gyoho-verification.md #138 塊A 参照",
   },
@@ -16,8 +16,8 @@ export const menkyo: Question = {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#698 の反転(revision 3)に伴い、照合し直すまで unchecked に戻した。以下はそれまでの記録】【#650 の反転(revision 2)後、2026-12-03 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の宅建業法3条1項を取得して照合し、not_required に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない",
+    driftChecked: "not_required",
+    note: "【#698 の反転(revision 3)後、2026-12-13 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の宅建業法4条1項2号・8条2項2号・9条1項(令和8年4月1日施行時点)を取得して照合し、not_required に戻した。以下はそれまでの記録】【#650 の反転(revision 2)後、2026-12-03 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の宅建業法3条1項を取得して照合し、not_required に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない",
   },
   category: "宅建業法",
   topic: "免許(基準・欠格事由)",
