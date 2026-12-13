@@ -4,16 +4,16 @@ import type { Question } from "@/types";
 export const koukokuKaishi: Question = {
   id: "q73",
   revision: 3,
-  verified: false,
-  source: { level: "unverified", note: "【#698 で、#650 で×→○に反転していた肢1を反転前(revision 1)の文言に戻し、肢4を○→×に反転した(revision 3)。反転後の肢4は未照合のため unverified に戻した。以下はそれまでの照合記録】"
+  verified: true,
+  source: { level: "primary", note: "【#698 で、#650 で×→○に反転していた肢1を反転前(revision 1)の文言に戻し、肢4を○→×に反転した(revision 3)。2026-12-13 に AI が e-Gov 法令API v2(RevisionId 327AC1000000176_20260401_507AC0000000068)から取得した宅建業法34条(令和8年4月1日施行時点)と、反転後の肢4を見比べ、34条と一致(取引態様の別を「明示しなければならない」「明らかにしなければならない」と定めるだけで方法を書面に限定していないので、書面によらなければならず口頭ではできないとする本肢は誤り)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。肢1は revision 1 の文言・照合のとおり。以下はそれまでの照合記録】"
       + "【#650 で肢1を×→○に反転(revision 2)。2026-12-03 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した宅建業法33条と、反転後の肢1を見比べ、33条と一致(処分があった後でなければ広告をしてはならない。「申請中である旨の表示」による例外は置かれていない)ことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。他の肢は変更なし。以下は反転前(revision 1)の照合記録】"
       + "宅建業法の条文原文を提示し突合せ" },
   lawVersion: {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#698 の反転(revision 3)に伴い、照合し直すまで unchecked に戻した。以下はそれまでの記録】【#650 の反転(revision 2)後、2026-12-03 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の宅建業法33条を取得して照合し、not_required に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日と一致するため、差分は生じない",
+    driftChecked: "not_required",
+    note: "【#698 の反転(revision 3)後、2026-12-13 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の宅建業法34条(令和8年4月1日施行時点)を取得して照合し、not_required に戻した。以下はそれまでの記録】【#650 の反転(revision 2)後、2026-12-03 に同じ版(RevisionId 327AC1000000176_20260401_507AC0000000068)の宅建業法33条を取得して照合し、not_required に戻した。以下は反転前の記録】照合に用いた版の施行日が試験の法令基準日と一致するため、差分は生じない",
   },
   category: "宅建業法",
   topic: "広告開始時期の制限・取引態様の明示",
