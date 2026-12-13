@@ -81,6 +81,13 @@ function normalize(diff: LawVersionDiff): LawVersionDiff {
  * (または食い違いが解消したなら消す)。理由のない登録はしない。
  */
 const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason: string }> = {
+  "q58/q58": {
+    diff: {
+      driftChecked: { reading: "not_required", question: "unchecked" },
+    },
+    reason:
+      "#725 で q58 の解説をわかりやすい言葉に書き換え、照合し直すまで driftChecked を unchecked に戻している。読み物の記述は変えていないので not_required のまま。q58 が承認を経て verified: true に戻るとき、この例外を消す。",
+  },
   "q44/q44": {
     diff: {
       driftChecked: { reading: "not_required", question: "unchecked" },
