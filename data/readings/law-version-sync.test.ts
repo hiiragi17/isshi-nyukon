@@ -217,9 +217,10 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     diff: {
       revisionId: { reading: undefined, question: "403AC0000000090_20260521" },
       verifiedAgainst: { reading: undefined, question: "2026-05-21" },
+      driftChecked: { reading: "unchecked", question: "analysed" },
     },
     reason:
-      "読み物が引用した原文(2026-10-06 提示)には版の記載がなく、版を記録していない(unchecked)。問題は令和8年5月21日施行版で照合した版を記録している。#725 で解説を書き換え、照合し直すまで問題の driftChecked も unchecked に戻しているので driftChecked は読み物と一致する。q71 が承認を経て verified: true に戻り analysed に戻るとき、driftChecked の食い違い(読み物 unchecked・問題 analysed)をこの例外に書き戻す。",
+      "読み物が引用した原文(2026-10-06 提示)には版の記載がなく、版を記録していない(unchecked)。問題は令和8年5月21日施行版で照合し analysed。",
   },
   "q66/q66": {
     diff: {
