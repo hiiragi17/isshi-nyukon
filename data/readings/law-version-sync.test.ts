@@ -81,6 +81,20 @@ function normalize(diff: LawVersionDiff): LawVersionDiff {
  * (または食い違いが解消したなら消す)。理由のない登録はしない。
  */
 const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason: string }> = {
+  "q21/q21": {
+    diff: {
+      driftChecked: { reading: "not_required", question: "unchecked" },
+    },
+    reason:
+      "#725 で q21 の解説をわかりやすい言葉に書き換え、照合し直すまで driftChecked を unchecked に戻している。読み物の記述は変えていないので not_required のまま。q21 が承認を経て verified: true に戻るとき、この例外を消す。",
+  },
+  "q60/q60": {
+    diff: {
+      driftChecked: { reading: "not_required", question: "unchecked" },
+    },
+    reason:
+      "#725 で q60 の解説をわかりやすい言葉に書き換え、照合し直すまで driftChecked を unchecked に戻している。読み物の記述は変えていないので not_required のまま。q60 が承認を経て verified: true に戻るとき、この例外を消す。",
+  },
   "q34/q89": {
     diff: {
       driftChecked: { reading: "checked", question: "not_required" },
@@ -189,13 +203,6 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     },
     reason:
       "問題 q67 の lawVersion が未記録(版の記録を入れる前の問題)。読み物だけが版を記録している。",
-  },
-  "q20/q20": {
-    diff: {
-      driftChecked: { reading: "unchecked", question: "checked" },
-    },
-    reason:
-      "読み物は38条1項・2項・4項を版の記載のない提示原文で引用しており、照合した版との一致が未確認のため unchecked。問題は照合した版の条文だけに依拠して checked。",
   },
   "q70/q70": {
     diff: {
