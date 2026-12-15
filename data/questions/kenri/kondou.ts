@@ -3,18 +3,18 @@ import type { Question } from "@/types";
 /** q179 混同(物権の混同・債権の混同)(民法179条・520条) */
 export const kondou: Question = {
   id: "q179",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#725 で解説(4肢とも)をわかりやすい言葉に書き換えた。書き換えた解説は未照合のため unverified に戻した。肢・理由の選択肢・lesson は変えていない。以下はそれまでの照合記録】民法179条・180条・520条・440条の原文を e-Gov 法令API v2(2026-11-21、asof=2026-04-01 で取得。law_revision_id=129AC0000000089_20260401_506AC0000000033)で確認。AI が取得した原文との照合。承認者(hiiragi17)の指示により verified: true(2026-11-21)。肢1=179条1項本文/肢2=179条1項ただし書(その物が第三者の権利の目的であるとき)/肢3=520条ただし書/肢4=179条3項。kenri-verification.md q179 参照",
+    level: "primary",
+    answerLevel: "primary",
+    note: "【#725 で解説(4肢とも)をわかりやすい言葉に書き換えた。2026-12-15 に AI が e-Gov 法令API v2(民法 129AC0000000089_20260401_506AC0000000033)から該当条文を取得し、書き換えた解説と見比べて食い違いがないことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。肢・理由の選択肢・lesson は変えていない。以下はそれまでの照合記録】民法179条・180条・520条・440条の原文を e-Gov 法令API v2(2026-11-21、asof=2026-04-01 で取得。law_revision_id=129AC0000000089_20260401_506AC0000000033)で確認。AI が取得した原文との照合。承認者(hiiragi17)の指示により verified: true(2026-11-21)。肢1=179条1項本文/肢2=179条1項ただし書(その物が第三者の権利の目的であるとき)/肢3=520条ただし書/肢4=179条3項。kenri-verification.md q179 参照",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
-    note: "【#725 の解説の書き換えに伴い、照合し直すまで unchecked に戻した。以下はそれまでの記録】照合に用いた版の施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない",
+    driftChecked: "not_required",
+    note: "【#725 の解説の書き換え後、2026-12-15 に同じ版(民法 129AC0000000089_20260401_506AC0000000033)の条文を取得して照合し、not_required に戻した。以下はそれまでの記録】照合に用いた版の施行日が試験の法令基準日(令和8年4月1日)と一致するため差分は生じない",
   },
   category: "権利関係(民法)",
   topic: "混同(物権の混同・債権の混同)",
