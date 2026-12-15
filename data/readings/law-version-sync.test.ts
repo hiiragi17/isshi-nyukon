@@ -95,6 +95,13 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "#725 で q103 の解説をわかりやすい言葉に書き換え、照合し直すまで driftChecked を unchecked に戻している。読み物の記述は変えていないので not_required のまま。q103 が承認を経て verified: true に戻るとき、この例外を消す。",
   },
+  "q64/q64": {
+    diff: {
+      driftChecked: { reading: "not_required", question: "unchecked" },
+    },
+    reason:
+      "#725 で q64 の解説をわかりやすい言葉に書き換え、照合し直すまで driftChecked を unchecked に戻している。読み物の記述は変えていないので not_required のまま。q64 が承認を経て verified: true に戻るとき、この例外を消す。",
+  },
   "q34/q89": {
     diff: {
       driftChecked: { reading: "checked", question: "not_required" },
