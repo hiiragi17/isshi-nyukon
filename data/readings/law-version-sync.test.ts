@@ -225,6 +225,13 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "問題 q66 の lawVersion が未記録(版の記録を入れる前の問題)。読み物だけが版を記録している。",
   },
+  "q25/q25": {
+    diff: {
+      driftChecked: { reading: "checked", question: "unchecked" },
+    },
+    reason:
+      "#700 で肢3に前提を足して修正したq25は、承認されるまで unchecked。読み物は同じ版のまま。承認で checked に戻すとき、この例外を消す。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {
