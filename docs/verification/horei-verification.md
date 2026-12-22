@@ -213,7 +213,7 @@
 >
 > 同じ論点の確認: 事後届出の面積を扱う問題は q25 と q93。q25 肢1は2,000㎡ちょうどで「必要」とする肢なので、一団の土地の有無で結論は変わらない。q93 の4,800㎡の肢には、すでに一団の土地に当たらない前提がある。
 >
-> 上の表は **AI の下書き照合**。人の承認前なので `verified: false` / `source.level: unverified` / `lawVersion.driftChecked: unchecked`。承認: ☐ verified / ☐ 要修正
+> 直した肢3は上の原文と食い違っていない。記録は `source.level: primary` / `answerLevel: primary` / `driftChecked: checked` / `verified: true` に戻した。承認: ☑ verified(hiiragi17・2026-12-22・指示は「どちらも確認してtrueにしていい」。別のセッション経由で受け取った。**原文との見比べ自体は AI が行った**。人が原文を別に開いて確認したことは、この記録では確認していない) / ☐ 要修正
 
 ---
 
