@@ -225,13 +225,6 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "問題 q66 の lawVersion が未記録(版の記録を入れる前の問題)。読み物だけが版を記録している。",
   },
-  "q36/q36": {
-    diff: {
-      driftChecked: { reading: "not_required", question: "unchecked" },
-    },
-    reason:
-      "#725 で解説を書き換えたq36は、承認されるまで unchecked。読み物は同じ版のまま。承認で not_required に戻すとき、この例外を消す。",
-  },
   "q76/q118": {
     diff: {
       driftChecked: { reading: "not_required", question: "unchecked" },
