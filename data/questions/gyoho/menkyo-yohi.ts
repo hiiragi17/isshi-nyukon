@@ -3,8 +3,8 @@ import type { Question } from "@/types";
 /** q65 宅建業の意味・免許の要否(宅建業法2条・3条・77条・78条) */
 export const menkyoYohi: Question = {
   id: "q65",
-  verified: false,
-  source: { level: "unverified", note: "【#725 で解説(4肢とも)をわかりやすい言葉に書き換えた。承認されるまで unverified に戻す。以下はそれまでの照合記録】複数の独立した公開法令DBで2条1号・3条・77条・78条・施行令1条の文言一致を確認(e-Gov に到達できず)" },
+  verified: true,
+  source: { level: "mirrored", note: "【#725 で解説(4肢とも)をわかりやすい言葉に書き換えた。2026-12-23 に AI がe-Gov 法令API v2(宅建業法・施行令、asof=2026-04-01)から該当条文を取得し、書き換えた解説と見比べて食い違いがないことを確認した(AIの下書き照合。hiiragi17 の指示で verified を true にした)。肢・理由の選択肢・lesson は変えていない。以下はそれまでの照合記録】複数の独立した公開法令DBで2条1号・3条・77条・78条・施行令1条の文言一致を確認(e-Gov に到達できず)" },
   category: "宅建業法",
   topic: "宅建業の意味・免許の要否",
   law: "宅建業法2条・3条・77条・78条、施行令1条",
