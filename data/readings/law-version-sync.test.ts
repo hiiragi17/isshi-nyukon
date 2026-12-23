@@ -232,13 +232,6 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "#725 で解説を書き換えたq149は、承認されるまで unchecked。読み物は同じ版のまま。承認で checked に戻すとき、この例外を消す。",
   },
-  "q72/q72": {
-    diff: {
-      driftChecked: { reading: "not_required", question: "unchecked" },
-    },
-    reason:
-      "#725 で解説を書き換えたq72は、承認されるまで unchecked。読み物は同じ版のまま。承認で not_required に戻すとき、この例外を消す。",
-  },
   "q74/q74": {
     diff: {
       driftChecked: { reading: "not_required", question: "unchecked" },
