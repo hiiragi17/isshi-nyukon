@@ -79,7 +79,7 @@
 >
 > 2026-12-24 に AI が e-Gov 法令API v2(地方税法 RevisionId `325AC0000000226_20260401_508AC0000000002`。asof=2026-04-01) から取得した原文:地方税法73条の2第1項の全文「不動産取得税は、不動産の取得に対し、当該不動産所在の道府県において、当該不動産の取得者に課する。」
 >
-> 戻した肢4は反転前の文言と理由を使い、解説は #725 の基準の平易な言葉で書いた。AI の下書き照合で、人は確認していない。`verified: false` / `source.level: unverified` / `driftChecked: unchecked`。承認: ☐ verified / ☐ 要修正
+> 戻した肢4は反転前の文言と理由を使い、解説は #725 の基準の平易な言葉で書いた。AI の下書き照合で、人は確認していない。`verified: true` / `source.level: primary` / `driftChecked: not_required`。承認: ☑ verified(2026-12-24 hiiragi17 の指示「確認したらTrueにしていい」。原文との見比べは AI が行った) / ☐ 要修正
 
 ---
 
