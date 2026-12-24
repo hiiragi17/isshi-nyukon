@@ -102,8 +102,8 @@ export const fudousanShutokuzei: Question = {
     },
     {
       segments: [
-        "不動産取得税には免税点の定めがなく、",
-        "取得した不動産の価格の多寡にかかわらず課税される。",
+        "不動産取得税には、",
+        "免税点の定めがなく、取得した不動産の価格の多寡にかかわらず課税される。",
       ],
       correct: false,
       wrongIndex: 1,
