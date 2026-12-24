@@ -226,7 +226,7 @@ data/readings/zei/kotei-shisanzei.ts(参考書モードの読み物)にこの2�
 >
 > 2026-12-24 に AI が e-Gov 法令API v2(印紙税法 RevisionId `342AC0000000023_20260401_507AC0000000052`。asof=2026-04-01) から取得した原文:印紙税法2条の全文「別表第一の課税物件の欄に掲げる文書には、この法律により、印紙税を課する。」、別表第一第1号の課税物件の欄の2「地上権又は土地の賃借権の設定又は譲渡に関する契約書」
 >
-> 戻した肢4は反転前の文言と理由を使い、解説は #725 の基準の平易な言葉で書いた。AI の下書き照合で、人は確認していない。`verified: false` / `source.level: unverified` / `driftChecked: unchecked`。承認: ☐ verified / ☐ 要修正
+> 戻した肢4は反転前の文言と理由を使い、解説は #725 の基準の平易な言葉で書いた。AI の下書き照合で、人は確認していない。`verified: true` / `source.level: primary` / `driftChecked: not_required`。承認: ☑ verified(2026-12-24 hiiragi17 の指示「確認したらTrueにしていい」。原文との見比べは AI が行った) / ☐ 要修正
 
 ---
 
