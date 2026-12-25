@@ -83,11 +83,10 @@ function normalize(diff: LawVersionDiff): LawVersionDiff {
 const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason: string }> = {
   "q31/q188": {
     diff: {
-      driftChecked: { reading: "checked", question: "unchecked" },
-      verifiedAgainst: { reading: "2026-04-01", question: undefined },
+      driftChecked: { reading: "checked", question: "not_required" },
     },
     reason:
-      "q188 は新規追加で、人の承認前(Issue #780)。承認して verified: true にするときに版の記録をそろえて、この登録を消す。",
+      "読み物は改正内容を確かめて checked、q188 は版の施行日が基準日と一致するので not_required。",
   },
   "q32/q189": {
     diff: {
