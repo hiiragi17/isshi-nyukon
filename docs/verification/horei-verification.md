@@ -3769,9 +3769,9 @@ hiiragi17 が貼り付けた下書き(時点の表と「誰が」の表)を、�
 | 4 勧告は3週間以内 | ○ | 24条2項・3項 | ✅(AI) | あり |
 
 - 🚩数字: 「3,000㎡」「5,000㎡」(理由肢)・「3週間」(24条の原文は「三週間」)・「2週間」(理由肢)。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを原文と見比べ直した。食い違いはなかった。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: checked`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示「全部確認してtrueにして」) / ☐ 要修正
 
 ---
 
