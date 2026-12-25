@@ -4474,9 +4474,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 4 代理権の濫用は無権代理とみなす | ○ | 107条 | ✅(AI) | — |
 
 - 🚩数字: なし。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを上の原文と見比べ直し、食い違いがないことを確認した。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示は、true にするかの確認への返答「お願い」) / ☐ 要修正
 
 ---
 
