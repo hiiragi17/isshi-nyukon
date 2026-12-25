@@ -4,15 +4,17 @@ import type { Question } from "@/types";
 export const hitoNoShi: Question = {
   id: "q192",
   topicId: "q129",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #785)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/gyoho-verification.md の q192",
+    level: "primary",
+    note: "新規追加(Issue #785)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。指示「確認してtrueにして」により verified: true にした。人は原文を確認していない。記録は docs/verification/gyoho-verification.md の q192",
   },
   lawVersion: {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2026-04-01",
+    driftChecked: "checked",
+    note: "ガイドラインは令和3年10月の本文を使った。2026-12-25 に国土交通省の掲載ページで、本文が令和3年10月版であることを確認した(概要は令和6年3月時点版)。宅建業法は令和8年4月1日施行版。",
   },
   category: "宅建業法",
   topic: "業務上の規制(禁止事項)",
