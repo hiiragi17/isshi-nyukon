@@ -4,15 +4,16 @@ import type { Question } from "@/types";
 export const gyomuKinshi3: Question = {
   id: "q190",
   topicId: "q129",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #782)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/gyoho-verification.md の q190",
+    level: "primary",
+    note: "新規追加(Issue #782)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。指示「#783 の5問を確認して、verified を true にして」により verified: true にした。人は原文を確認していない。記録は docs/verification/gyoho-verification.md の q190",
   },
   lawVersion: {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2026-04-01",
+    driftChecked: "not_required",
   },
   category: "宅建業法",
   topic: "業務上の規制(禁止事項)",
