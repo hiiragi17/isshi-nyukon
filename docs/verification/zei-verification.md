@@ -658,7 +658,7 @@ Law RevisionID: `332CO0000000043_20260401_508CO0000000098` / 施行日: **令和
 > |---|---|---|---|---|
 > | 2 | ×(誤り) | 条文なし(二次資料どまり) | ✅ コンクリートはアルカリ性(反転前の肢・lesson と逆向きの内容) | 数字なし |
 > 
-> 条文も一次資料もないため原文との突き合わせはしていない。AI が反転前の肢・解説・lesson と見比べた。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。承認: ☐ verified / ☐ 要修正
+> 条文も一次資料もないため原文との突き合わせはしていない。AI が反転前の肢・解説・lesson と見比べた。人は確認していない。記録は `verified: true` / `source.level: secondary` / `driftChecked: unchecked`。承認: ☑ verified(2026-12-25 hiiragi17 の指示「確認してtrueにしていい」。確認は AI が行った) / ☐ 要修正
 
 ---
 
