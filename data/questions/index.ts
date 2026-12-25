@@ -183,6 +183,11 @@ import { sanjugoSanjunanaShiwake } from "./gyoho/sanjugo-sanjunana-shiwake";
 import { jimushoAnnaijo4 } from "./gyoho/jimusho-annaijo-4";
 import { jimushoAnnaijo5 } from "./gyoho/jimusho-annaijo-5";
 import { takkenshi3 } from "./gyoho/takkenshi-3";
+import { juuyouJikou5 } from "./gyoho/juuyou-jikou-5";
+import { juuyouJikou6 } from "./gyoho/juuyou-jikou-6";
+import { eigyouHoshoukin2 } from "./gyoho/eigyou-hoshoukin-2";
+import { hoshouKyoukai3 } from "./gyoho/hoshou-kyoukai-3";
+import { gyomuKinshi3 } from "./gyoho/gyomu-kinshi-3";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -373,6 +378,11 @@ const RAW_QUESTIONS: Question[] = [
   jimushoAnnaijo4,
   jimushoAnnaijo5,
   takkenshi3,
+  juuyouJikou5,
+  juuyouJikou6,
+  eigyouHoshoukin2,
+  hoshouKyoukai3,
+  gyomuKinshi3,
 ];
 
 /**
