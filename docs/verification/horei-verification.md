@@ -4119,9 +4119,9 @@ hiiragi17 が貼り付けた下書き(時点の表と「誰が」の表)を、�
 | 4 用途変更の完了は届出 | ○ | 87条1項 | ✅(AI) | — |
 
 - 🚩数字: 「6条1項1号」(条番号)・「1年」「10年」(理由肢)。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを原文と見比べ直した。食い違いはなかった。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示「全部確認してtrueにして」) / ☐ 要修正
 
 ## q230 都市計画 / 決定の手続・提案・計画施設の区域の建築(Issue #829。新規追加。照合日 2026-12-25)
 
