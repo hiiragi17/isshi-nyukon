@@ -4,15 +4,18 @@ import type { Question } from "@/types";
 export const kaihatsuKyoka4: Question = {
   id: "q225",
   topicId: "q8",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #824)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/horei-verification.md の q225",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #824)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。2026-12-25 に AI が4肢とレッスンを原文と見比べ直し、hiiragi17 の指示(「全部確認してtrueにして」)で verified: true にした。人が原文を確認したことは記録していない。記録は docs/verification/horei-verification.md の q225",
   },
   lawVersion: {
     revisionId: "343AC0000000100_20250604_507AC0000000051",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2025-06-04",
+    driftChecked: "checked",
+    note: "e-Gov 法令API v2 に asof=2026-04-01(法令基準日)を指定して取得した版で照合した。版の施行日と基準日が一致しないので checked。",
   },
   category: "法令上の制限",
   topic: "開発許可",
@@ -21,7 +24,7 @@ export const kaihatsuKyoka4: Question = {
     "都市計画法の開発許可に関する次の記述を判定せよ。",
   lesson: [
     "完了公告までは区域内で建築できない。ただし、工事用の仮設建築物や、開発に同意していない権利者の権利行使などは例外(37条)。",
-    "開発で設置された公共施設の用地は、原則として公告の翌日に管理者のものになる。代わりの施設の場合と、許可を受けた人が自分で管理するものは別(40条1項・2項)。",
+    "開発で設置された公共施設の用地は、原則として公告の翌日に管理者のものになる。代わりの施設の場合と、許可を受けた人が自分で管理するものは別。管理者が法定受託事務として管理する地方公共団体なら、国のものになる(40条1項・2項)。",
     "調整区域の開発区域以外では原則として建築に許可がいる。仮設建築物の新築などは不要(43条1項)。",
     "開発登録簿は公衆が閲覧できる。請求があれば知事は写しを交付する(47条5項)。",
   ],
@@ -102,7 +105,7 @@ export const kaihatsuKyoka4: Question = {
       segments: [
         "開発許可の工事で設置された公共施設の用地は、許可を受けた者が自ら管理するものや、従前の施設に代わるものを除き、",
         "工事完了の公告の日の翌日に、",
-        "その公共施設を管理すべき者に帰属する。",
+        "原則として、その公共施設を管理すべき者に帰属する。",
       ],
       correct: true,
       reasons: [

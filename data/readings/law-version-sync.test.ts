@@ -237,55 +237,10 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "読み物が引用した原文には版の記載がなく、版を記録していない。q198 は e-Gov から取得した版で照合した。",
   },
-  "q26/q216": {
-    diff: {"verifiedAgainst":{"reading":"2025-06-01","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
-    reason:
-      "q216 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
-  },
-  "q50/q217": {
-    diff: {"verifiedAgainst":{"reading":"2025-06-01","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
-    reason:
-      "q217 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
-  },
-  "q8/q218": {
-    diff: {"verifiedAgainst":{"reading":"2025-06-04","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
-    reason:
-      "q218 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
-  },
-  "q24/q219": {
-    diff: {"verifiedAgainst":{"reading":"2025-06-01","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
-    reason:
-      "q219 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
-  },
-  "q25/q220": {
-    diff: {"verifiedAgainst":{"reading":"2025-06-01","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
-    reason:
-      "q220 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
-  },
-  "q48/q221": {
-    diff: {"verifiedAgainst":{"reading":"2025-06-04","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
-    reason:
-      "q221 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
-  },
   "q69/q222": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined}},
+    diff: {"driftChecked":{"reading":"unchecked","question":"not_required"}},
     reason:
-      "q222 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
-  },
-  "q49/q223": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q223 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
-  },
-  "q26/q224": {
-    diff: {"verifiedAgainst":{"reading":"2025-06-01","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
-    reason:
-      "q224 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
-  },
-  "q8/q225": {
-    diff: {"verifiedAgainst":{"reading":"2025-06-04","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
-    reason:
-      "q225 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
+      "読み物が引用した原文には版の記載がなく、版を記録していない。q222 は e-Gov から取得した版で照合した。",
   },
   "q50/q226": {
     diff: {"verifiedAgainst":{"reading":"2025-06-01","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
