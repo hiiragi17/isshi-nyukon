@@ -4,15 +4,17 @@ import type { Question } from "@/types";
 export const kubunShoyuu3: Question = {
   id: "q197",
   topicId: "q58",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #791)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/kenri-verification.md の q197",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #791)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。2026-12-25 に AI が4肢とレッスンを原文と見比べ直し、hiiragi17 の指示(「trueにしていい」)で verified: true にした。人が原文を確認したことは記録していない。記録は docs/verification/kenri-verification.md の q197",
   },
   lawVersion: {
     revisionId: "337AC0000000069_20260401_507AC0000000047",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2026-04-01",
+    driftChecked: "not_required",
   },
   category: "権利関係(民法)",
   topic: "区分所有法",
