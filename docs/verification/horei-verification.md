@@ -4085,9 +4085,9 @@ hiiragi17 が貼り付けた下書き(時点の表と「誰が」の表)を、�
 | 4 注視区域は事後届出が不要 | ○ | 23条2項2号 | ✅(AI) | — |
 
 - 🚩数字: 「3,000㎡」「6週間」「2,000㎡」(原文は漢数字)・「5,000㎡」「2週間」(理由肢)。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを原文と見比べ直した。食い違いはなかった。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: checked`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示「全部確認してtrueにして」) / ☐ 要修正
 
 ## q229 建築確認 / 既存不適格・仮使用・用途変更の届出(Issue #828。新規追加。照合日 2026-12-25)
 
