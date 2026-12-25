@@ -3601,9 +3601,9 @@ hiiragi17 が貼り付けた下書き(時点の表と「誰が」の表)を、�
 | 4 除却工事は14日前までに届出 | ○ | 21条3項・施行令26条1項 | ✅(AI) | あり |
 
 - 🚩数字: 「14日」(21条3項の原文は「十四日」)・「2m」(施行令26条の原文は「二メートル」)・「2週間」(誤りの理由肢)。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを原文と見比べ直した。食い違いはなかった。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: checked`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示「全部確認してtrueにして」) / ☐ 要修正
 
 ## q217 土地区画整理 / 換地と換地処分(照応・時期・清算金・登記)(Issue #815。新規追加。照合日 2026-12-25)
 
@@ -3643,9 +3643,9 @@ hiiragi17 が貼り付けた下書き(時点の表と「誰が」の表)を、�
 | 4 変動の登記まで他の登記は不可 | ○ | 107条3項 | ✅(AI) | — |
 
 - 🚩数字: 数字の論点はない。「翌日」は起算の細部。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを原文と見比べ直した。食い違いはなかった。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: checked`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示「全部確認してtrueにして」) / ☐ 要修正
 
 ## q218 開発許可 / 開発許可のあと(廃止・承継・完了公告後の制限)(Issue #816。新規追加。照合日 2026-12-25)
 
@@ -3685,9 +3685,9 @@ hiiragi17 が貼り付けた下書き(時点の表と「誰が」の表)を、�
 | 4 公告後は予定建築物以外は許可が必要 | ○ | 42条1項 | ✅(AI) | — |
 
 - 🚩数字: 数字の論点はない。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを原文と見比べ直した。食い違いはなかった。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: checked`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示「全部確認してtrueにして」) / ☐ 要修正
 
 ## q219 農地法 / 農地法の細部(無許可の効力・対抗・遺産分割・解約)(Issue #817。新規追加。照合日 2026-12-25)
 
@@ -3723,9 +3723,9 @@ hiiragi17 が貼り付けた下書き(時点の表と「誰が」の表)を、�
 | 4 解約の申入れは知事の許可が原則 | ○ | 18条1項 | ✅(AI) | — |
 
 - 🚩数字: 数字の論点はない。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを原文と見比べ直した。食い違いはなかった。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: checked`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示「全部確認してtrueにして」) / ☐ 要修正
 
 ## q220 事後届出 / 事後届出の当事者・罰則・勧告(Issue #818。新規追加。照合日 2026-12-25)
 
@@ -3769,9 +3769,9 @@ hiiragi17 が貼り付けた下書き(時点の表と「誰が」の表)を、�
 | 4 勧告は3週間以内 | ○ | 24条2項・3項 | ✅(AI) | あり |
 
 - 🚩数字: 「3,000㎡」「5,000㎡」(理由肢)・「3週間」(24条の原文は「三週間」)・「2週間」(理由肢)。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを原文と見比べ直した。食い違いはなかった。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: checked`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示「全部確認してtrueにして」) / ☐ 要修正
 
 ## q221 都市計画 / 地域地区(高度地区・特定用途制限地域など)(Issue #820。新規追加。照合日 2026-12-25)
 
