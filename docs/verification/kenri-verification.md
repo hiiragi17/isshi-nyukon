@@ -4813,9 +4813,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 4 地主の譲受けの申立て | ○ | 19条3項 | ✅(AI) | — |
 
 - 🚩数字: 「2か月」(20条3項の原文は「二月」)。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを上の原文と見比べ直し、食い違いがないことを確認した。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: checked`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示「trueにして」) / ☐ 要修正
 
 ---
 
