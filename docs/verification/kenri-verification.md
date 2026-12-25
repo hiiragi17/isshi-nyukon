@@ -4745,9 +4745,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 4 放棄は家庭裁判所に申述 | ○ | 938条 | ✅(AI) | — |
 
 - 🚩数字: 「3か月」(915条の原文は「三箇月」)・「1か月」(誤りの理由肢)。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを上の原文と見比べ直し、食い違いがないことを確認した。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示「trueにして」) / ☐ 要修正
 
 ## q214 権利関係 / 遺産分割(協議・分割の禁止・遡及効・預貯金)(Issue #811。新規追加。照合日 2026-12-25)
 
