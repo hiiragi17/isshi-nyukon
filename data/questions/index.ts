@@ -198,6 +198,11 @@ import { kubunShoyuu3 } from "./kenri/kubun-shoyuu-3";
 import { shakka2 } from "./kenri/shakka-2";
 import { shutokuJikou2 } from "./kenri/shutoku-jikou-2";
 import { seigenKoui2 } from "./kenri/seigen-koui-2";
+import { keiyakuSeiritsu } from "./kenri/keiyaku-seiritsu";
+import { igon2 } from "./kenri/igon-2";
+import { kubunShoyuu4 } from "./kenri/kubun-shoyuu-4";
+import { fudousanTouki4 } from "./kenri/fudousan-touki-4";
+import { houritsuKoui } from "./kenri/houritsu-koui";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -403,6 +408,11 @@ const RAW_QUESTIONS: Question[] = [
   shakka2,
   shutokuJikou2,
   seigenKoui2,
+  keiyakuSeiritsu,
+  igon2,
+  kubunShoyuu4,
+  fudousanTouki4,
+  houritsuKoui,
 ];
 
 /**
