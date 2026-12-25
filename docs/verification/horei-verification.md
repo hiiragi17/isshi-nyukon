@@ -3811,9 +3811,9 @@ hiiragi17 が貼り付けた下書き(時点の表と「誰が」の表)を、�
 | 4 準都市は高度地区は可・高度利用は不可 | ○ | 8条2項 | ✅(AI) | — |
 
 - 🚩数字: 数字の論点はない。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを原文と見比べ直した。食い違いはなかった。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: checked`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示「全部確認してtrueにして」) / ☐ 要修正
 
 ## q222 単体規定 / 避雷・非常用の昇降機・避難施設・現場の図書(Issue #821。新規追加。照合日 2026-12-25)
 
