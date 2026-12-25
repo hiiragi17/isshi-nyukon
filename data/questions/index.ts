@@ -185,6 +185,7 @@ import { jimushoAnnaijo5 } from "./gyoho/jimusho-annaijo-5";
 import { takkenshi3 } from "./gyoho/takkenshi-3";
 import { juuyouJikou5 } from "./gyoho/juuyou-jikou-5";
 import { juuyouJikou6 } from "./gyoho/juuyou-jikou-6";
+import { eigyouHoshoukin2 } from "./gyoho/eigyou-hoshoukin-2";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -377,6 +378,7 @@ const RAW_QUESTIONS: Question[] = [
   takkenshi3,
   juuyouJikou5,
   juuyouJikou6,
+  eigyouHoshoukin2,
 ];
 
 /**
