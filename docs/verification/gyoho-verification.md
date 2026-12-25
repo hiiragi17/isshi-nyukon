@@ -5204,9 +5204,9 @@ Issue #328(#311の子issue)。q94(賃貸借の媒介は特定業務に該当し�
 | 4 関連業務の従事者との連携 | ○ | 15条 | ✅(AI) |
 
 - 🚩数字: 「3年以内」(17条3項の原文どおり)。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が、問題の肢・理由・解説・lesson を原文と見比べ直して、食い違いがないことを確認した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-25 hiiragi17 の指示「確認してtrueにして」。原文との見比べは AI が行った) / ☐ 要修正
 
 ## q195 宅建業法 / 犯罪収益移転防止法の確認記録・代表者の確認(Issue #788。新規追加。照合日 2026-12-25)
 

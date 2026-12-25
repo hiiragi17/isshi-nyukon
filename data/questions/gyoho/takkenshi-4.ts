@@ -4,15 +4,16 @@ import type { Question } from "@/types";
 export const takkenshi4: Question = {
   id: "q194",
   topicId: "q16",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #787)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/gyoho-verification.md の q194",
+    level: "primary",
+    note: "新規追加(Issue #787)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。指示「確認してtrueにして」により verified: true にした。人は原文を確認していない。記録は docs/verification/gyoho-verification.md の q194",
   },
   lawVersion: {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2026-04-01",
+    driftChecked: "not_required",
   },
   category: "宅建業法",
   topic: "宅建士(登録・宅建士証)",
