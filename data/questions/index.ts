@@ -200,6 +200,7 @@ import { shutokuJikou2 } from "./kenri/shutoku-jikou-2";
 import { seigenKoui2 } from "./kenri/seigen-koui-2";
 import { keiyakuSeiritsu } from "./kenri/keiyaku-seiritsu";
 import { igon2 } from "./kenri/igon-2";
+import { kubunShoyuu4 } from "./kenri/kubun-shoyuu-4";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -407,6 +408,7 @@ const RAW_QUESTIONS: Question[] = [
   seigenKoui2,
   keiyakuSeiritsu,
   igon2,
+  kubunShoyuu4,
 ];
 
 /**
