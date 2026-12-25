@@ -215,6 +215,7 @@ import { isanBunkatsu } from "./kenri/isan-bunkatsu";
 import { shakuchiKyoka } from "./kenri/shakuchi-kyoka";
 import { moridoKisei3 } from "./horei/morido-kisei-3";
 import { kukakuSeiri3 } from "./horei/kukaku-seiri-3";
+import { kaihatsuKyoka3 } from "./horei/kaihatsu-kyoka-3";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -437,6 +438,7 @@ const RAW_QUESTIONS: Question[] = [
   shakuchiKyoka,
   moridoKisei3,
   kukakuSeiri3,
+  kaihatsuKyoka3,
 ];
 
 /**
