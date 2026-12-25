@@ -111,6 +111,14 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q194 は新規追加で、人の承認前(Issue #787)。承認して verified: true にするときに版の記録をそろえて、この登録を見直す。",
   },
+  "q94/q195": {
+    diff: {
+      driftChecked: { reading: "checked", question: "unchecked" },
+      verifiedAgainst: { reading: "2026-01-01", question: undefined },
+    },
+    reason:
+      "q195 は新規追加で、人の承認前(Issue #788)。承認して verified: true にするときに版の記録をそろえて、この登録を見直す。",
+  },
   "q34/q89": {
     diff: {
       driftChecked: { reading: "checked", question: "not_required" },

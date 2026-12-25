@@ -192,6 +192,7 @@ import { coolingOff3 } from "./gyoho/cooling-off-3";
 import { hitoNoShi } from "./gyoho/hito-no-shi";
 import { hoshuNagaiAkiya } from "./gyoho/hoshu-nagai-akiya";
 import { takkenshi4 } from "./gyoho/takkenshi-4";
+import { hanshuuhou4 } from "./gyoho/hanshuuhou-4";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -391,6 +392,7 @@ const RAW_QUESTIONS: Question[] = [
   hitoNoShi,
   hoshuNagaiAkiya,
   takkenshi4,
+  hanshuuhou4,
 ];
 
 /**
