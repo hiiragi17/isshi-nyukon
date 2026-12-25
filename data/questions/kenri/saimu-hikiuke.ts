@@ -79,11 +79,11 @@ export const saimuHikiuke: Question = {
     {
       segments: [
         "Cが免責的債務引受をしたときであっても、",
-        "Bは自分の債務を免れず、",
-        "Cと連帯して債務を負担し続ける。",
+        "Bは、",
+        "自分の債務を免れず、Cと連帯して債務を負担し続ける。",
       ],
       correct: false,
-      wrongIndex: 1,
+      wrongIndex: 2,
       reasons: [
         {
           text: "免責的債務引受の引受人は債務者の債務と同一の内容の債務を負担し、債務者は自己の債務を免れると定められているから",
