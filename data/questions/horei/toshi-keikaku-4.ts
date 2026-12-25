@@ -4,15 +4,18 @@ import type { Question } from "@/types";
 export const toshiKeikaku4: Question = {
   id: "q230",
   topicId: "q48",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #829)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/horei-verification.md の q230",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #829)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。2026-12-25 に AI が4肢とレッスンを原文と見比べ直し、hiiragi17 の指示(「全部確認してtrueにして」)で verified: true にした。人が原文を確認したことは記録していない。記録は docs/verification/horei-verification.md の q230",
   },
   lawVersion: {
     revisionId: "343AC0000000100_20250604_507AC0000000051",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2025-06-04",
+    driftChecked: "checked",
+    note: "e-Gov 法令API v2 に asof=2026-04-01(法令基準日)を指定して取得した版で照合した。版の施行日と基準日が一致しないので checked。",
   },
   category: "法令上の制限",
   topic: "都市計画",
@@ -23,7 +26,7 @@ export const toshiKeikaku4: Question = {
     "市町村は、都市計画区域の都市計画を決定するときは、あらかじめ知事に協議する(19条3項)。",
     "土地の所有者などは、一定規模以上の一団の土地について都市計画を提案できる。所有者などの3分の2以上の同意などが必要(21条の2)。",
     "都市計画施設の区域などで建築するには、原則として知事等の許可がいる。非常災害の応急措置などは不要(53条1項)。",
-    "2階以下で地階がなく、木造などで容易に移転・除却できる建築物は、許可しなければならない(54条3号)。",
+    "2階以下で地階がなく、木造などで容易に移転・除却できる建築物は、許可しなければならない(54条3号)。ただし、指定された事業予定地などでは、許可しないことができる(55条1項)。",
   ],
   choices: [
     {
@@ -100,7 +103,7 @@ export const toshiKeikaku4: Question = {
     },
     {
       segments: [
-        "都市計画施設の区域内で、階数が2以下で地階がなく、容易に除却できる木造の建築物の建築の許可申請があった場合、",
+        "都市計画施設の区域内(指定された事業予定地を除く。)で、階数が2以下で地階がなく、容易に除却できる木造の建築物の建築の許可申請があった場合、",
         "都道府県知事等は、",
         "その許可をしなければならない。",
       ],

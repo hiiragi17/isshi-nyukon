@@ -242,11 +242,6 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "読み物が引用した原文には版の記載がなく、版を記録していない。q222 は e-Gov から取得した版で照合した。",
   },
-  "q48/q230": {
-    diff: {"verifiedAgainst":{"reading":"2025-06-04","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
-    reason:
-      "q230 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
-  },
   "q47/q229": {
     diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
     reason:
