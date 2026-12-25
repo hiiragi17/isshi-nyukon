@@ -245,7 +245,7 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
   "q71/q198": {
     diff: {"revisionId":{"reading":undefined,"question":"403AC0000000090_20230614_505AC0000000053"}},
     reason:
-      "q198 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
+      "読み物が引用した原文には版の記載がなく、版を記録していない。q198 は e-Gov から取得した版を記録している。",
   },
   "q66/q199": {
     diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
