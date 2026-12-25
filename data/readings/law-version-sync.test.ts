@@ -242,6 +242,11 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "読み物は採光緩和の告示(昭和55年建設省告示第1800号)について基準日時点の溶け込み現行版を特定できていないため unchecked。q222 はその告示に依拠せず、基準日版の法令で照合したので not_required。",
   },
+  "q47/q229": {
+    diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "読み物は、基準日と施行日が一致しない版の施行令(137条の18)にも依拠するので checked。q229 は基準日版の法律に依拠して not_required。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {
