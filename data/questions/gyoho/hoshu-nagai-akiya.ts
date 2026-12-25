@@ -4,15 +4,16 @@ import type { Question } from "@/types";
 export const hoshuNagaiAkiya: Question = {
   id: "q193",
   topicId: "q5",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #786)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/gyoho-verification.md の q193",
+    level: "primary",
+    note: "新規追加(Issue #786)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。指示「確認してtrueにして」により verified: true にした。人は原文を確認していない。記録は docs/verification/gyoho-verification.md の q193",
   },
   lawVersion: {
     verifiedAgainst: "2024-07-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    driftChecked: "checked",
+    note: "q5(hoshu.ts)と同じ告示(最終改正=令和6年国土交通省告示第949号。施行 令和6年7月1日)。基準日時点でもこの版であることは q5 の記録と同じ。",
   },
   category: "宅建業法",
   topic: "報酬額の制限",

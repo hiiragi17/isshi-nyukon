@@ -5164,9 +5164,9 @@ Issue #328(#311の子issue)。q94(賃貸借の媒介は特定業務に該当し�
 | 4 募集中の空室は該当しない | ○ | 解釈・運用の考え方 同② | ✅(AI) |
 
 - 🚩数字: 借賃10万円の設定で 2.2倍=22万円、1.1倍=11万円、0.55倍=5万5千円。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が、問題の肢・理由・解説・lesson を原文と見比べ直して、食い違いがないことを確認した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: checked`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-25 hiiragi17 の指示「確認してtrueにして」。原文との見比べは AI が行った) / ☐ 要修正
 
 ## q194 宅建業法 / 宅建士の義務・受験(Issue #787。新規追加。照合日 2026-12-25)
 
