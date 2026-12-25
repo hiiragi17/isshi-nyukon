@@ -222,6 +222,7 @@ import { toshiKeikaku3 } from "./horei/toshi-keikaku-3";
 import { tantaiKitei3 } from "./horei/tantai-kitei-3";
 import { joureiSeigen } from "./horei/jourei-seigen";
 import { moridoKisei4 } from "./horei/morido-kisei-4";
+import { kaihatsuKyoka4 } from "./horei/kaihatsu-kyoka-4";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -451,6 +452,7 @@ const RAW_QUESTIONS: Question[] = [
   tantaiKitei3,
   joureiSeigen,
   moridoKisei4,
+  kaihatsuKyoka4,
 ];
 
 /**
