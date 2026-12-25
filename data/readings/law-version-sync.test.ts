@@ -245,7 +245,7 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
   "q47/q229": {
     diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
     reason:
-      "読み物が引用した原文には版の記載がなく、版を記録していない。q229 は e-Gov から取得した版で照合した。",
+      "読み物は、基準日と施行日が一致しない版の施行令(137条の18)にも依拠するので checked。q229 は基準日版の法律に依拠して not_required。",
   },
 };
 
