@@ -2642,7 +2642,7 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 > |---|---|---|---|---|
 > | 2 | ○ | 民法346条 | ✅ 違約金・質権の実行の費用も担保する | 数字なし |
 > 
-> 人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。承認: ☐ verified / ☐ 要修正
+> 人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: checked`。承認: ☑ verified(2026-12-25 hiiragi17 の指示「777はtrueにして」。確認は AI が行った) / ☐ 要修正
 
 ---
 
