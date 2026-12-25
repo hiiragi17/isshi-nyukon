@@ -4639,9 +4639,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 4 法人には理事が必須 | ○ | 49条1項 | ✅(AI) | — |
 
 - 🚩数字: 「5年」(誤り肢)・「3年以内」「2年」(49条6項の原文は「二年」「三年以内」)・「毎年1回」(43条の原文は「毎年一回」)。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを上の原文と見比べ直し、食い違いがないことを確認した。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示「確認したらtrue にして」(別のチャットから中継)) / ☐ 要修正
 
 ---
 
