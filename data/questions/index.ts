@@ -199,6 +199,7 @@ import { shakka2 } from "./kenri/shakka-2";
 import { shutokuJikou2 } from "./kenri/shutoku-jikou-2";
 import { seigenKoui2 } from "./kenri/seigen-koui-2";
 import { keiyakuSeiritsu } from "./kenri/keiyaku-seiritsu";
+import { igon2 } from "./kenri/igon-2";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -405,6 +406,7 @@ const RAW_QUESTIONS: Question[] = [
   shutokuJikou2,
   seigenKoui2,
   keiyakuSeiritsu,
+  igon2,
 ];
 
 /**
