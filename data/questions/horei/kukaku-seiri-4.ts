@@ -4,15 +4,18 @@ import type { Question } from "@/types";
 export const kukakuSeiri4: Question = {
   id: "q226",
   topicId: "q50",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #825)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/horei-verification.md の q226",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #825)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。2026-12-25 に AI が4肢とレッスンを原文と見比べ直し、hiiragi17 の指示(「全部確認してtrueにして」)で verified: true にした。人が原文を確認したことは記録していない。記録は docs/verification/horei-verification.md の q226",
   },
   lawVersion: {
     revisionId: "329AC0000000119_20250601_504AC0000000068",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2025-06-01",
+    driftChecked: "checked",
+    note: "e-Gov 法令API v2 に asof=2026-04-01(法令基準日)を指定して取得した版で照合した。版の施行日と基準日が一致しないので checked。",
   },
   category: "法令上の制限",
   topic: "土地区画整理",
@@ -20,7 +23,7 @@ export const kukakuSeiri4: Question = {
   scenario:
     "土地区画整理事業の仮換地などに関する次の記述を判定せよ。",
   lesson: [
-    "仮換地の指定の前に、個人施行者は関係者の同意、組合は総会などの同意、公的な施行者は土地区画整理審議会の意見がいる(98条3項)。",
+    "仮換地の指定の前に、個人施行者は関係者の同意、組合は総会などの同意、公的な施行者は土地区画整理審議会の意見がいる(98条3項)。区画整理会社は、所有者と借地権者の3分の2以上の同意などがいる(98条4項)。",
     "仮換地に使用の障害となる物があるときなどは、使い始められる日を別に定められる(99条2項)。",
     "換地を定めない予定の宅地は、期日を定めて使用収益を停止できる(100条1項)。",
     "使う人がいなくなった従前の宅地は、換地処分の公告の日まで施行者が管理する(100条の2)。",
