@@ -4,15 +4,17 @@ import type { Question } from "@/types";
 export const keiyakuSeiritsu: Question = {
   id: "q201",
   topicId: "q61",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #796)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/kenri-verification.md の q201",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #796)。2026-12-25 に AI が一次ソースの原文を取得して下書き照合した。2026-12-25 に AI が4肢とレッスンを原文と見比べ直し、hiiragi17 の指示(「お願い」)で verified: true にした。人が原文を確認したことは記録していない。記録は docs/verification/kenri-verification.md の q201",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2026-04-01",
+    driftChecked: "not_required",
   },
   category: "権利関係(民法)",
   topic: "契約の成立(申込みと承諾)",
