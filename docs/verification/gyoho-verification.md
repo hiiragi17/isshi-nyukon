@@ -5096,9 +5096,9 @@ Issue #328(#311の子issue)。q94(賃貸借の媒介は特定業務に該当し�
 | 4 手付金などの全額返還 | ○ | 同第6号 | ✅(AI) |
 
 - 肢3は「代える定めがない」ことが根拠(法37条の2と施行規則の本則を検索して確認)。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が、問題の肢・理由・解説・lesson を原文と見比べ直して、食い違いがないことを確認した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-25 hiiragi17 の指示「確認してtrueにして」。原文との見比べは AI が行った) / ☐ 要修正
 
 ## q192 宅建業法 / 人の死の告知(Issue #785。新規追加。照合日 2026-12-25)
 
