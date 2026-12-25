@@ -238,27 +238,27 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
       "読み物が引用した原文には版の記載がなく、版を記録していない。q198 は e-Gov から取得した版で照合した。",
   },
   "q61/q201": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01"},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
     reason:
       "q201 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
   },
   "q62/q202": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01"},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
     reason:
       "q202 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
   },
   "q58/q203": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01"},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
     reason:
       "q203 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
   },
   "q46/q204": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01"},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
     reason:
       "q204 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
   },
   "q18/q205": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01"},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
     reason:
       "q205 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
   },
