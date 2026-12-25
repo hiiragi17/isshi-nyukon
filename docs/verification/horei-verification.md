@@ -3929,9 +3929,9 @@ hiiragi17 が貼り付けた下書き(時点の表と「誰が」の表)を、�
 | 4 緊急時は知事が自ら措置 | ○ | 20条5項3号 | ✅(AI) | — |
 
 - 🚩数字: 「21日」「30日」「14日」(原文は漢数字)。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを原文と見比べ直した。食い違いはなかった。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: checked`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示「全部確認してtrueにして」) / ☐ 要修正
 
 ## q225 開発許可 / 公告前の建築・公共施設の帰属・登録簿(Issue #824。新規追加。照合日 2026-12-25)
 
