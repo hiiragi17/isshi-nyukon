@@ -4410,9 +4410,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 4 全員の書面合意は決議とみなす | ○ | 45条2項 | ✅(AI) | — |
 
 - 🚩数字: 「2人」(42条3項の原文は「二人」)。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを上の原文と見比べ直し、食い違いがないことを確認した。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示は、true にするかの確認への返答「お願い」) / ☐ 要修正
 
 ## q204 権利関係 / 権利の登記の申請(遺贈の単独申請・原因証明情報・登記識別情報)(Issue #799。新規追加。照合日 2026-12-25)
 
