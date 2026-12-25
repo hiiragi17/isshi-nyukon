@@ -4777,9 +4777,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 4 一定の預貯金は単独で行使できる | ○ | 909条の2 | ✅(AI) | — |
 
 - 🚩数字: 「10年」(誤り肢)・「5年」(908条の原文は「五年」)・「3分の1」(909条の2の原文は「三分の一」)・「3年」(誤りの理由肢)。
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-25 に AI が4肢とレッスンを上の原文と見比べ直し、食い違いがないことを確認した。**原文との見比べは AI が行った。人が原文を確認したことは記録していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(hiiragi17・2026-12-25・指示「trueにして」) / ☐ 要修正
 
 ## q215 権利関係 / 借地の裁判所の許可(増改築・建物の譲渡・競売)(Issue #812。新規追加。照合日 2026-12-25)
 
