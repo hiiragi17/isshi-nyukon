@@ -232,6 +232,11 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "問題 q66 の lawVersion が未記録(版の記録を入れる前の問題)。読み物だけが版を記録している。",
   },
+  "q46/q196": {
+    diff: {"verifiedAgainst":{"reading":"2026-04-01"},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q196 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {
