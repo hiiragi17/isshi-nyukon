@@ -232,6 +232,11 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "問題 q66 の lawVersion が未記録(版の記録を入れる前の問題)。読み物だけが版を記録している。",
   },
+  "q71/q198": {
+    diff: {"revisionId":{"reading":undefined,"question":"403AC0000000090_20230614_505AC0000000053"},"verifiedAgainst":{"reading":undefined,"question":"2023-06-14"},"driftChecked":{"reading":"unchecked","question":"checked"}},
+    reason:
+      "読み物が引用した原文には版の記載がなく、版を記録していない。q198 は e-Gov から取得した版で照合した。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {
