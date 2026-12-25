@@ -1811,7 +1811,7 @@ Issue #265(権利関係の優先度高論点に「2周目」の別シナリオ�
 > |---|---|---|---|---|
 > | 4 | ○ | 民法94条2項 | ✅ 対抗できないのは善意の第三者だけ(事情を知る第三者には対抗できる、は2項の反対解釈) | 数字なし |
 > 
-> 人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。承認: ☐ verified / ☐ 要修正
+> 人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。承認: ☑ verified(2026-12-25 hiiragi17 の指示「777はtrueにして」。確認は AI が行った) / ☐ 要修正
 
 ---
 
