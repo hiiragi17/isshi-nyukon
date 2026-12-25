@@ -77,11 +77,10 @@ export const nochiHou3: Question = {
     {
       segments: [
         "遺産の分割によって農地の所有権を取得する場合には、",
-        "農地法3条の許可を",
-        "受けなければならない。",
+        "農地法3条の許可を受けなければならない。",
       ],
       correct: false,
-      wrongIndex: 2,
+      wrongIndex: 1,
       reasons: [
         {
           text: "遺産の分割で権利が移る場合は、3条の許可の対象から除かれているから",

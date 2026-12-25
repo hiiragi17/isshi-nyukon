@@ -53,8 +53,7 @@ export const kaihatsuKyoka3: Question = {
     {
       segments: [
         "開発許可を受けた者から開発区域内の土地の所有権を取得した者は、",
-        "知事の承認を受けなくても、",
-        "開発許可に基づく地位を承継する。",
+        "知事の承認を受けなくても、開発許可に基づく地位を承継する。",
       ],
       correct: false,
       wrongIndex: 1,

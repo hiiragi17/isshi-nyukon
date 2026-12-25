@@ -53,8 +53,7 @@ export const kokudoTodokede3: Question = {
     {
       segments: [
         "事後届出が必要な契約を締結した者が、期間内に届出をしなかった場合でも、",
-        "罰則が適用されることは",
-        "ない。",
+        "罰則が適用されることはない。",
       ],
       correct: false,
       wrongIndex: 1,
