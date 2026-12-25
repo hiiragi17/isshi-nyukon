@@ -87,12 +87,6 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     },
     reason: "#716 で q54 の肢を反転し、人の承認待ちで unchecked。承認して戻すときに消す。",
   },
-  "q54/q113": {
-    diff: {
-      driftChecked: { reading: "not_required", question: "unchecked" },
-    },
-    reason: "#716 で q113 の肢を反転し、人の承認待ちで unchecked。承認して戻すときに消す。",
-  },
   "q34/q89": {
     diff: {
       driftChecked: { reading: "checked", question: "not_required" },
