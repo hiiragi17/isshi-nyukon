@@ -1584,7 +1584,7 @@ Issue #86。q123 で見送った法人企業統計(年次別調査)の不動産�
 > |---|---|---|---|---|
 > | 3 | ×(誤り) | 財務省 r7.pdf 第4表(p.6) | ✅ 不動産業12.3%・全産業7.3%で、全産業を上回る | 12.3%・7.3%・13.6% |
 > 
-> 2026-12-25 に AI が r7.pdf を取得し、第4表を画像にして読んだ。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。承認: ☐ verified / ☐ 要修正
+> 2026-12-25 に AI が r7.pdf を取得し、第4表を画像にして読んだ。人は確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: unchecked`。承認: ☑ verified(2026-12-25 hiiragi17 の指示「確認してtrueにしていい」。確認は AI が行った) / ☐ 要修正
 
 ---
 
