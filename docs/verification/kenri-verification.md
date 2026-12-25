@@ -2036,7 +2036,7 @@ Issue #265(権利関係の優先度高論点に「2周目」の別シナリオ�
 > |---|---|---|---|---|
 > | 3 | ○ | 民法605条の2第2項 | ✅ 留保と賃貸の合意があれば地位は移転しない | 数字なし |
 > 
-> 人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。承認: ☐ verified / ☐ 要修正
+> 人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。承認: ☑ verified(2026-12-25 hiiragi17 の指示「777はtrueにして」。確認は AI が行った) / ☐ 要修正
 
 ---
 
