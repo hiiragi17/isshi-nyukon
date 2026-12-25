@@ -211,6 +211,7 @@ import { kubunShoyuu5 } from "./kenri/kubun-shoyuu-5";
 import { neteitouken } from "./kenri/neteitouken";
 import { tetsuke } from "./kenri/tetsuke";
 import { souzokuShounin } from "./kenri/souzoku-shounin";
+import { isanBunkatsu } from "./kenri/isan-bunkatsu";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -429,6 +430,7 @@ const RAW_QUESTIONS: Question[] = [
   neteitouken,
   tetsuke,
   souzokuShounin,
+  isanBunkatsu,
 ];
 
 /**
