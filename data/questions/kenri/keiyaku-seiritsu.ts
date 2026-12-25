@@ -3,7 +3,6 @@ import type { Question } from "@/types";
 /** q201 契約の成立(方式・承諾期間の定めの有無・申込者の死亡)(○3つ) */
 export const keiyakuSeiritsu: Question = {
   id: "q201",
-  topicId: "q61",
   verified: true,
   source: {
     level: "primary",

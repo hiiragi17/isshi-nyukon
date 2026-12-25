@@ -3,7 +3,6 @@ import type { Question } from "@/types";
 /** q205 法律行為の効力(意思能力・他人物売買・公序良俗・代理権の濫用)(○3つ) */
 export const houritsuKoui: Question = {
   id: "q205",
-  topicId: "q18",
   verified: true,
   source: {
     level: "primary",
