@@ -4,11 +4,11 @@ import type { Question } from "@/types";
 export const tochi: Question = {
   id: "q55",
   revision: 2,
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    answerLevel: "unverified",
-    note: "【#716 で○2つ→○1つにした(revision 2)。肢2を○→×に反転した。人の承認待ちで verified: false。以下はそれまでの記録】【#725 で解説(4肢とも)をわかりやすい言葉に書き換えた。正誤の根拠となる条文はないので、2026-12-24 に AI が書き換え前の解説・lesson と見比べ、内容が変わっていないことだけを確認した(一次ソースとの照合ではない。hiiragi17 の指示で verified は true のまま)。肢・理由の選択肢・lesson は変えていない。以下はそれまでの照合記録】5問免除科目(土地)の一般常識で、肢の正誤を決める根拠となる法令(条文)は存在しない。台地・低地・液状化の宅地安全性は国土交通省の土地に関する知識および公式過去問の出題傾向で確認できる二次資料どまり。#130 で secondary と決定(案A)。照合シート zei-verification.md の q55 節を参照",
+    level: "secondary",
+    answerLevel: "secondary",
+    note: "【#716 で○2つ→○1つにした(revision 2)。肢2を○→×に反転した。2026-12-25 に AI が反転した肢を確認し(一次資料がないため、反転前の肢・解説・lesson との見比べだけ)、hiiragi17 の指示「確認してtrueにしていい」で verified: true にした。人は原文を確認していない。以下はそれまでの記録】【#725 で解説(4肢とも)をわかりやすい言葉に書き換えた。正誤の根拠となる条文はないので、2026-12-24 に AI が書き換え前の解説・lesson と見比べ、内容が変わっていないことだけを確認した(一次ソースとの照合ではない。hiiragi17 の指示で verified は true のまま)。肢・理由の選択肢・lesson は変えていない。以下はそれまでの照合記録】5問免除科目(土地)の一般常識で、肢の正誤を決める根拠となる法令(条文)は存在しない。台地・低地・液状化の宅地安全性は国土交通省の土地に関する知識および公式過去問の出題傾向で確認できる二次資料どまり。#130 で secondary と決定(案A)。照合シート zei-verification.md の q55 節を参照",
   },
   lawVersion: {
     driftChecked: "unchecked",
