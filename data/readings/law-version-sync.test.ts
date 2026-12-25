@@ -242,6 +242,11 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q207 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
   },
+  "q58/q210": {
+    diff: {"verifiedAgainst":{"reading":"2026-04-01"},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q210 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {

@@ -207,6 +207,7 @@ import { saimuHikiuke } from "./kenri/saimu-hikiuke";
 import { rikouChitai } from "./kenri/rikou-chitai";
 import { kikanKeisan } from "./kenri/kikan-keisan";
 import { senyuuUttae } from "./kenri/senyuu-uttae";
+import { kubunShoyuu5 } from "./kenri/kubun-shoyuu-5";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -421,6 +422,7 @@ const RAW_QUESTIONS: Question[] = [
   rikouChitai,
   kikanKeisan,
   senyuuUttae,
+  kubunShoyuu5,
 ];
 
 /**
