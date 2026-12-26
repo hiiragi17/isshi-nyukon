@@ -2132,9 +2132,9 @@ Refs #291, #280
 | 4 市町村長は書面と図面を事務所で閲覧に供する | ○ | 地価公示法7条2項 | ✅(AI) | — |
 
 - 🚩数字: なし
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-26 に AI が原文と肢・理由・解説・lesson を突き合わせ直した。肢の正誤に食い違いはなかった。asof=2026-04-01 で取得した版(施行日 2025-06-01)で照合したので driftChecked: checked。**原文との見比べは AI が行った。人は原文を確認していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-26。hiiragi17 の指示「#845の5問を true」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## q242 登録免許税 / 土地の売買の登録免許税の軽減と、住宅用家屋の証明書(Issue #843。新規追加。照合日 2026-12-26)
 
