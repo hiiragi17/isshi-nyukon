@@ -15,7 +15,7 @@ export const jouReiSeigen2: Question = {
     driftChecked: "unchecked",
   },
   category: "法令上の制限",
-  topic: "集団規定",
+  topic: "条例による建築制限",
   law: "建築基準法39条・40条・43条3項・50条",
   scenario: "建築基準法と地方公共団体の条例に関する次の記述を判定せよ。",
   lesson: [

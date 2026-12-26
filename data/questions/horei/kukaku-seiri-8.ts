@@ -15,7 +15,7 @@ export const kukakuSeiri8: Question = {
     driftChecked: "unchecked",
   },
   category: "法令上の制限",
-  topic: "土地区画整理法",
+  topic: "土地区画整理",
   law: "土地区画整理法56条・58条・91条",
   scenario: "土地区画整理法の土地区画整理審議会に関する次の記述を判定せよ。",
   lesson: [
