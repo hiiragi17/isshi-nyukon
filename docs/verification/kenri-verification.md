@@ -4868,9 +4868,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 返還の時期を定めなかった場合、借主Bは、貸主Aが相当の期間を定めて催告するまで、 | ×(誤り) | 民法591条1項・2項 | ✅(AI) | — |
 | 4 利息の特約がある場合、貸主Aは、借主Bが金銭を受け取った日以後の利息を請求するこ | ○ | 民法589条2項 | ✅(AI) | — |
 
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-26 に AI が4肢・理由・解説・レッスンを原文と見比べ直した。突き合わせ直しで解説の言い回しを直した(条文に書かれていない説明を除いた)。**原文との見比べは AI が行った。人は原文を確認していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-26。hiiragi17 の指示「#839の4問をtrueにして」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## 出典
 

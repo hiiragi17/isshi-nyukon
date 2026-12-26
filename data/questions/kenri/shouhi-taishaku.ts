@@ -4,15 +4,17 @@ import type { Question } from "@/types";
 export const shouhiTaishaku: Question = {
   id: "q236",
   topicId: "q236",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #636)。2026-12-26 に AI が一次ソースの原文を取得して下書き照合した。人の承認前。記録は docs/verification/kenri-verification.md の q236",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #636)。2026-12-26 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「#839の4問をtrueにして」で verified: true にした。人は原文を確認していない。記録は docs/verification/kenri-verification.md の q236",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2026-04-01",
+    driftChecked: "not_required",
   },
   category: "権利関係(民法)",
   topic: "消費貸借",
@@ -97,7 +99,7 @@ export const shouhiTaishaku: Question = {
         },
       ],
       explanation:
-        "誤り。借主はいつでも返せます。催告が必要なのは、貸主が返せと求める場合です(民法591条1項・2項)。",
+        "誤り。借主はいつでも返せます。相当の期間を定めた催告は、貸主が返還を求めるときの手段です(民法591条1項・2項)。",
     },
     {
       segments: [
