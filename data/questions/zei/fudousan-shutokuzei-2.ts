@@ -4,15 +4,17 @@ import type { Question } from "@/types";
 export const fudousanShutokuzei2: Question = {
   id: "q231",
   topicId: "q27",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #833)。2026-12-26 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/zei-verification.md の q231",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #833)。2026-12-26 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「確認してtrueにして」で verified: true にした。人は原文を確認していない。記録は docs/verification/zei-verification.md の q231",
   },
   lawVersion: {
     revisionId: "325AC0000000226_20260401_508AC0000000002",
+    verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    driftChecked: "not_required",
   },
   category: "税・その他",
   topic: "不動産取得税",
