@@ -247,6 +247,11 @@ import { kukakuSeiri6 } from "./horei/kukaku-seiri-6";
 import { kaihatsuKyoka5 } from "./horei/kaihatsu-kyoka-5";
 import { nochiHou6 } from "./horei/nochi-hou-6";
 import { chikuKeikaku } from "./horei/chiku-keikaku";
+import { hinanShisetsu } from "./horei/hinan-shisetsu";
+import { jouReiSeigen2 } from "./horei/jourei-seigen-2";
+import { kokudoTodokede5 } from "./horei/kokudo-todokede-5";
+import { kukakuSeiri7 } from "./horei/kukaku-seiri-7";
+import { kukakuSeiri8 } from "./horei/kukaku-seiri-8";
 import { kanteiHyouka3 } from "./zei/kantei-hyouka-3";
 import { chikaKoji3 } from "./zei/chika-koji-3";
 import { tourokuMenkyozei2 } from "./zei/touroku-menkyozei-2";
@@ -521,6 +526,11 @@ const RAW_QUESTIONS: Question[] = [
   kubunShoyuu6,
   fudousanTouki5,
   igon3,
+  hinanShisetsu,
+  jouReiSeigen2,
+  kokudoTodokede5,
+  kukakuSeiri7,
+  kukakuSeiri8,
 ];
 
 /**
