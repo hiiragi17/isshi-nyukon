@@ -241,6 +241,7 @@ import { moridoKisei5 } from "./horei/morido-kisei-5";
 import { kukakuSeiri6 } from "./horei/kukaku-seiri-6";
 import { kaihatsuKyoka5 } from "./horei/kaihatsu-kyoka-5";
 import { nochiHou6 } from "./horei/nochi-hou-6";
+import { chikuKeikaku } from "./horei/chiku-keikaku";
 import { kanteiHyouka3 } from "./zei/kantei-hyouka-3";
 import { chikaKoji3 } from "./zei/chika-koji-3";
 import { tourokuMenkyozei2 } from "./zei/touroku-menkyozei-2";
@@ -509,6 +510,7 @@ const RAW_QUESTIONS: Question[] = [
   kukakuSeiri6,
   kaihatsuKyoka5,
   nochiHou6,
+  chikuKeikaku,
 ];
 
 /**
