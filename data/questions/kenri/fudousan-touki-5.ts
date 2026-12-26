@@ -45,7 +45,7 @@ export const fudousanTouki5: Question = {
         },
       ],
       explanation:
-        "その通り。土地や建物の物理的な状況は、登記官が調べて登記できます(28条)。",
+        "その通り。申請がなくても、登記官が登記できます(28条)。",
     },
     {
       segments: [

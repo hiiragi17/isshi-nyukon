@@ -69,7 +69,7 @@ export const igon3: Question = {
         },
       ],
       explanation:
-        "誤り。最後まで書き直せるようにしてあります(1026条)。",
+        "誤り。撤回する権利は、放棄できません(1026条)。",
     },
     {
       segments: [

@@ -50,7 +50,7 @@ export const ishiHyouji3: Question = {
     {
       segments: [
         "表意者が意思表示の通知を発した後に死亡しても、",
-        "意思表示は、そのためにその効力を妨げられない。",
+        "意思表示は、原則として、そのためにその効力を妨げられない。",
       ],
       correct: true,
       reasons: [
