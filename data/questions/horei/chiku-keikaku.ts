@@ -45,7 +45,7 @@ export const chikuKeikaku: Question = {
         },
       ],
       explanation:
-        "その通り。整備計画は後から定めることもできます(12条の5第8項)。",
+        "その通り。事情があるときは、定めないことができます(12条の5第8項)。",
     },
     {
       segments: [
@@ -69,7 +69,7 @@ export const chikuKeikaku: Question = {
         },
       ],
       explanation:
-        "誤り。調整区域では「たくさん建てる」方向の下限は定めません(12条の5第7項)。",
+        "誤り。調整区域では、容積率の下限は定められません(12条の5第7項)。",
     },
     {
       segments: [
