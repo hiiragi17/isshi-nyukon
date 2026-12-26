@@ -248,6 +248,7 @@ import { jimuKanri } from "./kenri/jimu-kanri";
 import { kiyobun } from "./kenri/kiyobun-tokubetsu-jueki";
 import { kaimodoshi } from "./kenri/kaimodoshi";
 import { dairiKoui } from "./kenri/dairi-koui";
+import { teitoukenKouryoku } from "./kenri/teitouken-kouryoku";
 import { toshiKeikaku5 } from "./horei/toshi-keikaku-5";
 import { nochiHou5 } from "./horei/nochi-hou-5";
 import { kukakuSeiri5 } from "./horei/kukaku-seiri-5";
@@ -553,6 +554,7 @@ const RAW_QUESTIONS: Question[] = [
   kiyobun,
   kaimodoshi,
   dairiKoui,
+  teitoukenKouryoku,
 ];
 
 /**
