@@ -4,15 +4,17 @@ import type { Question } from "@/types";
 export const joutoShotoku3: Question = {
   id: "q243",
   topicId: "q52",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #844)。2026-12-26 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/zei-verification.md の q243",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #844)。2026-12-26 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「#845の5問を true」で verified: true にした。人は原文を確認していない。記録は docs/verification/zei-verification.md の q243",
   },
   lawVersion: {
     revisionId: "340AC0000000033_20260401_508AC0000000012",
+    verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    driftChecked: "not_required",
   },
   category: "税・その他",
   topic: "譲渡所得の特例",
