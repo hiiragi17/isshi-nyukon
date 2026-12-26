@@ -35,7 +35,7 @@ export const nochiHou6: Question = {
       correct: true,
       reasons: [
         {
-          text: "許可なしで権利を取得した場合は、届出が必要だから",
+          text: "相続による取得は、3条の許可は不要でも、届出の対象だから",
           correct: true,
         },
         {
