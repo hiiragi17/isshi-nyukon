@@ -21,9 +21,10 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { QUESTIONS } from "@/data/questions";
 import { READINGS } from "@/data/readings";
-import type { Attempt } from "@/types";
+import type { Attempt, QuestionAttempt } from "@/types";
 import { storage, latestByItem, itemKey, parseItemKey } from "@/lib/storage";
-import { loadAttempts } from "@/lib/attempts";
+import { loadAttempts, loadQuestionAttempts } from "@/lib/attempts";
+import { examStats } from "@/lib/exam-stats";
 import { itemCountOf, itemKeysForTopic } from "@/lib/items";
 import {
   topicProgress,
@@ -50,6 +51,7 @@ import {
 import { page, col, outlineButton } from "@/lib/gameStyles";
 import { Eyebrow } from "@/components/Eyebrow";
 import { GrowthChart } from "@/components/GrowthChart";
+import { ExamStatsCard } from "@/components/ExamStatsCard";
 import { BackupPanel } from "@/components/BackupPanel";
 import { DisclaimerFooter } from "@/components/DisclaimerFooter";
 import { FavoriteButton } from "@/components/FavoriteButton";
@@ -136,6 +138,8 @@ export default function Home() {
   const [attempts, setAttempts] = useState<Attempt[] | null>(null);
   // 保存されている全件(版が合わない記録も含む)。控えに書き出す中身があるかの判定に使う
   const [storedAttempts, setStoredAttempts] = useState<Attempt[]>([]);
+  // 本試験形式の問題単位の記録(版番号が合うものだけ)。null=未ロード・読み込み失敗
+  const [questionAttempts, setQuestionAttempts] = useState<QuestionAttempt[] | null>(null);
   // 成績の読み込みに失敗したか。失敗時は「記録ゼロ」と同じ表示にせず、別の案内を出す(#473)
   const [loadError, setLoadError] = useState(false);
   // お気に入りの保存に失敗したときの案内(選択中の論点詳細に出す)
@@ -168,6 +172,21 @@ export default function Home() {
           setLoadError(true);
           setAttempts([]);
         }
+      });
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  // 本試験形式の記録をロード(失敗しても他の表示は出す。2軸の欄だけ出さない)
+  useEffect(() => {
+    let alive = true;
+    loadQuestionAttempts(storage, QUESTIONS)
+      .then(({ current }) => {
+        if (alive) setQuestionAttempts(current);
+      })
+      .catch((e) => {
+        console.error("[storage] getQuestionAttempts に失敗しました", e);
       });
     return () => {
       alive = false;
@@ -221,6 +240,13 @@ export default function Home() {
       .catch((e) => {
         console.error("[storage] getAttempts に失敗しました", e);
         setLoadError(true);
+      });
+    loadQuestionAttempts(storage, QUESTIONS)
+      .then(({ current }) => setQuestionAttempts(current))
+      .catch((e) => {
+        console.error("[storage] getQuestionAttempts に失敗しました", e);
+        // 画面に残っている値は復元前のもの
+        setQuestionAttempts(null);
       });
     storage
       .getFavorites()
@@ -1251,6 +1277,11 @@ export default function Home() {
                 })}
               </div>
             </div>
+
+            {/* 本試験形式の2軸(#644) */}
+            {attempts !== null && questionAttempts !== null && (
+              <ExamStatsCard stats={examStats(questionAttempts, attempts, QUESTIONS)} />
+            )}
 
             {/* 成長グラフ(集印の歩み) — 全件履歴で駆動 */}
             <GrowthChart attempts={attempts ?? []} questions={QUESTIONS} />
