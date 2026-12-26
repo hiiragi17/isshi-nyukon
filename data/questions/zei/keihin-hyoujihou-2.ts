@@ -4,14 +4,17 @@ import type { Question } from "@/types";
 export const keihinHyoujihou2: Question = {
   id: "q244",
   topicId: "q57",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #846)。2026-12-26 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/zei-verification.md の q244",
+    level: "primary",
+    answerLevel: "primary",
+    fileId: "不動産の表示に関する公正競争規約・同施行規則(令和4年9月1日全部改正施行・令和6年10月1日一部変更を含む現行認定規約)",
+    note: "新規追加(Issue #846)。2026-12-26 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「#845の5問を true」で verified: true にした。人は原文を確認していない。記録は docs/verification/zei-verification.md の q244",
   },
   lawVersion: {
     verifiedAgainst: "2024-10-01",
     driftChecked: "unchecked",
+    note: "表示規約は法令ではないので e-Gov の版が無い。協議会連合会の規約集(2025年8月掲載)で照合した。掲載後から基準日までの変更は確かめていないので unchecked。",
   },
   category: "税・その他",
   topic: "景品表示法",

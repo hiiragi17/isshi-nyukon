@@ -262,11 +262,6 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q234 は通達など、基準日時点の版かを確かめていない資料に依拠するので unchecked。読み物は当時の記録のまま。",
   },
-  "q57/q244": {
-    diff: {"driftChecked":{"reading":"checked","question":"unchecked"}},
-    reason:
-      "q244 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
-  },
   "q51/q242": {
     diff: {"revisionId":{"reading":"342AC0000000035_20260401_507AC0000000052","question":"332AC0000000026_20260401_508AC0000000012"}},
     reason:
@@ -276,6 +271,11 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     diff: {"revisionId":{"reading":"332AC0000000026_20260625_508AC0000000012","question":"340AC0000000033_20260401_508AC0000000012"},"verifiedAgainst":{"reading":"2026-06-25","question":"2026-04-01"},"driftChecked":{"reading":"analysed","question":"not_required"}},
     reason:
       "q243 は基準日版の法令に依拠する新規の問題。読み物は当時の記録のまま。",
+  },
+  "q57/q244": {
+    diff: {"driftChecked":{"reading":"checked","question":"unchecked"}},
+    reason:
+      "q244 は公正競争規約について基準日までの変更がないことを確かめていないので unchecked。読み物は当時の記録のまま。",
   },
 };
 

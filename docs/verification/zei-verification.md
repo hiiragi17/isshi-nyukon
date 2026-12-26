@@ -2258,9 +2258,9 @@ Refs #291, #280
 | 4 物件の名称に最寄りの駅の名称を使える | ○ | 表示規約19条1項 | ✅(AI) | — |
 
 - 🚩数字: 10パーセント
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-26 に AI が原文と肢・理由・解説・lesson を突き合わせ直した。肢の正誤に食い違いはなかった。協議会連合会の規約集(2025年8月掲載)で照合した。掲載後から基準日までの変更は確かめていないので driftChecked: unchecked。**原文との見比べは AI が行った。人は原文を確認していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-26。hiiragi17 の指示「#845の5問を true」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## 出典(一次ソース)
 
