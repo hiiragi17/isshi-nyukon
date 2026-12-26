@@ -2,7 +2,7 @@
 
 /** 本試験形式の開始画面(#659)。問数と分野を選んで始める */
 import type { Category } from "@/types";
-import { SESSION_COUNTS, weightedBreakdown, type ExamSessionOptions } from "@/lib/exam-session";
+import { SESSION_COUNTS, WEIGHTED_COUNT, weightedBreakdown, type ExamSessionOptions } from "@/lib/exam-session";
 import { CATEGORY_ORDER } from "@/lib/categories";
 import { INK, CARD, AI_BLUE, MUTED, LINE, SERIF, RADIUS } from "@/lib/tokens";
 import { card } from "@/lib/gameStyles";
@@ -75,8 +75,8 @@ export function ExamStart({
             <Chip
               key={n}
               on={count === n}
-              // 1問では配分できないので、配分の指定は外す
-              onClick={() => onChange({ ...options, count: n, weighted: n > 1 && weighted })}
+              // 配分できるのは5問だけなので、ほかの問数では指定を外す
+              onClick={() => onChange({ ...options, count: n, weighted: n === WEIGHTED_COUNT && weighted })}
             >
               {n}問
             </Chip>
@@ -94,7 +94,7 @@ export function ExamStart({
           ))}
         </div>
         <p style={note}>選ばなければ、全分野から出します。苦手な問題を先に出します。</p>
-        {count > 1 && (
+        {count === WEIGHTED_COUNT && (
           <div style={{ marginTop: 12 }}>
             <Chip on={weighted} onClick={() => onChange({ ...options, weighted: !weighted })}>
               本試験の配分で割り振る

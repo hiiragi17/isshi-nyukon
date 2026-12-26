@@ -15,6 +15,9 @@ import type { Shuffle } from "@/lib/quickPick";
 /** 開始画面で選べる問数 */
 export const SESSION_COUNTS = [1, 3, 5] as const;
 
+/** 「本試験の配分」を選べる問数。3問では4分野に行き渡らない(税・その他が0問になる) */
+export const WEIGHTED_COUNT = 5;
+
 export type ExamSessionOptions = {
   count: number;
   /** 出題する分野。空なら全分野 */
