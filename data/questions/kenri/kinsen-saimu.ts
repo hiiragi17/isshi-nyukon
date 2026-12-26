@@ -74,7 +74,7 @@ export const kinsenSaimu: Question = {
     },
     {
       segments: [
-        "Bが支払を遅れた場合、約定利率が法定利率より高くても、",
+        "Bの支払が遅れた場合、約定利率が法定利率より高くても、",
         "損害賠償の額は、法定利率で計算する。",
       ],
       correct: false,
