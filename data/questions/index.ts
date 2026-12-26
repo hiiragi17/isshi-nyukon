@@ -256,6 +256,7 @@ import { kokudoTodokede5 } from "./horei/kokudo-todokede-5";
 import { kukakuSeiri7 } from "./horei/kukaku-seiri-7";
 import { kukakuSeiri8 } from "./horei/kukaku-seiri-8";
 import { boukaChiiki } from "./horei/bouka-chiiki";
+import { ihanKenchiku } from "./horei/ihan-kenchiku";
 import { kanteiHyouka3 } from "./zei/kantei-hyouka-3";
 import { chikaKoji3 } from "./zei/chika-koji-3";
 import { tourokuMenkyozei2 } from "./zei/touroku-menkyozei-2";
@@ -539,6 +540,7 @@ const RAW_QUESTIONS: Question[] = [
   fuzaisha2,
   keiyakuSeiritsu2,
   boukaChiiki,
+  ihanKenchiku,
 ];
 
 /**
