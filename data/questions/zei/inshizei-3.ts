@@ -4,15 +4,17 @@ import type { Question } from "@/types";
 export const inshizei3: Question = {
   id: "q234",
   topicId: "q29",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #836)。2026-12-26 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/zei-verification.md の q234",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #836)。2026-12-26 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「確認してtrueにして」で verified: true にした。人は原文を確認していない。照合シートに基本通達12条・17条を足した。記録は docs/verification/zei-verification.md の q234",
   },
   lawVersion: {
     revisionId: "342AC0000000023_20260401_507AC0000000052",
     examBasisDate: "2026-04-01",
     driftChecked: "unchecked",
+    note: "基本通達・質疑応答事例(国税庁サイトの現行版)に依り、基準日時点の版かは確かめていないので unchecked。",
   },
   category: "税・その他",
   topic: "印紙税",
