@@ -282,11 +282,6 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q245 は基準日版の法令に依拠する新規の問題。読み物は当時の記録のまま。",
   },
-  "q32/q246": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q246 は新規の問題で、人の承認前なので unchecked。読み物は当時の記録のまま。",
-  },
   "q32/q247": {
     diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
     reason:

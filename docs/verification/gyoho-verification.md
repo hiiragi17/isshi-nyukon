@@ -5312,9 +5312,9 @@ Issue #328(#311の子issue)。q94(賃貸借の媒介は特定業務に該当し�
 | 4 一般保証業務を行える | ○ | 64条の3第2項1号 | ✅(AI) | — |
 
 - 🚩数字: なし
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-26 に AI が原文と肢・理由・解説・lesson を突き合わせ直した。肢の正誤に食い違いはなかった。版の施行日が法令基準日(2026-04-01)と一致するので driftChecked: not_required。**原文との見比べは AI が行った。人は原文を確認していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-26。hiiragi17 の指示「5問を true にする」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## q247 保証協会 / 弁済業務の認証と納付の期限(Issue #851。新規追加。照合日 2026-12-26)
 
