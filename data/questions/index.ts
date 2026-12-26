@@ -228,6 +228,11 @@ import { nochiHou4 } from "./horei/nochi-hou-4";
 import { kokudoTodokede4 } from "./horei/kokudo-todokede-4";
 import { kenchikuKakunin2 } from "./horei/kenchiku-kakunin-2";
 import { toshiKeikaku4 } from "./horei/toshi-keikaku-4";
+import { fudousanShutokuzei2 } from "./zei/fudousan-shutokuzei-2";
+import { koteiShisanzei3 } from "./zei/kotei-shisanzei-3";
+import { inshizei2 } from "./zei/inshizei-2";
+import { inshizei3 } from "./zei/inshizei-3";
+import { kanteiHyouka2 } from "./zei/kantei-hyouka-2";
 import { shouhiTaishaku } from "./kenri/shouhi-taishaku";
 import { toshiKeikaku5 } from "./horei/toshi-keikaku-5";
 import { nochiHou5 } from "./horei/nochi-hou-5";
@@ -467,6 +472,11 @@ const RAW_QUESTIONS: Question[] = [
   kokudoTodokede4,
   kenchikuKakunin2,
   toshiKeikaku4,
+  fudousanShutokuzei2,
+  koteiShisanzei3,
+  inshizei2,
+  inshizei3,
+  kanteiHyouka2,
   shouhiTaishaku,
   toshiKeikaku5,
   nochiHou5,
