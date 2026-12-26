@@ -282,31 +282,6 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q245 は基準日版の法令に依拠する新規の問題。読み物は当時の記録のまま。",
   },
-  "q25/q262": {
-    diff: {"verifiedAgainst":{"reading":"2025-06-01","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
-    reason:
-      "q262 は未承認の新規問題(verified: false)。承認を受けたら版を記録してそろえる。",
-  },
-  "q50/q263": {
-    diff: {"verifiedAgainst":{"reading":"2025-06-01","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
-    reason:
-      "q263 は未承認の新規問題(verified: false)。承認を受けたら版を記録してそろえる。",
-  },
-  "q50/q264": {
-    diff: {"verifiedAgainst":{"reading":"2025-06-01","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
-    reason:
-      "q264 は未承認の新規問題(verified: false)。承認を受けたら版を記録してそろえる。",
-  },
-  "q49/q261": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q261 は未承認の新規問題(verified: false)。承認を受けたら版を記録してそろえる。",
-  },
-  "q69/q260": {
-    diff: {"revisionId":{"reading":"325AC0000000201_20260401_507AC0000000068","question":"325CO0000000338_20251201_507CO0000000377"},"verifiedAgainst":{"reading":"2026-04-01","question":undefined}},
-    reason:
-      "q260 は未承認の新規問題(verified: false)。承認を受けたら版を記録してそろえる。",
-  },
   "q71/q256": {
     diff: {"revisionId":{"reading":undefined,"question":"403AC0000000090_20230614_505AC0000000053"},"verifiedAgainst":{"reading":undefined,"question":"2023-06-14"},"driftChecked":{"reading":"unchecked","question":"checked"}},
     reason:
