@@ -186,6 +186,7 @@ export const TOPIC_LOW_PRIORITY: ReadonlySet<string> = new Set([
   // 税・その他: 常識問題に近い
   "q55", // 土地
   "q56", // 建物
+  "q236", // 消費貸借(本試験での出題頻度が低い)
 ]);
 
 /**
