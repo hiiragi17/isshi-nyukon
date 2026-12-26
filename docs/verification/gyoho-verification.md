@@ -5380,9 +5380,9 @@ Issue #328(#311の子issue)。q94(賃貸借の媒介は特定業務に該当し�
 | 4 講じないときは説明不要 | ×(誤り) | 35条1項13号は「講ずるかどうか」 | ✅(AI) | — |
 
 - 🚩数字: なし
-- AI の下書き照合。人は確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- 2026-12-26 に AI が原文と肢・理由・解説・lesson を突き合わせ直した。肢の正誤に食い違いはなかった。版の施行日が法令基準日(2026-04-01)と一致するので driftChecked: not_required。**原文との見比べは AI が行った。人は原文を確認していない。** 記録は `verified: true` / `source.level: primary` / `answerLevel: primary`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-26。hiiragi17 の指示「5問を true にする」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## q249 重要事項説明(35条) / 35条の区域と建物の事項(Issue #853。新規追加。照合日 2026-12-26)
 
