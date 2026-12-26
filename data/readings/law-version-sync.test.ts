@@ -282,31 +282,6 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q245 は基準日版の法令に依拠する新規の問題。読み物は当時の記録のまま。",
   },
-  "q18/q255": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q255 は新規の問題で、人の承認がまだなので unchecked。",
-  },
-  "q62/q259": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q259 は新規の問題で、人の承認がまだなので unchecked。",
-  },
-  "q46/q258": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q258 は新規の問題で、人の承認がまだなので unchecked。",
-  },
-  "q58/q257": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q257 は新規の問題で、人の承認がまだなので unchecked。",
-  },
-  "q71/q256": {
-    diff: {"revisionId":{"reading":undefined,"question":"129AC0000000089_20260401_506AC0000000033"}},
-    reason:
-      "q256 は民法395条と借地借家法36条にまたがり、版は民法のものを記録している。読み物は版の ID を記録していない。",
-  },
   "q12/q249": {
     diff: {"revisionId":{"reading":"327AC1000000176_20260401_507AC0000000068","question":"332M50004000012_20260401_507M60000802002"}},
     reason:
