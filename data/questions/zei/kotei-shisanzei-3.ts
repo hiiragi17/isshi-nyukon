@@ -4,15 +4,17 @@ import type { Question } from "@/types";
 export const koteiShisanzei3: Question = {
   id: "q232",
   topicId: "q28",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #834)。2026-12-26 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/zei-verification.md の q232",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #834)。2026-12-26 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「確認してtrueにして」で verified: true にした。人は原文を確認していない。縦覧の lesson・理由・解説に「原則として」を足した(416条1項ただし書の災害等の特例があるため)。記録は docs/verification/zei-verification.md の q232",
   },
   lawVersion: {
     revisionId: "325AC0000000226_20260401_508AC0000000002",
+    verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    driftChecked: "not_required",
   },
   category: "税・その他",
   topic: "固定資産税",
@@ -22,7 +24,7 @@ export const koteiShisanzei3: Question = {
   lesson: [
     "登記や台帳の所有者である個人が賦課期日前に死亡しているときは、同日に現に所有している者が納税義務者(343条2項)。",
     "徴収は普通徴収(364条1項)。",
-    "縦覧は毎年4月1日から、4月20日か最初の納期限の日の遅い方の日以後の日まで(416条1項)。",
+    "縦覧は原則として毎年4月1日から、4月20日か最初の納期限の日の遅い方の日以後の日まで(416条1項)。",
     "台帳の価格への不服は、固定資産評価審査委員会に審査の申出をする(432条1項)。",
   ],
   choices: [
@@ -85,7 +87,7 @@ export const koteiShisanzei3: Question = {
       wrongIndex: 1,
       reasons: [
         {
-          text: "縦覧の期間は、4月1日から、4月20日か最初の納期限の日のいずれか遅い日以後の日までと定められているから",
+          text: "縦覧の期間は、原則として4月1日から、4月20日か最初の納期限の日のいずれか遅い日以後の日までと定められているから",
           correct: true,
         },
         {
@@ -98,7 +100,7 @@ export const koteiShisanzei3: Question = {
         },
       ],
       explanation:
-        "誤り。縦覧は4月1日から、4月20日か最初の納期限の日のうち遅い方の日以後の日までです(地方税法416条1項)。",
+        "誤り。縦覧は原則として4月1日から、4月20日か最初の納期限の日のうち遅い方の日以後の日までです(地方税法416条1項)。",
     },
     {
       segments: [
