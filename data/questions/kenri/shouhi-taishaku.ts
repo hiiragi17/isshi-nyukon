@@ -79,8 +79,7 @@ export const shouhiTaishaku: Question = {
     {
       segments: [
         "返還の時期を定めなかった場合、借主Bは、",
-        "貸主Aが相当の期間を定めて催告するまで、",
-        "返還をすることができない。",
+        "貸主Aが相当の期間を定めて催告するまで、返還をすることができない。",
       ],
       correct: false,
       wrongIndex: 1,
