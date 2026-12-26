@@ -242,6 +242,7 @@ import { igon3 } from "./kenri/igon-3";
 import { shoumetsuJikou2 } from "./kenri/shoumetsu-jikou-2";
 import { fuzaisha2 } from "./kenri/fuzaisha-2";
 import { keiyakuSeiritsu2 } from "./kenri/keiyaku-seiritsu-2";
+import { saikenshaDaii } from "./kenri/saikensha-daii";
 import { toshiKeikaku5 } from "./horei/toshi-keikaku-5";
 import { nochiHou5 } from "./horei/nochi-hou-5";
 import { kukakuSeiri5 } from "./horei/kukaku-seiri-5";
@@ -541,6 +542,7 @@ const RAW_QUESTIONS: Question[] = [
   keiyakuSeiritsu2,
   boukaChiiki,
   ihanKenchiku,
+  saikenshaDaii,
 ];
 
 /**
