@@ -105,7 +105,7 @@ export const ihanKenchiku: Question = {
       wrongIndex: 1,
       reasons: [
         {
-          text: "3か月を超えて存続させるには、許可が必要だから",
+          text: "3か月を超えて存続させるには、原則として許可が必要だから",
           correct: true,
         },
         {
