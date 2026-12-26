@@ -242,6 +242,7 @@ import { chikaKoji3 } from "./zei/chika-koji-3";
 import { tourokuMenkyozei2 } from "./zei/touroku-menkyozei-2";
 import { joutoShotoku3 } from "./zei/jouto-shotoku-3";
 import { keihinHyoujihou2 } from "./zei/keihin-hyoujihou-2";
+import { eigyouHoshoukin3 } from "./gyoho/eigyou-hoshoukin-3";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -491,6 +492,7 @@ const RAW_QUESTIONS: Question[] = [
   tourokuMenkyozei2,
   joutoShotoku3,
   keihinHyoujihou2,
+  eigyouHoshoukin3,
 ];
 
 /**
