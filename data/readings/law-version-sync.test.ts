@@ -287,6 +287,11 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q260 は建築基準法施行令の版で照合した。読み物は建築基準法の版を記録している。",
   },
+  "q47/q269": {
+    diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "問題は版の施行日が基準日と一致するので not_required。読み物は checked のまま。",
+  },
   "q71/q256": {
     diff: {"revisionId":{"reading":undefined,"question":"403AC0000000090_20230614_505AC0000000053"},"verifiedAgainst":{"reading":undefined,"question":"2023-06-14"},"driftChecked":{"reading":"unchecked","question":"checked"}},
     reason:

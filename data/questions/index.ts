@@ -239,6 +239,9 @@ import { shakka3 } from "./kenri/shakka-3";
 import { kubunShoyuu6 } from "./kenri/kubun-shoyuu-6";
 import { fudousanTouki5 } from "./kenri/fudousan-touki-5";
 import { igon3 } from "./kenri/igon-3";
+import { shoumetsuJikou2 } from "./kenri/shoumetsu-jikou-2";
+import { fuzaisha2 } from "./kenri/fuzaisha-2";
+import { keiyakuSeiritsu2 } from "./kenri/keiyaku-seiritsu-2";
 import { toshiKeikaku5 } from "./horei/toshi-keikaku-5";
 import { nochiHou5 } from "./horei/nochi-hou-5";
 import { kukakuSeiri5 } from "./horei/kukaku-seiri-5";
@@ -252,6 +255,8 @@ import { jouReiSeigen2 } from "./horei/jourei-seigen-2";
 import { kokudoTodokede5 } from "./horei/kokudo-todokede-5";
 import { kukakuSeiri7 } from "./horei/kukaku-seiri-7";
 import { kukakuSeiri8 } from "./horei/kukaku-seiri-8";
+import { boukaChiiki } from "./horei/bouka-chiiki";
+import { ihanKenchiku } from "./horei/ihan-kenchiku";
 import { kanteiHyouka3 } from "./zei/kantei-hyouka-3";
 import { chikaKoji3 } from "./zei/chika-koji-3";
 import { tourokuMenkyozei2 } from "./zei/touroku-menkyozei-2";
@@ -531,6 +536,11 @@ const RAW_QUESTIONS: Question[] = [
   kokudoTodokede5,
   kukakuSeiri7,
   kukakuSeiri8,
+  shoumetsuJikou2,
+  fuzaisha2,
+  keiyakuSeiritsu2,
+  boukaChiiki,
+  ihanKenchiku,
 ];
 
 /**
