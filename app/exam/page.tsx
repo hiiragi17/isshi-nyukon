@@ -64,6 +64,8 @@ export default function ExamPage() {
   const [queue, setQueue] = useState<Question[]>([]);
   const [index, setIndex] = useState(0);
   const [outcomes, setOutcomes] = useState<ExamOutcome[]>([]);
+  // 複数問のセッション(最後にまとめを出す)か。取りこぼしが1問だけの再挑戦もセッションのまま
+  const [isSession, setIsSession] = useState(false);
   // 同じ問題を続けて解くときも、画面の状態を作り直すための連番
   const [seq, setSeq] = useState(0);
   const [dateKey, setDateKey] = useState("");
@@ -76,7 +78,8 @@ export default function ExamPage() {
     setActiveTerm(null);
     window.scrollTo?.(0, 0);
   };
-  const run = (questions: Question[]) => {
+  const run = (questions: Question[], session: boolean) => {
+    setIsSession(session);
     setQueue(questions);
     setIndex(0);
     setOutcomes([]);
@@ -108,11 +111,10 @@ export default function ExamPage() {
       new Date(),
       shuffleInPlace,
     );
-    if (questions.length > 0) run(questions);
+    if (questions.length > 0) run(questions, options.count > 1);
   };
 
   const question = queue[index];
-  const isSession = queue.length > 1;
   const last = index + 1 >= queue.length;
 
   const toTop = () => router.push("/");
@@ -130,7 +132,7 @@ export default function ExamPage() {
       return show("question");
     }
     // 1問のとき。直前の問題の成績は保存済みなので、読み直して次の問題を選ぶ
-    pickNext(options, question?.id).then((q) => run([q]));
+    pickNext(options, question?.id).then((q) => run([q], false));
   };
 
   if (view === "loading") return null;
@@ -204,7 +206,7 @@ export default function ExamPage() {
           <ExamSummary
             questions={queue}
             outcomes={outcomes}
-            onRetryMissed={run}
+            onRetryMissed={(missed) => run(missed, true)}
             onRestart={() => show("start")}
             onToTop={toTop}
           />
