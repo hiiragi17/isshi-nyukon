@@ -80,8 +80,7 @@ export const inshizei2: Question = {
     {
       segments: [
         "一通の契約書に、土地の譲渡金額5,000万円と建物の譲渡金額3,000万円を区分して記載した場合、記載金額は、",
-        "高い方の",
-        "5,000万円である。",
+        "高い方の5,000万円である。",
       ],
       correct: false,
       wrongIndex: 1,
@@ -105,8 +104,7 @@ export const inshizei2: Question = {
     {
       segments: [
         "一通の契約書に、土地の譲渡金額4,000万円と建物の建築請負金額6,000万円を区分して記載した場合、記載金額は、",
-        "両者を合計した",
-        "1億円である。",
+        "両者を合計した1億円である。",
       ],
       correct: false,
       wrongIndex: 1,

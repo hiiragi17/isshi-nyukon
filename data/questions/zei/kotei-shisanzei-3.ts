@@ -55,11 +55,10 @@ export const koteiShisanzei3: Question = {
     {
       segments: [
         "固定資産税の徴収については、",
-        "納税者が自分で税額を申告して納める",
-        "申告納付の方法によらなければならない。",
+        "納税者が自分で税額を申告して納める申告納付の方法によらなければならない。",
       ],
       correct: false,
-      wrongIndex: 2,
+      wrongIndex: 1,
       reasons: [
         {
           text: "固定資産税の徴収は、普通徴収の方法によらなければならないと定められているから",

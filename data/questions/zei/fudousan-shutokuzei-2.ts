@@ -55,11 +55,10 @@ export const fudousanShutokuzei2: Question = {
     {
       segments: [
         "不動産取得税は、道府県が課する税のうち、",
-        "使いみちを特定しない普通税ではなく、",
-        "使いみちが決まっている目的税に区分される。",
+        "使いみちを特定しない普通税ではなく、使いみちが決まっている目的税に区分される。",
       ],
       correct: false,
-      wrongIndex: 2,
+      wrongIndex: 1,
       reasons: [
         {
           text: "不動産取得税は、道府県が普通税として課するものに挙げられているから",
@@ -105,11 +104,10 @@ export const fudousanShutokuzei2: Question = {
     {
       segments: [
         "個人が自分の住むための耐震基準適合既存住宅を取得した場合、価格から控除する額は、",
-        "その住宅が新築された時ではなく、",
-        "取得した時の新築住宅の控除額である。",
+        "その住宅が新築された時ではなく、取得した時の新築住宅の控除額である。",
       ],
       correct: false,
-      wrongIndex: 2,
+      wrongIndex: 1,
       reasons: [
         {
           text: "控除するのは、その住宅が新築された時に施行されていた規定による控除額だから",
