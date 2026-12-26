@@ -1028,7 +1028,7 @@ export default function Home() {
                 letterSpacing: 3,
               }}
             >
-              本試験形式で解く(1問)
+              本試験形式で解く
             </button>
 
             {/* 参考書モード(論点の読み物一覧)の入口。検地帳の論点詳細を経由しなくても入れる */}

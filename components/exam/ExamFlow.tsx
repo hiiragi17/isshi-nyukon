@@ -35,6 +35,18 @@ import { termify } from "@/components/TermText";
 import { ZenshiEngine } from "@/components/engine/ZenshiEngine";
 import type { EngineResult } from "@/components/engine/types";
 
+/** 1問の結果。複数問のセッションのまとめに使う(#659) */
+export type ExamOutcome = {
+  questionId: string;
+  /** 本試験形式(①)で正解したか */
+  correct: boolean;
+  /** 全肢決着の得点と満点 */
+  pts: number;
+  max: number;
+  /** ①の答えと、②の判定が一致したか */
+  consistent: boolean;
+};
+
 type Stage = "pick" | "judge" | "limbs" | "result";
 
 /** 挑戦ごとに一意なID。肢の `Attempt.questionAttemptId` と `QuestionAttempt.id` を結ぶ */
@@ -107,6 +119,8 @@ export function ExamFlow({
   onNextQuestion,
   onToTop,
   onToNormal,
+  nextLabel = "もう1問、本試験形式で解く",
+  onResult,
 }: {
   question: Question;
   /** 出題日(JST)。形式の選び方(分野ごとの重み)の疑似乱数に使う */
@@ -118,6 +132,10 @@ export function ExamFlow({
   onToTop: () => void;
   /** 通常の出題(範囲選択)へ戻る(#643) */
   onToNormal: () => void;
+  /** 結果画面の「次へ」のボタンの文言 */
+  nextLabel?: string;
+  /** 結果画面に進むときに、1回だけ呼ぶ */
+  onResult?: (outcome: ExamOutcome) => void;
 }) {
   const exam: ExamQuestion = useMemo(
     () => buildExamQuestion(question, dateKey),
@@ -395,7 +413,17 @@ export function ExamFlow({
           onComplete={(r) => completeLimb(ci, r)}
           nextLabel={last ? "結果を見る" : "次の肢へ"}
           onNext={() => {
-            if (last) setStage("result");
+            if (last) {
+              const js = judgments as boolean[];
+              onResult?.({
+                questionId: question.id,
+                correct: pick === exam.answerIndex,
+                pts: results.reduce((s, r) => s + (r?.pts ?? 0), 0),
+                max: choices.reduce((s, _, i) => s + maxOf(question, i), 0),
+                consistent: impliedAnswerIndex(exam, js) === pick,
+              });
+              setStage("result");
+            }
             else setLimbIdx(ci + 1);
           }}
         />
@@ -509,7 +537,7 @@ export function ExamFlow({
 
       <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
         <button type="button" onClick={onNextQuestion} style={primaryButton}>
-          もう1問、本試験形式で解く
+          {nextLabel}
         </button>
         <button
           type="button"

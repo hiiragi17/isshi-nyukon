@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test";
+import { test, expect, type Page } from "@playwright/test";
 import { STORAGE_KEY } from "./helpers";
 
 /**
@@ -8,6 +8,23 @@ import { STORAGE_KEY } from "./helpers";
  * 対象は先頭の問題(q1)。形式(単一選択・組合せ・個数)は出題日から決まるので、選択肢は先頭を選ぶ。
  */
 const QUESTION_ATTEMPTS_KEY = "isshi-nyukon:question-attempts:v1";
+
+/** ②b: 肢ごとに解き切る(判定ミスの肢は解説へ直行し、正しい判定の肢は箇所・理由へ進む) */
+async function solveLimbs(page: Page) {
+  for (let n = 0; n < 4; n++) {
+    const next = page.getByRole("button", { name: /^(次の肢へ|結果を見る)$/ });
+    const seg = page.locator("button.seg-btn").first();
+    const reason = page.locator("button.opt-btn").first();
+    await expect(next.or(seg).or(reason)).toBeVisible();
+    if (await seg.isVisible()) {
+      await seg.click();
+      await reason.click();
+    } else if (await reason.isVisible()) {
+      await reason.click();
+    }
+    await next.click();
+  }
+}
 
 test("本試験形式: ①を選び、②で4肢の判定が終わるまで正誤が出ず、③で結果と記録が残る", async ({
   page,
@@ -48,20 +65,7 @@ test("本試験形式: ①を選び、②で4肢の判定が終わるまで正�
 
   await proceed.click();
 
-  // ②b: 肢ごとに解き切る(判定ミスの肢は解説へ直行し、正しい判定の肢は箇所・理由へ進む)
-  for (let n = 0; n < 4; n++) {
-    const next = page.getByRole("button", { name: /^(次の肢へ|結果を見る)$/ });
-    const seg = page.locator("button.seg-btn").first();
-    const reason = page.locator("button.opt-btn").first();
-    await expect(next.or(seg).or(reason)).toBeVisible();
-    if (await seg.isVisible()) {
-      await seg.click();
-      await reason.click();
-    } else if (await reason.isVisible()) {
-      await reason.click();
-    }
-    await next.click();
-  }
+  await solveLimbs(page);
 
   // ③: 結果
   await expect(page.getByText(/本試験なら、(不)?正解/)).toBeVisible();
@@ -83,4 +87,29 @@ test("本試験形式: ①を選び、②で4肢の判定が終わるまで正�
     expect(a.questionRevision).toBe(saved.qa[0].questionRevision);
   }
   expect(saved.attempts.map((a: { choiceIndex: number }) => a.choiceIndex).sort()).toEqual([0, 1, 2, 3]);
+});
+
+test("本試験形式: 3問のセッションを解き、まとめの結果が出る", async ({ page }) => {
+  await page.goto("/exam");
+  await page.getByRole("button", { name: "3問", exact: true }).click();
+  await page.getByRole("button", { name: "開廷する" }).click();
+
+  for (let n = 1; n <= 3; n++) {
+    await expect(page.getByText(`第${n}問 / 全3問`)).toBeVisible();
+    await page.getByRole("radio").first().click();
+    await page.getByRole("button", { name: "この答えで決める" }).click();
+    const groups = page.getByRole("group", { name: /^肢.+の判定$/ });
+    await expect(groups).toHaveCount(4);
+    for (let i = 0; i < 4; i++) {
+      await groups.nth(i).getByRole("button", { name: "◯ 正しい" }).click();
+    }
+    await page.getByRole("button", { name: "判定を確定して、理由づけへ" }).click();
+    await solveLimbs(page);
+    await page
+      .getByRole("button", { name: n < 3 ? "次の問題へ" : "まとめの結果を見る" })
+      .click();
+  }
+
+  await expect(page.getByRole("heading", { name: "まとめの結果" })).toBeVisible();
+  await expect(page.getByText(/3問中\d問/)).toBeVisible();
 });

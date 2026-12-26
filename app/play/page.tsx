@@ -580,7 +580,7 @@ export default function PlayPage() {
               letterSpacing: 3,
             }}
           >
-            本試験形式で解く(1問)
+            本試験形式で解く
           </button>
 
           {totalItems >= 5 && (

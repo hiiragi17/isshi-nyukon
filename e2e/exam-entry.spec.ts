@@ -7,7 +7,7 @@ import { STORAGE_KEY, waitDashboardReady } from "./helpers";
  * - 本試験形式の画面から、通常の出題(/play)へ戻れる
  * - 本試験形式で出す問題は、既存の優先度(弱点が先)で選ばれる
  */
-const ENTRY = "本試験形式で解く(1問)";
+const ENTRY = "本試験形式で解く";
 
 test("ダッシュボードの入口から本試験形式に入り、通常の出題へ戻れる", async ({ page }) => {
   await page.goto("/");
@@ -15,6 +15,7 @@ test("ダッシュボードの入口から本試験形式に入り、通常の�
   await page.getByRole("button", { name: ENTRY }).click();
 
   await expect(page).toHaveURL(/\/exam$/);
+  await page.getByRole("button", { name: "開廷する" }).click();
   await expect(page.getByRole("radiogroup", { name: "答えを1つ選ぶ" })).toBeVisible();
 
   // 通常の出題(範囲選択)へ。解いた肢の成績は保存されているので、確認のうえ移る
@@ -28,7 +29,7 @@ test("範囲選択画面(/play)の入口から本試験形式に入れる", asyn
   await page.goto("/play");
   await page.getByRole("button", { name: ENTRY }).click();
   await expect(page).toHaveURL(/\/exam$/);
-  await expect(page.getByRole("radiogroup", { name: "答えを1つ選ぶ" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "開廷する" })).toBeVisible();
 });
 
 test("中断の確認で「キャンセル」を選ぶと、本試験形式の画面に留まる", async ({ page }) => {
@@ -63,5 +64,6 @@ test("問題の指定がなければ、既存の優先度で選ぶ(弱点の問�
     [STORAGE_KEY, now],
   );
   await page.goto("/exam");
+  await page.getByRole("button", { name: "開廷する" }).click();
   await expect(page.getByText(/ — .+\(.+\)/).first()).toHaveText(heading);
 });

@@ -46,6 +46,23 @@ function bucketsByQuestion(
 }
 
 /**
+ * 本試験形式にできる問題を、出題の優先度順に並べる(同じ分類の中の順序は `shuffle`)。
+ * 複数問のセッション(`lib/exam-session.ts`。#659)が使う。
+ */
+export function rankExamQuestions(
+  questions: Question[],
+  attempts: Attempt[],
+  now: Date = new Date(),
+  shuffle: Shuffle<Question> = (a) => a,
+): Question[] {
+  const eligible = questions.filter(isExamEligible);
+  const buckets = bucketsByQuestion(eligible, attempts, now);
+  return BUCKET_ORDER.flatMap((bucket) =>
+    shuffle(eligible.filter((q) => buckets.get(q.id) === bucket)),
+  );
+}
+
+/**
  * 本試験形式で出す問題を1つ選ぶ。出せる問題がなければ null。
  *
  * @param questions 候補(本試験形式にできない問題は、ここで除く)
