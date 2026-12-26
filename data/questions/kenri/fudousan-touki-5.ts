@@ -4,15 +4,17 @@ import type { Question } from "@/types";
 export const fudousanTouki5: Question = {
   id: "q258",
   topicId: "q46",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #864)。2026-12-26 に AI が一次ソースの原文を取得して下書き照合した。記録は docs/verification/kenri-verification.md の q258",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #864)。2026-12-26 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「確認してtrueにする」で verified: true にした。人は原文を確認していない。記録は docs/verification/kenri-verification.md の q258",
   },
   lawVersion: {
     revisionId: "416AC0000000123_20260401_506AC0000000030",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2026-04-01",
+    driftChecked: "not_required",
   },
   category: "権利関係(民法)",
   topic: "不動産登記法",
