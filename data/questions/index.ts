@@ -246,6 +246,7 @@ import { eigyouHoshoukin3 } from "./gyoho/eigyou-hoshoukin-3";
 import { hoshouKyoukai4 } from "./gyoho/hoshou-kyoukai-4";
 import { hoshouKyoukai5 } from "./gyoho/hoshou-kyoukai-5";
 import { juuyouJikou7 } from "./gyoho/juuyou-jikou-7";
+import { juuyouJikou8 } from "./gyoho/juuyou-jikou-8";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -499,6 +500,7 @@ const RAW_QUESTIONS: Question[] = [
   hoshouKyoukai4,
   hoshouKyoukai5,
   juuyouJikou7,
+  juuyouJikou8,
 ];
 
 /**
