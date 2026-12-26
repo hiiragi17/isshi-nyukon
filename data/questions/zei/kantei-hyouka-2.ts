@@ -4,14 +4,16 @@ import type { Question } from "@/types";
 export const kanteiHyouka2: Question = {
   id: "q235",
   topicId: "q53",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #837)。2026-12-26 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/zei-verification.md の q235",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #837)。2026-12-26 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「確認してtrueにして」で verified: true にした。人は原文を確認していない。照合シートに価格形成要因の3分類・適合の原則・同一需給圏の続きの文を足した。記録は docs/verification/zei-verification.md の q235",
   },
   lawVersion: {
     verifiedAgainst: "2014-05-01",
     driftChecked: "unchecked",
+    note: "不動産鑑定評価基準は最終改正が平成26年5月1日の版(国交省 PDF)で照合した。基準日まで改正がないことは確かめていないので unchecked。",
   },
   category: "税・その他",
   topic: "不動産鑑定評価",
