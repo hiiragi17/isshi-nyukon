@@ -277,6 +277,16 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q244 は公正競争規約について基準日までの変更がないことを確かめていないので unchecked。読み物は当時の記録のまま。",
   },
+  "q31/q245": {
+    diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "q245 は基準日版の法令に依拠する新規の問題。読み物は当時の記録のまま。",
+  },
+  "q12/q249": {
+    diff: {"revisionId":{"reading":"327AC1000000176_20260401_507AC0000000068","question":"332M50004000012_20260401_507M60000802002"}},
+    reason:
+      "q249 の答えは施行規則で決まるので、版は施行規則のもの。読み物は法律の版を記録している。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {
