@@ -4,15 +4,17 @@ import type { Question } from "@/types";
 export const juuyouJikou8: Question = {
   id: "q249",
   topicId: "q12",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #853)。2026-12-26 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/gyoho-verification.md の q249",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #853)。2026-12-26 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「5問を true にする」で verified: true にした。人は原文を確認していない。記録は docs/verification/gyoho-verification.md の q249",
   },
   lawVersion: {
     revisionId: "332M50004000012_20260401_507M60000802002",
+    verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    driftChecked: "not_required",
   },
   category: "宅建業法",
   topic: "重要事項説明(35条)",

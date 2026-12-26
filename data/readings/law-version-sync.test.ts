@@ -283,9 +283,9 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
       "q245 は基準日版の法令に依拠する新規の問題。読み物は当時の記録のまま。",
   },
   "q12/q249": {
-    diff: {"revisionId":{"reading":"327AC1000000176_20260401_507AC0000000068","question":"332M50004000012_20260401_507M60000802002"},"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    diff: {"revisionId":{"reading":"327AC1000000176_20260401_507AC0000000068","question":"332M50004000012_20260401_507M60000802002"}},
     reason:
-      "q249 は新規の問題で、人の承認前なので unchecked。読み物は当時の記録のまま。",
+      "q249 の答えは施行規則で決まるので、版は施行規則のもの。読み物は法律の版を記録している。",
   },
 };
 
