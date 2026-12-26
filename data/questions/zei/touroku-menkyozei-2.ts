@@ -4,19 +4,21 @@ import type { Question } from "@/types";
 export const tourokuMenkyozei2: Question = {
   id: "q242",
   topicId: "q51",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #843)。2026-12-26 に AI が一次ソースの原文を取得して下書き照合した。人の承認はまだ。記録は docs/verification/zei-verification.md の q242",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #843)。2026-12-26 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「#845の5問を true」で verified: true にした。人は原文を確認していない。記録は docs/verification/zei-verification.md の q242",
   },
   lawVersion: {
     revisionId: "332AC0000000026_20260401_508AC0000000012",
+    verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    driftChecked: "not_required",
   },
   category: "税・その他",
   topic: "登録免許税",
-  law: "租税特別措置法72条・73条、同法施行令42条",
+  law: "租税特別措置法72条・73条、同法施行令41条・42条",
   scenario:
     "登録免許税の税率の軽減措置に関する次の記述を判定せよ。",
   lesson: [
