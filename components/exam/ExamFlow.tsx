@@ -121,6 +121,7 @@ export function ExamFlow({
   onToNormal,
   nextLabel = "もう1問、本試験形式で解く",
   onResult,
+  onSaveFailure,
 }: {
   question: Question;
   /** 出題日(JST)。形式の選び方(分野ごとの重み)の疑似乱数に使う */
@@ -136,6 +137,8 @@ export function ExamFlow({
   nextLabel?: string;
   /** 結果画面に進むときに、1回だけ呼ぶ */
   onResult?: (outcome: ExamOutcome) => void;
+  /** 成績の保存に失敗するたびに呼ぶ(この画面を閉じたあとの失敗も含む) */
+  onSaveFailure?: () => void;
 }) {
   const exam: ExamQuestion = useMemo(
     () => buildExamQuestion(question, dateKey),
@@ -174,6 +177,7 @@ export function ExamFlow({
       .catch((e) => {
         console.error("[storage] saveQuestionAttempt に失敗しました", e);
         setSaveFailures((n) => n + 1);
+        onSaveFailure?.();
       });
     setStage("judge");
   };
@@ -194,6 +198,7 @@ export function ExamFlow({
       .catch((e) => {
         console.error("[storage] saveAttempt に失敗しました", e);
         setSaveFailures((n) => n + 1);
+        onSaveFailure?.();
       });
   };
 

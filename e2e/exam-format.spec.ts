@@ -111,5 +111,7 @@ test("本試験形式: 3問のセッションを解き、まとめの結果が�
   }
 
   await expect(page.getByRole("heading", { name: "まとめの結果" })).toBeVisible();
+  // 画面の切り替えで、フォーカスが切り替えた先へ移る
+  await expect(page.getByTestId("exam-content")).toBeFocused();
   await expect(page.getByText(/3問中\d問/)).toBeVisible();
 });

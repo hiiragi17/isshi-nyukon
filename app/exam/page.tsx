@@ -9,7 +9,7 @@
  * 開始画面で問数(1・3・5)と分野を選ぶ(#659)。`?q=<問題ID>` を指定したときは、開始画面を
  * 飛ばしてその1問を出す。出題の優先度は、弱点 > 復習期限切れ > 未着手 > その他。
  */
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { QUESTIONS } from "@/data/questions";
 import type { Question } from "@/types";
@@ -66,6 +66,11 @@ export default function ExamPage() {
   const [outcomes, setOutcomes] = useState<ExamOutcome[]>([]);
   // 複数問のセッション(最後にまとめを出す)か。取りこぼしが1問だけの再挑戦もセッションのまま
   const [isSession, setIsSession] = useState(false);
+  // このセッションで成績の保存に失敗したか(まとめの結果でも知らせる)
+  const [saveFailed, setSaveFailed] = useState(false);
+  // 画面を切り替えたら、切り替えた先へフォーカスを移す(押したボタンが消えるため)
+  const content = useRef<HTMLDivElement>(null);
+  const moveFocus = useRef(false);
   // 同じ問題を続けて解くときも、画面の状態を作り直すための連番
   const [seq, setSeq] = useState(0);
   const [dateKey, setDateKey] = useState("");
@@ -73,6 +78,7 @@ export default function ExamPage() {
   const [activeTerm, setActiveTerm] = useState<string | null>(null);
 
   const show = (next: View) => {
+    moveFocus.current = true;
     setView(next);
     setLessonOpen(false);
     setActiveTerm(null);
@@ -83,6 +89,7 @@ export default function ExamPage() {
     setQueue(questions);
     setIndex(0);
     setOutcomes([]);
+    setSaveFailed(false);
     setSeq((n) => n + 1);
     setDateKey(jstDateKey(new Date()));
     show("question");
@@ -102,6 +109,12 @@ export default function ExamPage() {
     } else setView("start");
     /* eslint-enable react-hooks/set-state-in-effect */
   }, []);
+
+  useEffect(() => {
+    if (!moveFocus.current) return;
+    moveFocus.current = false;
+    content.current?.focus({ preventScroll: true });
+  }, [view, seq]);
 
   const start = async () => {
     const questions = buildExamSession(
@@ -179,38 +192,42 @@ export default function ExamPage() {
             </button>
           ))}
         </div>
-        {view === "start" && <ExamStart options={options} onChange={setOptions} onStart={start} />}
-        {view === "question" && question && (
-          <>
-            {isSession && (
-              <p style={{ fontFamily: SERIF, fontSize: 15, margin: "0 0 8px", textAlign: "right" }}>
-                第{index + 1}問 / 全{queue.length}問
-              </p>
-            )}
-            <ExamFlow
-              key={`${question.id}-${seq}`}
-              question={question}
-              dateKey={dateKey}
-              onTerm={(w) => setActiveTerm((cur) => (cur === w ? null : w))}
-              lessonOpen={lessonOpen}
-              onToggleLesson={() => setLessonOpen((v) => !v)}
-              onNextQuestion={nextQuestion}
-              nextLabel={isSession ? (last ? "まとめの結果を見る" : "次の問題へ") : undefined}
-              onResult={(o) => setOutcomes((prev) => [...prev, o])}
+        <div ref={content} tabIndex={-1} data-testid="exam-content" style={{ outline: "none" }}>
+          {view === "start" && <ExamStart options={options} onChange={setOptions} onStart={start} />}
+          {view === "question" && question && (
+            <>
+              {isSession && (
+                <p style={{ fontFamily: SERIF, fontSize: 15, margin: "0 0 8px", textAlign: "right" }}>
+                  第{index + 1}問 / 全{queue.length}問
+                </p>
+              )}
+              <ExamFlow
+                key={`${question.id}-${seq}`}
+                question={question}
+                dateKey={dateKey}
+                onTerm={(w) => setActiveTerm((cur) => (cur === w ? null : w))}
+                lessonOpen={lessonOpen}
+                onToggleLesson={() => setLessonOpen((v) => !v)}
+                onNextQuestion={nextQuestion}
+                nextLabel={isSession ? (last ? "まとめの結果を見る" : "次の問題へ") : undefined}
+                onResult={(o) => setOutcomes((prev) => [...prev, o])}
+                onSaveFailure={() => setSaveFailed(true)}
+                onToTop={toTop}
+                onToNormal={toNormal}
+              />
+            </>
+          )}
+          {view === "summary" && (
+            <ExamSummary
+              questions={queue}
+              outcomes={outcomes}
+              saveFailed={saveFailed}
+              onRetryMissed={(missed) => run(missed, true)}
+              onRestart={() => show("start")}
               onToTop={toTop}
-              onToNormal={toNormal}
             />
-          </>
-        )}
-        {view === "summary" && (
-          <ExamSummary
-            questions={queue}
-            outcomes={outcomes}
-            onRetryMissed={(missed) => run(missed, true)}
-            onRestart={() => show("start")}
-            onToTop={toTop}
-          />
-        )}
+          )}
+        </div>
         <TermPopup term={activeTerm} onClose={() => setActiveTerm(null)} />
       </div>
     </div>

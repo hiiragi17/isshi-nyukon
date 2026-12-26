@@ -5,6 +5,7 @@ import type { Question } from "@/types";
 import type { ExamOutcome } from "@/components/exam/ExamFlow";
 import { INK, CARD, AI_BLUE, SHU, MUTED, LINE, SERIF, RADIUS } from "@/lib/tokens";
 import { card } from "@/lib/gameStyles";
+import { ATTEMPT_SAVE_ERROR } from "@/lib/storageErrors";
 import { Eyebrow } from "@/components/Eyebrow";
 
 /** 取りこぼし: 本試験形式で不正解、または全肢決着で失点した問題 */
@@ -29,6 +30,7 @@ const button = {
 export function ExamSummary({
   questions,
   outcomes,
+  saveFailed,
   onRetryMissed,
   onRestart,
   onToTop,
@@ -36,6 +38,8 @@ export function ExamSummary({
   /** セッションで出した問題(出した順) */
   questions: Question[];
   outcomes: ExamOutcome[];
+  /** 成績の保存に失敗した回答がある */
+  saveFailed: boolean;
   onRetryMissed: (missed: Question[]) => void;
   onRestart: () => void;
   onToTop: () => void;
@@ -51,6 +55,15 @@ export function ExamSummary({
     <>
       <Eyebrow>本試験形式</Eyebrow>
       <h1 style={{ fontFamily: SERIF, fontSize: 18, margin: "4px 0 16px" }}>まとめの結果</h1>
+
+      {saveFailed && (
+        <div
+          role="alert"
+          style={{ ...card, marginBottom: 12, borderLeft: `4px solid ${SHU}`, fontSize: 13, lineHeight: 1.8 }}
+        >
+          {ATTEMPT_SAVE_ERROR}
+        </div>
+      )}
 
       <div style={{ ...card, marginBottom: 12 }}>
         <p style={{ fontFamily: SERIF, fontSize: 17, margin: 0 }}>

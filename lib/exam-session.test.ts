@@ -59,7 +59,24 @@ describe("buildExamSession", () => {
 
   it("本試験の配分で割り振る", () => {
     const got = buildExamSession(QUESTIONS, [], { ...all, weighted: true }, NOW);
-    expect(ids(got)).toEqual(["k1", "g1", "g2", "h1", "z1"]);
+    expect(ids(got)).toEqual(["g1", "g2", "k1", "h1", "z1"]);
+  });
+
+  it("配分で選んでも、弱点の問題を先に出す", () => {
+    const got = buildExamSession(QUESTIONS, [weak("z1")], { ...all, weighted: true }, NOW);
+    expect(ids(got)[0]).toBe("z1");
+  });
+
+  it("配分でも、論点が足りる限り同じ論点を重ねない", () => {
+    const pool = [...QUESTIONS, q("z2", "税・その他"), q("z3", "税・その他")];
+    const got = buildExamSession(
+      pool,
+      [],
+      { count: 5, categories: ["宅建業法", "税・その他"], weighted: true },
+      NOW,
+    );
+    expect(got).toHaveLength(5);
+    expect(new Set(got.map((x) => x.topicId)).size).toBe(5);
   });
 
   it("配分は、選んだ分野の中で割り振る", () => {

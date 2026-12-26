@@ -63,11 +63,13 @@ export function buildExamSession(
   const pool = [...firsts, ...ranked.filter((q) => !used.has(q.id))];
 
   if (!weighted) return pool.slice(0, Math.max(0, count));
-  // 並べ替えをしない(恒等)ので、分野の中の優先度順はそのまま使われる
-  return buildMockSession(
-    pool,
-    (q) => q.category as Category,
-    count,
-    distributionFor(categories),
-  );
+
+  const allocate = (items: Question[], total: number) =>
+    buildMockSession(items, (q) => q.category as Category, total, distributionFor(categories));
+  // まず論点の重ならない問題で割り振り、足りないときだけ、重なる問題で埋める
+  const picked = allocate(firsts, count);
+  const rest = pool.slice(firsts.length);
+  const selected = new Set([...picked, ...allocate(rest, count - picked.length)]);
+  // 分野ごとに並んで返るので、優先度の順(弱点が先)に戻す
+  return pool.filter((q) => selected.has(q));
 }
