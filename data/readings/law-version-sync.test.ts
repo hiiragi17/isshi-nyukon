@@ -287,21 +287,6 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q260 は建築基準法施行令の版で照合した。読み物は建築基準法の版を記録している。",
   },
-  "q44/q265": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q265 は未承認の新規問題(verified: false)。承認を受けたら版を記録してそろえる。",
-  },
-  "q47/q269": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
-    reason:
-      "q269 は未承認の新規問題(verified: false)。承認を受けたら版を記録してそろえる。",
-  },
-  "q49/q268": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q268 は未承認の新規問題(verified: false)。承認を受けたら版を記録してそろえる。",
-  },
   "q71/q256": {
     diff: {"revisionId":{"reading":undefined,"question":"403AC0000000090_20230614_505AC0000000053"},"verifiedAgainst":{"reading":undefined,"question":"2023-06-14"},"driftChecked":{"reading":"unchecked","question":"checked"}},
     reason:

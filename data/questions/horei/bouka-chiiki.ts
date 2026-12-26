@@ -98,7 +98,7 @@ export const boukaChiiki: Question = {
     },
     {
       segments: [
-        "準防火地域内の建築物に附属しない門や塀で高さ2m以下のものも、",
+        "防火地域内にある建築物の門や塀で高さ2m以下のものも、",
         "延焼を防ぐための政令の技術的基準に適合させなければならない。",
       ],
       correct: false,
@@ -109,7 +109,7 @@ export const boukaChiiki: Question = {
           correct: true,
         },
         {
-          text: "準防火地域の建築物には、この規定がないから",
+          text: "防火地域の建築物には、この規定がないから",
           correct: false,
         },
         {
