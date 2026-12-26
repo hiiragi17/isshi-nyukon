@@ -80,11 +80,10 @@ export const inshizei3: Question = {
     {
       segments: [
         "駐車場の一定の場所に、特定の車両を有料で駐車させる旨の契約書は、",
-        "土地の賃借権の設定に関する契約書として、",
-        "印紙税が課される。",
+        "土地の賃借権の設定に関する契約書として、印紙税が課される。",
       ],
       correct: false,
-      wrongIndex: 2,
+      wrongIndex: 1,
       reasons: [
         {
           text: "この契約は賃貸借に関する契約書として扱われ、不課税文書だから",
@@ -105,11 +104,10 @@ export const inshizei3: Question = {
     {
       segments: [
         "対価を支払わずに土地を使わせる使用貸借の契約書は、",
-        "土地の賃借権の設定に関する契約書として、",
-        "印紙税が課される。",
+        "土地の賃借権の設定に関する契約書として、印紙税が課される。",
       ],
       correct: false,
-      wrongIndex: 2,
+      wrongIndex: 1,
       reasons: [
         {
           text: "土地の使用貸借権の設定に関する契約書は、課税文書に当たらないから",
