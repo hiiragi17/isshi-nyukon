@@ -235,6 +235,7 @@ import { inshizei3 } from "./zei/inshizei-3";
 import { kanteiHyouka2 } from "./zei/kantei-hyouka-2";
 import { shouhiTaishaku } from "./kenri/shouhi-taishaku";
 import { ishiHyouji3 } from "./kenri/ishi-hyouji-3";
+import { shakka3 } from "./kenri/shakka-3";
 import { toshiKeikaku5 } from "./horei/toshi-keikaku-5";
 import { nochiHou5 } from "./horei/nochi-hou-5";
 import { kukakuSeiri5 } from "./horei/kukaku-seiri-5";
@@ -513,6 +514,7 @@ const RAW_QUESTIONS: Question[] = [
   nochiHou6,
   chikuKeikaku,
   ishiHyouji3,
+  shakka3,
 ];
 
 /**
