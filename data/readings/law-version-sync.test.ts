@@ -247,11 +247,6 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "読み物は、基準日と施行日が一致しない版の施行令(137条の18)にも依拠するので checked。q229 は基準日版の法律に依拠して not_required。",
   },
-  "q24/q238": {
-    diff: {"verifiedAgainst":{"reading":"2025-06-01","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
-    reason:
-      "q238 は新規追加で、人の承認前は driftChecked: unchecked で記録する。読み物は当時の記録のまま。承認後に揃う項目は、そのとき見直す。",
-  },
   "q50/q239": {
     diff: {"verifiedAgainst":{"reading":"2025-06-01","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
     reason:

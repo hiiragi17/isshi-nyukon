@@ -4,15 +4,18 @@ import type { Question } from "@/types";
 export const nochiHou5: Question = {
   id: "q238",
   topicId: "q24",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #635)。2026-12-26 に AI が一次ソースの原文を取得して下書き照合した。人の承認前。記録は docs/verification/horei-verification.md の q238",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #635)。2026-12-26 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「#839の4問をtrueにして」で verified: true にした。人は原文を確認していない。記録は docs/verification/horei-verification.md の q238",
   },
   lawVersion: {
     revisionId: "327AC0000000229_20250601_504AC0000000068",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2025-06-01",
+    driftChecked: "checked",
+    note: "e-Gov 法令API v2 に asof=2026-04-01(法令基準日)を指定して取得した版で照合した。版の施行日と基準日が一致しないので checked。",
   },
   category: "法令上の制限",
   topic: "農地法",
