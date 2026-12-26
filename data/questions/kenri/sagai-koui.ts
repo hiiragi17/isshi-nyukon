@@ -50,8 +50,8 @@ export const sagaiKoui: Question = {
     },
     {
       segments: [
-        "Aは、裁判所に請求しなくても、",
-        "Cに意思表示をするだけで、贈与を取り消すことができる。",
+        "Aは、この贈与を取り消そうとする場合、",
+        "裁判所に請求しなくても、Cに意思表示をするだけで取り消すことができる。",
       ],
       correct: false,
       wrongIndex: 1,
