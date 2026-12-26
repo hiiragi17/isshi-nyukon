@@ -247,6 +247,21 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "読み物は、基準日と施行日が一致しない版の施行令(137条の18)にも依拠するので checked。q229 は基準日版の法律に依拠して not_required。",
   },
+  "q28/q232": {
+    diff: {"revisionId":{"reading":"325AC0000000226_20260605_508AC0000000031","question":"325AC0000000226_20260401_508AC0000000002"},"verifiedAgainst":{"reading":"2026-06-05","question":"2026-04-01"},"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "q232 は基準日版の法律に依拠する新規の問題。読み物は当時の版の記録のまま。",
+  },
+  "q29/q233": {
+    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q233 は通達など、基準日時点の版かを確かめていない資料に依拠するので unchecked。読み物は当時の記録のまま。",
+  },
+  "q29/q234": {
+    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q234 は通達など、基準日時点の版かを確かめていない資料に依拠するので unchecked。読み物は当時の記録のまま。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {
