@@ -282,6 +282,11 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q245 は基準日版の法令に依拠する新規の問題。読み物は当時の記録のまま。",
   },
+  "q69/q260": {
+    diff: {"revisionId":{"reading":"325AC0000000201_20260401_507AC0000000068","question":"325CO0000000338_20251201_507CO0000000377"},"verifiedAgainst":{"reading":"2026-04-01","question":"2025-12-01"},"driftChecked":{"reading":"unchecked","question":"checked"}},
+    reason:
+      "q260 は建築基準法施行令の版で照合した。読み物は建築基準法の版を記録している。",
+  },
   "q71/q256": {
     diff: {"revisionId":{"reading":undefined,"question":"403AC0000000090_20230614_505AC0000000053"},"verifiedAgainst":{"reading":undefined,"question":"2023-06-14"},"driftChecked":{"reading":"unchecked","question":"checked"}},
     reason:
