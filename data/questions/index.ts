@@ -233,6 +233,10 @@ import { koteiShisanzei3 } from "./zei/kotei-shisanzei-3";
 import { inshizei2 } from "./zei/inshizei-2";
 import { inshizei3 } from "./zei/inshizei-3";
 import { kanteiHyouka2 } from "./zei/kantei-hyouka-2";
+import { shouhiTaishaku } from "./kenri/shouhi-taishaku";
+import { toshiKeikaku5 } from "./horei/toshi-keikaku-5";
+import { nochiHou5 } from "./horei/nochi-hou-5";
+import { kukakuSeiri5 } from "./horei/kukaku-seiri-5";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -473,6 +477,10 @@ const RAW_QUESTIONS: Question[] = [
   inshizei2,
   inshizei3,
   kanteiHyouka2,
+  shouhiTaishaku,
+  toshiKeikaku5,
+  nochiHou5,
+  kukakuSeiri5,
 ];
 
 /**
