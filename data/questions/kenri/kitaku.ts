@@ -51,8 +51,8 @@ export const kitaku: Question = {
     },
     {
       segments: [
-        "寄託の契約は、Bが承諾しただけでは成立せず、",
-        "荷物を実際に引き渡した時に成立する。",
+        "寄託の契約は、AがBに保管を頼み、Bが承諾した場合、",
+        "まだ成立せず、荷物を実際に引き渡した時に成立する。",
       ],
       correct: false,
       wrongIndex: 1,
