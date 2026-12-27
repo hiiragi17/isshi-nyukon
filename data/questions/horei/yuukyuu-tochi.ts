@@ -1,0 +1,124 @@
+import type { Question } from "@/types";
+
+/** q287 遊休土地の通知・計画の届出・勧告・買取り(○3つ) */
+export const yuukyuuTochi: Question = {
+  id: "q287",
+  topicId: "q287",
+  verified: false,
+  source: {
+    level: "unverified",
+    note: "新規追加(Issue #899)。2026-12-27 に AI が一次ソースの原文を取得して下書き照合した。記録は docs/verification/horei-verification.md の q287",
+  },
+  lawVersion: {
+    revisionId: "349AC1000000092_20250601_504AC0000000068",
+    examBasisDate: "2026-04-01",
+    driftChecked: "unchecked",
+  },
+  category: "法令上の制限",
+  topic: "遊休土地",
+  law: "国土利用計画法28条・29条・31条・32条",
+  scenario: "国土利用計画法の遊休土地に関する措置について、次の記述を判定せよ。",
+  lesson: [
+    "都道府県知事は、要件に当たる土地を、遊休土地である旨を所有者などに通知する。",
+    "要件は、一定の面積以上、取得から2年の経過、利用されていないこと、利用を特に促す必要があること。",
+    "通知を受けた人は、6週間以内に、利用か処分の計画を市町村長を経由して知事に届け出る。",
+    "知事は、土地利用審査会の意見を聴いて、計画の変更などを勧告できる。",
+    "勧告に従わないときは、買取りの協議をする団体を定めて通知する。",
+  ],
+  choices: [
+    {
+      segments: [
+        "遊休土地の通知は、土地の所有者がその土地を取得した後、",
+        "2年を経過していることが要件の一つである。",
+      ],
+      correct: true,
+      reasons: [
+        {
+          text: "取得後2年の経過が要件の一つだから",
+          correct: true,
+        },
+        {
+          text: "取得後すぐに通知できるから",
+          correct: false,
+        },
+        {
+          text: "要件は、取得後10年の経過だから",
+          correct: false,
+        },
+      ],
+      explanation:
+        "その通り(28条1項2号)。",
+    },
+    {
+      segments: [
+        "遊休土地である旨の通知を受けた者は、",
+        "2週間以内に、利用または処分の計画を届け出なければならない。",
+      ],
+      correct: false,
+      wrongIndex: 1,
+      reasons: [
+        {
+          text: "届出の期限は、通知の日から6週間以内だから",
+          correct: true,
+        },
+        {
+          text: "届出の期限は、通知の日から2週間以内だから",
+          correct: false,
+        },
+        {
+          text: "計画の届出は、任意だから",
+          correct: false,
+        },
+      ],
+      explanation:
+        "誤り。6週間以内です(29条1項)。",
+    },
+    {
+      segments: [
+        "知事は、届け出られた計画に従うと土地の有効な利用の促進に支障があると認めるときは、",
+        "土地利用審査会の意見を聴いて、計画の変更などを勧告できる。",
+      ],
+      correct: true,
+      reasons: [
+        {
+          text: "勧告の前に、土地利用審査会の意見を聴く決まりだから",
+          correct: true,
+        },
+        {
+          text: "勧告の前に、裁判所の許可が必要だから",
+          correct: false,
+        },
+        {
+          text: "知事には、勧告の権限がないから",
+          correct: false,
+        },
+      ],
+      explanation:
+        "その通り(31条1項)。",
+    },
+    {
+      segments: [
+        "知事の勧告を受けた者が勧告に従わないときは、",
+        "知事は、その土地を直ちに収用することができる。",
+      ],
+      correct: false,
+      wrongIndex: 1,
+      reasons: [
+        {
+          text: "勧告に従わないときは、買取りの協議を行う仕組みだから",
+          correct: true,
+        },
+        {
+          text: "勧告に従わないと、土地は自動的に国のものになるから",
+          correct: false,
+        },
+        {
+          text: "勧告に従わないと、罰金だけが科されるから",
+          correct: false,
+        },
+      ],
+      explanation:
+        "誤り。買取りの協議をする団体を定めて通知します(32条1項)。",
+    },
+  ],
+};
