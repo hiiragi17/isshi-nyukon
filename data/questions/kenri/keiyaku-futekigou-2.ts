@@ -75,7 +75,7 @@ export const keiyakuFutekigou2: Question = {
     },
     {
       segments: [
-        "売主が履行の追完を拒絶する意思を明確に表示したときは、買主は、催告をすることなく、",
+        "不適合が買主の責めによるものでない場合において、売主が追完を拒絶する意思を明確に表示したときは、買主は、催告をすることなく、",
         "直ちに代金の減額を請求することができる。",
       ],
       correct: true,
@@ -94,7 +94,7 @@ export const keiyakuFutekigou2: Question = {
         },
       ],
       explanation:
-        "その通り(563条2項2号)。",
+        "その通り(563条2項2号・3項)。",
     },
     {
       segments: [
