@@ -7,7 +7,7 @@ export const nijuuJouto3: Question = {
   verified: false,
   source: {
     level: "unverified",
-    note: "新規追加(Issue #921)。2026-12-27 に AI が一次ソースの原文を取得して下書き照合した。記録は docs/verification/kenri-verification.md の q305",
+    note: "新規追加(Issue #921)。2026-12-27 に AI が一次ソースの原文を取得して下書き照合した。記録は docs/verification/kenri-verification.md の q305。背信的悪意者の扱い(肢1・肢4)は、最判昭43.8.2 の判決原文(裁判所ウェブサイト)を同日に AI が取得して見比べた",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
@@ -113,7 +113,7 @@ export const nijuuJouto3: Question = {
           correct: false,
         },
         {
-          text: "背信的悪意者との売買は、登記の前後を問わず有効に対抗できるから",
+          text: "背信的悪意者に対しても、Bが対抗するには必ず登記が必要だから",
           correct: false,
         },
       ],
