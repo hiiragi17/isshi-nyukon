@@ -265,6 +265,7 @@ import { souzokuKekkaku } from "./kenri/souzoku-kekkaku";
 import { nijuuJouto3 } from "./kenri/nijuu-jouto-3";
 import { sagiKyouhaku2 } from "./kenri/sagi-kyouhaku-2";
 import { mukenDairi3 } from "./kenri/muken-dairi-3";
+import { bukkenHendo2 } from "./kenri/bukken-hendo-2";
 import { toshiKeikaku5 } from "./horei/toshi-keikaku-5";
 import { nochiHou5 } from "./horei/nochi-hou-5";
 import { kukakuSeiri5 } from "./horei/kukaku-seiri-5";
@@ -625,6 +626,7 @@ const RAW_QUESTIONS: Question[] = [
   yousekiRitsu,
   mukenDairi3,
   chintaiKoukoku2,
+  bukkenHendo2,
 ];
 
 /**
