@@ -262,6 +262,8 @@ import { daisanshaKeiyaku } from "./kenri/daisansha-keiyaku";
 import { benzaiDaii } from "./kenri/benzai-daii";
 import { chijouken } from "./kenri/chijouken";
 import { souzokuKekkaku } from "./kenri/souzoku-kekkaku";
+import { nijuuJouto3 } from "./kenri/nijuu-jouto-3";
+import { sagiKyouhaku2 } from "./kenri/sagi-kyouhaku-2";
 import { toshiKeikaku5 } from "./horei/toshi-keikaku-5";
 import { nochiHou5 } from "./horei/nochi-hou-5";
 import { kukakuSeiri5 } from "./horei/kukaku-seiri-5";
@@ -282,6 +284,7 @@ import { kouhakuHou } from "./horei/kouhaku-hou";
 import { yuukyuuTochi } from "./horei/yuukyuu-tochi";
 import { toshiSakigai } from "./horei/toshi-sakigai";
 import { shinsaSeikyuu } from "./horei/shinsa-seikyuu";
+import { yousekiRitsu } from "./horei/youseki-ritsu";
 import { kanteiHyouka3 } from "./zei/kantei-hyouka-3";
 import { chikaKoji3 } from "./zei/chika-koji-3";
 import { tourokuMenkyozei2 } from "./zei/touroku-menkyozei-2";
@@ -302,6 +305,8 @@ import { tekiyouJogai } from "./gyoho/tekiyou-jogai";
 import { menkyoJouken } from "./gyoho/menkyo-jouken";
 import { gyoumuGensoku } from "./gyoho/gyoumu-gensoku";
 import { menkyoShou } from "./gyoho/menkyo-shou";
+import { koukokuKisei3 } from "./gyoho/koukoku-kisei-3";
+import { menkyoYohi2 } from "./gyoho/menkyo-yohi-2";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -611,6 +616,11 @@ const RAW_QUESTIONS: Question[] = [
   joutoSonshitsu,
   mokuzou,
   rcTekkotsu,
+  nijuuJouto3,
+  sagiKyouhaku2,
+  koukokuKisei3,
+  menkyoYohi2,
+  yousekiRitsu,
 ];
 
 /**
