@@ -4,15 +4,17 @@ import type { Question } from "@/types";
 export const souzokuTouki2: Question = {
   id: "q313",
   topicId: "q22",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #930)。2026-12-27 に AI が一次ソースの原文を取得して下書き照合した。記録は docs/verification/kenri-verification.md の q313",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #930)。2026-12-27 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「確認してtrueにしていい」で verified: true にした。肢2は最判昭38.2.22、肢4は最判昭42.1.20 の判決原文を AI が取得して見比べた。人は原文を確認していない。記録は docs/verification/kenri-verification.md の q313",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2026-04-01",
+    driftChecked: "not_required",
   },
   category: "権利関係(民法)",
   topic: "相続と登記(共同相続・遺産分割・相続放棄)",

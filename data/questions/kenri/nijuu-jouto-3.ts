@@ -4,15 +4,17 @@ import type { Question } from "@/types";
 export const nijuuJouto3: Question = {
   id: "q305",
   topicId: "q1",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #921)。2026-12-27 に AI が一次ソースの原文を取得して下書き照合した。記録は docs/verification/kenri-verification.md の q305。背信的悪意者の扱い(肢1・肢4)は、最判昭43.8.2 の判決原文(裁判所ウェブサイト)を同日に AI が取得して見比べた",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #921)。2026-12-27 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「確認してtrueにしていい」で verified: true にした。背信的悪意者の扱い(肢1・肢4)は最判昭43.8.2 の判決原文を AI が取得して見比べた。人は原文を確認していない。記録は docs/verification/kenri-verification.md の q305",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2026-04-01",
+    driftChecked: "not_required",
   },
   category: "権利関係(民法)",
   topic: "二重譲渡",
