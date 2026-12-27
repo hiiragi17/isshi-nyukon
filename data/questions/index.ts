@@ -271,6 +271,7 @@ import { houteiSouzokubun } from "./kenri/houtei-souzokubun";
 import { souzokuShounin2 } from "./kenri/souzoku-shounin-2";
 import { sousai2 } from "./kenri/sousai-2";
 import { keiyakuFutekigou2 } from "./kenri/keiyaku-futekigou-2";
+import { hoshou2 } from "./kenri/hoshou-2";
 import { toshiKeikaku5 } from "./horei/toshi-keikaku-5";
 import { nochiHou5 } from "./horei/nochi-hou-5";
 import { kukakuSeiri5 } from "./horei/kukaku-seiri-5";
@@ -643,6 +644,7 @@ const RAW_QUESTIONS: Question[] = [
   kyoutakushoSetsumei2,
   kenchikuKyoutei2,
   keiyakuFutekigou2,
+  hoshou2,
 ];
 
 /**
