@@ -305,6 +305,7 @@ import { menkyoJouken } from "./gyoho/menkyo-jouken";
 import { gyoumuGensoku } from "./gyoho/gyoumu-gensoku";
 import { menkyoShou } from "./gyoho/menkyo-shou";
 import { koukokuKisei3 } from "./gyoho/koukoku-kisei-3";
+import { menkyoYohi2 } from "./gyoho/menkyo-yohi-2";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -617,6 +618,7 @@ const RAW_QUESTIONS: Question[] = [
   nijuuJouto3,
   sagiKyouhaku2,
   koukokuKisei3,
+  menkyoYohi2,
 ];
 
 /**
