@@ -106,30 +106,15 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q312 は人の承認前なので、版との関係を unchecked の初期値にしている。読み物は当時の記録のまま。",
   },
-  "q10/q309": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q309 は人の承認前なので、版との関係を unchecked の初期値にしている。読み物は当時の記録のまま。",
-  },
   "q65/q308": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined}},
+    diff: {"driftChecked":{"reading":"unchecked","question":"not_required"}},
     reason:
-      "q308 は人の承認前なので、版との関係を unchecked の初期値にしている。読み物は当時の記録のまま。",
+      "q308 は 2026-12-27 に AI が原文と見比べて版との関係を記録した。読み物は当時の記録のまま。",
   },
   "q6/q307": {
-    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"327AC1000000176_20260401_507AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
+    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"327AC1000000176_20260401_507AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2026-04-01"},"driftChecked":{"reading":"checked","question":"not_required"}},
     reason:
-      "q307 は人の承認前なので、版との関係を unchecked の初期値にしている。読み物は当時の記録のまま。",
-  },
-  "q2/q306": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q306 は人の承認前なので、版との関係を unchecked の初期値にしている。読み物は当時の記録のまま。",
-  },
-  "q1/q305": {
-    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q305 は人の承認前なので、版との関係を unchecked の初期値にしている。読み物は当時の記録のまま。",
+      "q307 は 2026-12-27 に AI が原文と見比べて版との関係を記録した。読み物は当時の記録のまま。",
   },
   "q31/q188": {
     diff: {
