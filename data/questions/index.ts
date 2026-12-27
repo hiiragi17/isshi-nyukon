@@ -288,6 +288,7 @@ import { tourokuMenkyozei2 } from "./zei/touroku-menkyozei-2";
 import { joutoShotoku3 } from "./zei/jouto-shotoku-3";
 import { keihinHyoujihou2 } from "./zei/keihin-hyoujihou-2";
 import { inshizeiNoufu } from "./zei/inshizei-noufu";
+import { keihinSochi } from "./zei/keihin-sochi";
 import { eigyouHoshoukin3 } from "./gyoho/eigyou-hoshoukin-3";
 import { hoshouKyoukai4 } from "./gyoho/hoshou-kyoukai-4";
 import { hoshouKyoukai5 } from "./gyoho/hoshou-kyoukai-5";
@@ -603,6 +604,7 @@ const RAW_QUESTIONS: Question[] = [
   gyoumuGensoku,
   menkyoShou,
   inshizeiNoufu,
+  keihinSochi,
 ];
 
 /**
