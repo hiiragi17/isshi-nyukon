@@ -4,15 +4,17 @@ import type { Question } from "@/types";
 export const bukkenHendo2: Question = {
   id: "q312",
   topicId: "q21",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #929)。2026-12-27 に AI が一次ソースの原文を取得して下書き照合した。記録は docs/verification/kenri-verification.md の q312",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #929)。2026-12-27 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「確認してtrueにしていい」で verified: true にした。解除後の第三者の扱い(肢4)は最判昭35.11.29 の判決原文を AI が取得して見比べた。人は原文を確認していない。記録は docs/verification/kenri-verification.md の q312",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2026-04-01",
+    driftChecked: "not_required",
   },
   category: "権利関係(民法)",
   topic: "物権変動と登記(取消し・解除と第三者)",
