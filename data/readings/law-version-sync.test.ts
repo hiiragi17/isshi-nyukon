@@ -277,6 +277,31 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q244 は公正競争規約について基準日までの変更がないことを確かめていないので unchecked。読み物は当時の記録のまま。",
   },
+  "q29/q300": {
+    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q300 は新規の未照合の問題で、納付と過怠税の条文を扱うので unchecked。読み物は当時の記録のまま。",
+  },
+  "q52/q302": {
+    diff: {"revisionId":{"reading":"332AC0000000026_20260625_508AC0000000012","question":"332AC0000000026_20260401_508AC0000000012"},"verifiedAgainst":{"reading":"2026-06-25","question":undefined},"driftChecked":{"reading":"analysed","question":"unchecked"}},
+    reason:
+      "q302 は基準日版の措法41条の5に依拠する新規の未照合の問題。読み物は当時の記録のまま。",
+  },
+  "q57/q301": {
+    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"337AC0000000134_20250601_504AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
+    reason:
+      "読み物は公正競争規約、q301 は景品表示法の版を記録している。",
+  },
+  "q56/q303": {
+    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"325CO0000000338_20251201_507CO0000000377"}},
+    reason:
+      "q303 は建築基準法施行令の版に依拠する。読み物は法令の版を記録していない。",
+  },
+  "q56/q304": {
+    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"325CO0000000338_20251201_507CO0000000377"}},
+    reason:
+      "q304 は建築基準法施行令の版に依拠する。読み物は法令の版を記録していない。",
+  },
   "q31/q245": {
     diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
     reason:
