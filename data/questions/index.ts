@@ -291,6 +291,7 @@ import { yuukyuuTochi } from "./horei/yuukyuu-tochi";
 import { toshiSakigai } from "./horei/toshi-sakigai";
 import { shinsaSeikyuu } from "./horei/shinsa-seikyuu";
 import { yousekiRitsu } from "./horei/youseki-ritsu";
+import { kenchikuKyoutei2 } from "./horei/kenchiku-kyoutei-2";
 import { kanteiHyouka3 } from "./zei/kantei-hyouka-3";
 import { chikaKoji3 } from "./zei/chika-koji-3";
 import { tourokuMenkyozei2 } from "./zei/touroku-menkyozei-2";
@@ -639,6 +640,7 @@ const RAW_QUESTIONS: Question[] = [
   sousai2,
   menkyoTodokede2,
   kyoutakushoSetsumei2,
+  kenchikuKyoutei2,
 ];
 
 /**
