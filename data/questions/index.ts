@@ -255,6 +255,7 @@ import { kinsenSaimu } from "./kenri/kinsen-saimu";
 import { kitaku } from "./kenri/kitaku";
 import { tenpu } from "./kenri/tenpu";
 import { shinkenRiekiSouhan } from "./kenri/shinken-rieki-souhan";
+import { bensaiJuutou } from "./kenri/bensai-juutou";
 import { toshiKeikaku5 } from "./horei/toshi-keikaku-5";
 import { nochiHou5 } from "./horei/nochi-hou-5";
 import { kukakuSeiri5 } from "./horei/kukaku-seiri-5";
@@ -567,6 +568,7 @@ const RAW_QUESTIONS: Question[] = [
   kitaku,
   tenpu,
   shinkenRiekiSouhan,
+  bensaiJuutou,
 ];
 
 /**
