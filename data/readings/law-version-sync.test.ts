@@ -81,6 +81,11 @@ function normalize(diff: LawVersionDiff): LawVersionDiff {
  * (または食い違いが解消したなら消す)。理由のない登録はしない。
  */
 const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason: string }> = {
+  "q11/q311": {
+    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"327AC1000000176_20260401_507AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2026-04-01"},"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "q311 は 2026-12-27 に AI が原文と見比べて版との関係を記録した。読み物は当時の記録のまま。",
+  },
   "q65/q308": {
     diff: {"driftChecked":{"reading":"unchecked","question":"not_required"}},
     reason:

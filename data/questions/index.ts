@@ -264,6 +264,10 @@ import { chijouken } from "./kenri/chijouken";
 import { souzokuKekkaku } from "./kenri/souzoku-kekkaku";
 import { nijuuJouto3 } from "./kenri/nijuu-jouto-3";
 import { sagiKyouhaku2 } from "./kenri/sagi-kyouhaku-2";
+import { mukenDairi3 } from "./kenri/muken-dairi-3";
+import { bukkenHendo2 } from "./kenri/bukken-hendo-2";
+import { souzokuTouki2 } from "./kenri/souzoku-touki-2";
+import { houteiSouzokubun } from "./kenri/houtei-souzokubun";
 import { toshiKeikaku5 } from "./horei/toshi-keikaku-5";
 import { nochiHou5 } from "./horei/nochi-hou-5";
 import { kukakuSeiri5 } from "./horei/kukaku-seiri-5";
@@ -307,6 +311,7 @@ import { gyoumuGensoku } from "./gyoho/gyoumu-gensoku";
 import { menkyoShou } from "./gyoho/menkyo-shou";
 import { koukokuKisei3 } from "./gyoho/koukoku-kisei-3";
 import { menkyoYohi2 } from "./gyoho/menkyo-yohi-2";
+import { chintaiKoukoku2 } from "./gyoho/chintai-koukoku-2";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -621,6 +626,11 @@ const RAW_QUESTIONS: Question[] = [
   koukokuKisei3,
   menkyoYohi2,
   yousekiRitsu,
+  mukenDairi3,
+  chintaiKoukoku2,
+  bukkenHendo2,
+  souzokuTouki2,
+  houteiSouzokubun,
 ];
 
 /**
