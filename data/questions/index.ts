@@ -268,6 +268,8 @@ import { mukenDairi3 } from "./kenri/muken-dairi-3";
 import { bukkenHendo2 } from "./kenri/bukken-hendo-2";
 import { souzokuTouki2 } from "./kenri/souzoku-touki-2";
 import { houteiSouzokubun } from "./kenri/houtei-souzokubun";
+import { souzokuShounin2 } from "./kenri/souzoku-shounin-2";
+import { sousai2 } from "./kenri/sousai-2";
 import { toshiKeikaku5 } from "./horei/toshi-keikaku-5";
 import { nochiHou5 } from "./horei/nochi-hou-5";
 import { kukakuSeiri5 } from "./horei/kukaku-seiri-5";
@@ -289,6 +291,7 @@ import { yuukyuuTochi } from "./horei/yuukyuu-tochi";
 import { toshiSakigai } from "./horei/toshi-sakigai";
 import { shinsaSeikyuu } from "./horei/shinsa-seikyuu";
 import { yousekiRitsu } from "./horei/youseki-ritsu";
+import { kenchikuKyoutei2 } from "./horei/kenchiku-kyoutei-2";
 import { kanteiHyouka3 } from "./zei/kantei-hyouka-3";
 import { chikaKoji3 } from "./zei/chika-koji-3";
 import { tourokuMenkyozei2 } from "./zei/touroku-menkyozei-2";
@@ -312,6 +315,8 @@ import { menkyoShou } from "./gyoho/menkyo-shou";
 import { koukokuKisei3 } from "./gyoho/koukoku-kisei-3";
 import { menkyoYohi2 } from "./gyoho/menkyo-yohi-2";
 import { chintaiKoukoku2 } from "./gyoho/chintai-koukoku-2";
+import { menkyoTodokede2 } from "./gyoho/menkyo-todokede-2";
+import { kyoutakushoSetsumei2 } from "./gyoho/kyoutakusho-setsumei-2";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -631,6 +636,11 @@ const RAW_QUESTIONS: Question[] = [
   bukkenHendo2,
   souzokuTouki2,
   houteiSouzokubun,
+  souzokuShounin2,
+  sousai2,
+  menkyoTodokede2,
+  kyoutakushoSetsumei2,
+  kenchikuKyoutei2,
 ];
 
 /**
