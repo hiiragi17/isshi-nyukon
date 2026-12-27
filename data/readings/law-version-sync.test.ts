@@ -81,6 +81,31 @@ function normalize(diff: LawVersionDiff): LawVersionDiff {
  * (または食い違いが解消したなら消す)。理由のない登録はしない。
  */
 const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason: string }> = {
+  "q11/q311": {
+    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"327AC1000000176_20260401_507AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":undefined},"driftChecked":{"reading":"checked","question":"unchecked"}},
+    reason:
+      "q311 は人の承認前なので、版との関係を unchecked の初期値にしている。読み物は当時の記録のまま。",
+  },
+  "q3/q310": {
+    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q310 は人の承認前なので、版との関係を unchecked の初期値にしている。読み物は当時の記録のまま。",
+  },
+  "q23/q314": {
+    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q314 は人の承認前なので、版との関係を unchecked の初期値にしている。読み物は当時の記録のまま。",
+  },
+  "q22/q313": {
+    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q313 は人の承認前なので、版との関係を unchecked の初期値にしている。読み物は当時の記録のまま。",
+  },
+  "q21/q312": {
+    diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q312 は人の承認前なので、版との関係を unchecked の初期値にしている。読み物は当時の記録のまま。",
+  },
   "q10/q309": {
     diff: {"verifiedAgainst":{"reading":"2026-04-01","question":undefined},"driftChecked":{"reading":"not_required","question":"unchecked"}},
     reason:
