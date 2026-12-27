@@ -102,7 +102,7 @@ export const menkyoShou: Question = {
       correct: true,
       reasons: [
         {
-          text: "免許を取り消されたら、免許証を返納するから",
+          text: "66条か67条1項で免許を取り消されたら、免許証を返納するから",
           correct: true,
         },
         {
