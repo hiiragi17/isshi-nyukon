@@ -35,7 +35,7 @@ export const souzokuShounin2: Question = {
       correct: true,
       reasons: [
         {
-          text: "熟慮期間は、相続の開始を知った時から3か月だから",
+          text: "熟慮期間は、自己のために相続の開始があったことを知った時から3か月だから",
           correct: true,
         },
         {
