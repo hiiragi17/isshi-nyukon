@@ -268,6 +268,7 @@ import { kukakuSeiri8 } from "./horei/kukaku-seiri-8";
 import { boukaChiiki } from "./horei/bouka-chiiki";
 import { ihanKenchiku } from "./horei/ihan-kenchiku";
 import { kenchikuKyoutei } from "./horei/kenchiku-kyoutei";
+import { kouhakuHou } from "./horei/kouhaku-hou";
 import { kanteiHyouka3 } from "./zei/kantei-hyouka-3";
 import { chikaKoji3 } from "./zei/chika-koji-3";
 import { tourokuMenkyozei2 } from "./zei/touroku-menkyozei-2";
@@ -563,6 +564,7 @@ const RAW_QUESTIONS: Question[] = [
   sousai,
   kinsenSaimu,
   kenchikuKyoutei,
+  kouhakuHou,
 ];
 
 /**
