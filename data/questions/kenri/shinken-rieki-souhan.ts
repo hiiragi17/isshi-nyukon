@@ -4,15 +4,17 @@ import type { Question } from "@/types";
 export const shinkenRiekiSouhan: Question = {
   id: "q282",
   topicId: "q282",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #893)。2026-12-27 に AI が一次ソースの原文を取得して下書き照合した。記録は docs/verification/kenri-verification.md の q282",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #893)。2026-12-27 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「Trueにしてレビュー通ったらマージして」(別セッション経由)で verified: true にした。人は原文を確認していない。記録は docs/verification/kenri-verification.md の q282",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2026-04-01",
+    driftChecked: "not_required",
   },
   category: "権利関係(民法)",
   topic: "親権と利益相反",
