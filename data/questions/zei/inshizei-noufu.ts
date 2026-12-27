@@ -4,15 +4,17 @@ import type { Question } from "@/types";
 export const inshizeiNoufu: Question = {
   id: "q300",
   topicId: "q29",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "新規追加(Issue #915)。2026-12-27 に AI が一次ソースの原文を取得して下書き照合した。記録は docs/verification/zei-verification.md の q300",
+    level: "primary",
+    answerLevel: "primary",
+    note: "新規追加(Issue #915)。2026-12-27 に AI が一次ソースの原文を取得して肢・理由・解説・lesson を2回突き合わせ、hiiragi17 の指示「いっしそのように続けて」(別セッションのカードで許可された「#920 を確認して true にし、レビューが通ったらマージ」)で verified: true にした。人は原文を確認していない。記録は docs/verification/zei-verification.md の q300",
   },
   lawVersion: {
     revisionId: "342AC0000000023_20260401_507AC0000000052",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    verifiedAgainst: "2026-04-01",
+    driftChecked: "not_required",
   },
   category: "税・その他",
   topic: "印紙税",
