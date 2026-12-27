@@ -217,12 +217,6 @@ export const TOPIC_LOW_PRIORITY: ReadonlySet<string> = new Set([
   "q297",
   "q298",
   "q299",
-  // 税・その他: #848 の追加分 q300〜q304
-  "q300",
-  "q301",
-  "q302",
-  "q303",
-  "q304",
 ]);
 
 /**

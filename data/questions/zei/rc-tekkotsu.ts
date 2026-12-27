@@ -3,7 +3,7 @@ import type { Question } from "@/types";
 /** q304 鉄筋コンクリート造の柱・かぶり厚さと鉄骨造の柱脚(○1つ) */
 export const rcTekkotsu: Question = {
   id: "q304",
-  topicId: "q304",
+  topicId: "q56",
   verified: false,
   source: {
     level: "unverified",
@@ -15,7 +15,7 @@ export const rcTekkotsu: Question = {
     driftChecked: "unchecked",
   },
   category: "税・その他",
-  topic: "鉄筋コンクリート造と鉄骨造の構造",
+  topic: "建物",
   law: "建築基準法施行令66条・76条・77条・79条",
   scenario: "鉄筋コンクリート造と鉄骨造の構造について、建築基準法施行令の原則に基づき、次の記述を判定せよ。",
   lesson: [

@@ -3,7 +3,7 @@ import type { Question } from "@/types";
 /** q303 木造建築物の柱・筋かい・防腐措置(○3つ) */
 export const mokuzou: Question = {
   id: "q303",
-  topicId: "q303",
+  topicId: "q56",
   verified: false,
   source: {
     level: "unverified",
@@ -15,7 +15,7 @@ export const mokuzou: Question = {
     driftChecked: "unchecked",
   },
   category: "税・その他",
-  topic: "木造建築物の構造",
+  topic: "建物",
   law: "建築基準法施行令43条・45条・49条",
   scenario: "木造の建築物の構造について、建築基準法施行令に基づき、次の記述を判定せよ。",
   lesson: [

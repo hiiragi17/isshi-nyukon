@@ -3,7 +3,7 @@ import type { Question } from "@/types";
 /** q301 不当表示に対する措置命令と課徴金(○3つ) */
 export const keihinSochi: Question = {
   id: "q301",
-  topicId: "q301",
+  topicId: "q57",
   verified: false,
   source: {
     level: "unverified",
@@ -15,7 +15,7 @@ export const keihinSochi: Question = {
     driftChecked: "unchecked",
   },
   category: "税・その他",
-  topic: "景品表示法の措置命令と課徴金",
+  topic: "景品表示法",
   law: "不当景品類及び不当表示防止法5条・7条・8条",
   scenario: "不当景品類及び不当表示防止法(景品表示法)に関する次の記述を判定せよ。",
   lesson: [

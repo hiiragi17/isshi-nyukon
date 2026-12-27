@@ -3,7 +3,7 @@ import type { Question } from "@/types";
 /** q300 印紙税の納付方法と過怠税(○1つ) */
 export const inshizeiNoufu: Question = {
   id: "q300",
-  topicId: "q300",
+  topicId: "q29",
   verified: false,
   source: {
     level: "unverified",
@@ -15,7 +15,7 @@ export const inshizeiNoufu: Question = {
     driftChecked: "unchecked",
   },
   category: "税・その他",
-  topic: "印紙税の納付と過怠税",
+  topic: "印紙税",
   law: "印紙税法3条・8条・20条",
   scenario: "印紙税の納付に関する次の記述を判定せよ。",
   lesson: [

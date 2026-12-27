@@ -3,7 +3,7 @@ import type { Question } from "@/types";
 /** q302 居住用財産の買換え等の譲渡損失の損益通算と繰越控除(○1つ) */
 export const joutoSonshitsu: Question = {
   id: "q302",
-  topicId: "q302",
+  topicId: "q52",
   verified: false,
   source: {
     level: "unverified",
@@ -15,7 +15,7 @@ export const joutoSonshitsu: Question = {
     driftChecked: "unchecked",
   },
   category: "税・その他",
-  topic: "居住用財産の譲渡損失の損益通算と繰越控除",
+  topic: "譲渡所得の特例",
   law: "租税特別措置法41条の5",
   scenario: "居住用財産を買い換えた場合の譲渡損失の損益通算と繰越控除の特例(租税特別措置法41条の5)について、次の記述を判定せよ。",
   lesson: [
