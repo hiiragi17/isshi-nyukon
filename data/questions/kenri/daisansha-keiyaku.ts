@@ -28,8 +28,8 @@ export const daisanshaKeiyaku: Question = {
   choices: [
     {
       segments: [
-        "AとBの第三者のためにする契約で、第三者Cの権利は、",
-        "CがAに対して、契約の利益を受ける意思を表示した時に発生する。",
+        "第三者のためにする契約で、第三者の権利は、",
+        "第三者が債務者に対して、契約の利益を受ける意思を表示した時に発生する。",
       ],
       correct: true,
       reasons: [
@@ -42,7 +42,7 @@ export const daisanshaKeiyaku: Question = {
           correct: false,
         },
         {
-          text: "Cの権利は、登記をした時に発生するから",
+          text: "第三者の権利は、登記をした時に発生するから",
           correct: false,
         },
       ],
@@ -75,8 +75,8 @@ export const daisanshaKeiyaku: Question = {
     },
     {
       segments: [
-        "第三者Cの権利が発生した後は、第三者のためにする契約の当事者であるAとBは、",
-        "Cの権利を変更し、または消滅させることができない。",
+        "第三者のためにする契約で第三者の権利が発生した後は、契約の当事者は、",
+        "その権利を変更し、または消滅させることができない。",
       ],
       correct: true,
       reasons: [
@@ -89,7 +89,7 @@ export const daisanshaKeiyaku: Question = {
           correct: false,
         },
         {
-          text: "Aだけの意思で、変更できるから",
+          text: "債務者だけの意思で、変更できるから",
           correct: false,
         },
       ],
@@ -98,8 +98,8 @@ export const daisanshaKeiyaku: Question = {
     },
     {
       segments: [
-        "第三者のためにする契約の債務者Aは、",
-        "その契約にもとづく抗弁を、利益を受ける第三者Cに対しても主張できる。",
+        "第三者のためにする契約の債務者は、",
+        "その契約にもとづく抗弁を、利益を受ける第三者に対しても主張できる。",
       ],
       correct: true,
       reasons: [
