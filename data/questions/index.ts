@@ -320,6 +320,7 @@ import { menkyoYohi2 } from "./gyoho/menkyo-yohi-2";
 import { chintaiKoukoku2 } from "./gyoho/chintai-koukoku-2";
 import { menkyoTodokede2 } from "./gyoho/menkyo-todokede-2";
 import { kyoutakushoSetsumei2 } from "./gyoho/kyoutakusho-setsumei-2";
+import { gyoushaMeibo3 } from "./gyoho/gyousha-meibo-3";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -647,6 +648,7 @@ const RAW_QUESTIONS: Question[] = [
   keiyakuFutekigou2,
   hoshou2,
   kyouyuu2,
+  gyoushaMeibo3,
 ];
 
 /**
