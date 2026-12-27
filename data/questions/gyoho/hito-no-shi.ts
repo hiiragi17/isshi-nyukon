@@ -4,6 +4,7 @@ import type { Question } from "@/types";
 export const hitoNoShi: Question = {
   id: "q192",
   topicId: "q129",
+  addedAt: "2026-12-25",
   verified: true,
   source: {
     level: "primary",

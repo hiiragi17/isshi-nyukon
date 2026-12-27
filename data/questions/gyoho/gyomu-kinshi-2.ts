@@ -5,6 +5,7 @@ export const gyomuKinshi2: Question = {
   id: "q130",
   revision: 3,
   topicId: "q129",
+  addedAt: "2026-10-21",
   verified: true,
   source: {
     level: "primary",

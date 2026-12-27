@@ -5,6 +5,7 @@ export const toshiKeikaku2: Question = {
   id: "q97",
   revision: 3,
   topicId: "q48",
+  addedAt: "2026-09-03",
   verified: true,
   source: {
     level: "primary",

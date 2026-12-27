@@ -5,6 +5,7 @@ export const souzokubun2: Question = {
   id: "q107",
   verified: true,
   topicId: "q23",
+  addedAt: "2026-09-07",
   source: {
     level: "primary",
     answerLevel: "primary",

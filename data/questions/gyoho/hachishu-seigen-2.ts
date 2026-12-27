@@ -5,6 +5,7 @@ export const hachishuSeigen2: Question = {
   id: "q82",
   revision: 3,
   topicId: "q17",
+  addedAt: "2026-08-09",
   verified: true,
   source: {
     level: "primary",

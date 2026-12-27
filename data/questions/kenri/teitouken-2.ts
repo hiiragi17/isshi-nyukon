@@ -4,6 +4,7 @@ import type { Question } from "@/types";
 export const teitouken2: Question = {
   id: "q128",
   topicId: "q19",
+  addedAt: "2026-09-07",
   revision: 2,
   verified: true,
   source: {

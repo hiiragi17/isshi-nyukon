@@ -30,6 +30,7 @@ export const coolingOffHyoushiki2: Question = {
   id: "q116",
   revision: 3,
   topicId: "q78",
+  addedAt: "2026-09-15",
   verified: true,
   source: {
     level: "primary",

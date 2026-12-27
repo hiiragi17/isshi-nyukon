@@ -200,3 +200,45 @@ describe("buildGrowth — 全期間の平均得点率", () => {
     expect(g.totalAttempts).toBe(2);
   });
 });
+
+describe("buildGrowth — 後から追加した問題(addedAt。Issue #939)", () => {
+  const first = q2("q1");
+  const added: Question = { ...q2("q1-2"), topicId: "q1", addedAt: "2026-07-10" };
+  const perfect = (id: string, at: string) => [
+    attempt(id, 0, 2, 2, at),
+    attempt(id, 1, 3, 3, at),
+  ];
+
+  it("追加日より前の日の集印は変わらず、追加日以後と現在は全問題で数える", () => {
+    const g = buildGrowth(
+      [
+        ...perfect("q1", iso(2026, 7, 1)),
+        attempt("q1", 0, 2, 2, iso(2026, 7, 10)),
+      ],
+      [first, added],
+    );
+    expect(g.points.map((p) => p.sealCount)).toEqual([1, 0]);
+    expect(g.currentSeal).toBe(0);
+    expect(g.maxSeal).toBe(1);
+  });
+
+  it("追加日より後に解いていなくても、現在の集印は全問題で数える", () => {
+    const g = buildGrowth(perfect("q1", iso(2026, 7, 1)), [first, added]);
+    expect(g.points[0].sealCount).toBe(1);
+    expect(g.currentSeal).toBe(0);
+  });
+
+  it("その日にまだ1問も無い論点は数えない", () => {
+    const later: Question = { ...q2("q2"), addedAt: "2026-07-10" };
+    const g = buildGrowth(perfect("q1", iso(2026, 7, 1)), [first, later]);
+    expect(g.points[0].sealCount).toBe(1);
+  });
+
+  it("追加日より前の日付でも、解いた記録がある問題は数える", () => {
+    const g = buildGrowth(
+      [...perfect("q1", iso(2026, 7, 1)), attempt("q1-2", 0, 0, 2, iso(2026, 7, 9))],
+      [first, added],
+    );
+    expect(g.points.map((p) => p.sealCount)).toEqual([1, 0]);
+  });
+});

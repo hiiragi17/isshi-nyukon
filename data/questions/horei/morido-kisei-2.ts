@@ -5,6 +5,7 @@ export const moridoKisei2: Question = {
   id: "q100",
   revision: 3,
   topicId: "q26",
+  addedAt: "2026-09-04",
   verified: true,
   source: {
     level: "primary",

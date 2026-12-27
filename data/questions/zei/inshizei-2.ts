@@ -4,6 +4,7 @@ import type { Question } from "@/types";
 export const inshizei2: Question = {
   id: "q233",
   topicId: "q29",
+  addedAt: "2026-12-26",
   verified: true,
   source: {
     level: "primary",

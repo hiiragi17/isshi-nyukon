@@ -4,6 +4,7 @@ import type { Question } from "@/types";
 export const kyouyuu2: Question = {
   id: "q322",
   topicId: "q45",
+  addedAt: "2026-12-28",
   verified: true,
   source: {
     level: "primary",

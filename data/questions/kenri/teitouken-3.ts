@@ -5,6 +5,7 @@ export const teitouken3: Question = {
   id: "q147",
   revision: 3,
   topicId: "q19",
+  addedAt: "2026-10-29",
   verified: true,
   source: {
     level: "primary",

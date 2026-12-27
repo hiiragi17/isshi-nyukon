@@ -4,6 +4,7 @@ import type { Question } from "@/types";
 export const kigen: Question = {
   id: "q145",
   topicId: "q142",
+  addedAt: "2026-10-28",
   revision: 3,
   verified: true,
   source: {

@@ -5,6 +5,7 @@ export const kantokuShobun2: Question = {
   id: "q89",
   revision: 3,
   topicId: "q34",
+  addedAt: "2026-08-10",
   verified: true,
   source: {
     level: "primary",

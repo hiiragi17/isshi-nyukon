@@ -19,6 +19,12 @@ function dayKeyOf(iso: string): string {
   return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
 }
 
+/** 日付キー(YYYY-M-D)を、`Question.addedAt` と文字列比較できる YYYY-MM-DD にする */
+function isoDateOf(dayKey: string): string {
+  const [y, m, d] = dayKey.split("-");
+  return `${y}-${m.padStart(2, "0")}-${d.padStart(2, "0")}`;
+}
+
 /** 日付キー(YYYY-M-D)を "M/D" 表記の軸ラベルにする */
 function labelOf(dayKey: string): string {
   const [, m, d] = dayKey.split("-");
@@ -41,13 +47,28 @@ function groupByTopic(questions: Question[]): Map<string, Question[]> {
  * 最新結果マップから、完璧論点(全肢を最新で正解)の数を数える。
  * 同じ topicId の2周目がある論点は、**全バリアントが完璧**でその論点が完璧になる
  * (どちらか一方の型を覚えただけでは集印が立たないようにするため。Issue #165)。
+ *
+ * `onDate`(YYYY-MM-DD)を渡すと、その日の時点で数える。後から追加した問題
+ * (`addedAt` が後の日付)は除くので、問題を足しても過去の集印は下がらない(#939)。
+ * ただし解いた記録がある問題は、その時点で存在していたものとして数える。
  */
 function sealFrom(
   latest: Map<string, Attempt>,
   questions: Question[],
+  onDate?: string,
 ): number {
+  const existed = (q: Question) =>
+    !onDate ||
+    !q.addedAt ||
+    q.addedAt <= onDate ||
+    Array.from({ length: itemCountOf(q) }, (_, ci) => ci).some((ci) =>
+      latest.has(itemKey(q.id, ci)),
+    );
   let seal = 0;
-  for (const group of groupByTopic(questions).values()) {
+  for (const all of groupByTopic(questions).values()) {
+    const group = all.filter(existed);
+    // その日にまだ1問も無い論点は数えない
+    if (group.length === 0) continue;
     const allPerfect = group.every((q) => {
       const n = itemCountOf(q);
       let perfect = 0;
@@ -89,7 +110,7 @@ export type GrowthSummary = {
   activeDays: number;
   /** 全期間の得点率(0〜1) */
   avgScoreRate: number;
-  /** 最新時点の集印(完璧論点数) */
+  /** 最新時点の集印(完璧論点数)。今ある全問題で数える */
   currentSeal: number;
   /** 期間中に到達した集印の最大値 */
   maxSeal: number;
@@ -103,6 +124,7 @@ export type GrowthSummary = {
  * - 時系列に並べ、暦日ごとにまとめる
  * - 各日の終了時点の「最新結果」を再生して集印(完璧論点数)を求める
  *   → 一度完璧にした論点を後日落とせば集印は減る(履歴に忠実)
+ * - 過去の日はその日にあった問題で数え、現在の集印は全問題で数える(#939)
  */
 export function buildGrowth(
   attempts: Attempt[],
@@ -128,7 +150,7 @@ export function buildGrowth(
       day,
       label: labelOf(day),
       attempts: dayAttempts,
-      sealCount: sealFrom(latest, questions),
+      sealCount: sealFrom(latest, questions, isoDateOf(day)),
       scoreRate: dayMax > 0 ? dayPts / dayMax : 0,
     });
   };
@@ -158,7 +180,7 @@ export function buildGrowth(
     totalAttempts: attempts.length,
     activeDays: points.length,
     avgScoreRate: totalMax > 0 ? totalPts / totalMax : 0,
-    currentSeal: points.length ? points[points.length - 1].sealCount : 0,
+    currentSeal: sealFrom(latest, questions),
     maxSeal,
     totalTopics,
   };

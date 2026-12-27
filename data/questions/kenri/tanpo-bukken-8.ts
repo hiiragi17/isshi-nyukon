@@ -5,6 +5,7 @@ export const tanpoBukken8: Question = {
   id: "q140",
   revision: 3,
   topicId: "q132",
+  addedAt: "2026-10-26",
   verified: true,
   source: {
     level: "primary",

@@ -4,6 +4,7 @@ import type { Question } from "@/types";
 export const shakka2: Question = {
   id: "q198",
   topicId: "q71",
+  addedAt: "2026-12-25",
   verified: true,
   source: {
     level: "primary",

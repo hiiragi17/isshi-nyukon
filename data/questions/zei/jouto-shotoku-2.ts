@@ -60,6 +60,7 @@ export const joutoShotoku2: Question = {
   id: "q111",
   revision: 3,
   topicId: "q52",
+  addedAt: "2026-09-11",
   verified: true,
   source: {
     level: "primary",

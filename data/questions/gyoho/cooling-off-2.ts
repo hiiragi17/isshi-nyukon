@@ -5,6 +5,7 @@ export const coolingOff2: Question = {
   id: "q85",
   revision: 3,
   topicId: "q4",
+  addedAt: "2026-08-10",
   verified: true,
   source: {
     level: "primary",

@@ -63,6 +63,7 @@ import type { Question } from "@/types";
 export const juugyoushaMeibo2: Question = {
   id: "q121",
   topicId: "q75",
+  addedAt: "2026-09-16",
   verified: false,
   source: {
     level: "primary",

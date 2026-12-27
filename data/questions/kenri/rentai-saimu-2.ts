@@ -6,6 +6,7 @@ export const rentaiSaimu2: Question = {
   revision: 3,
   verified: true,
   topicId: "q68",
+  addedAt: "2026-09-07",
   source: {
     level: "primary",
     answerLevel: "primary",
