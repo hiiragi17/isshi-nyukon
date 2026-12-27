@@ -291,6 +291,7 @@ import { inshizeiNoufu } from "./zei/inshizei-noufu";
 import { keihinSochi } from "./zei/keihin-sochi";
 import { joutoSonshitsu } from "./zei/jouto-sonshitsu";
 import { mokuzou } from "./zei/mokuzou";
+import { rcTekkotsu } from "./zei/rc-tekkotsu";
 import { eigyouHoshoukin3 } from "./gyoho/eigyou-hoshoukin-3";
 import { hoshouKyoukai4 } from "./gyoho/hoshou-kyoukai-4";
 import { hoshouKyoukai5 } from "./gyoho/hoshou-kyoukai-5";
@@ -609,6 +610,7 @@ const RAW_QUESTIONS: Question[] = [
   keihinSochi,
   joutoSonshitsu,
   mokuzou,
+  rcTekkotsu,
 ];
 
 /**
