@@ -295,6 +295,7 @@ import { juuyouJikou8 } from "./gyoho/juuyou-jikou-8";
 import { shidouKensa } from "./gyoho/shidou-kensa";
 import { tekiyouJogai } from "./gyoho/tekiyou-jogai";
 import { menkyoJouken } from "./gyoho/menkyo-jouken";
+import { gyoumuGensoku } from "./gyoho/gyoumu-gensoku";
 
 /**
  * 全問題(生データ)。既存の順序(q1〜q6)は履歴キーやスコアリングが配列
@@ -597,6 +598,7 @@ const RAW_QUESTIONS: Question[] = [
   shidouKensa,
   tekiyouJogai,
   menkyoJouken,
+  gyoumuGensoku,
 ];
 
 /**
