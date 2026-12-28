@@ -4,6 +4,7 @@ import type { Question } from "@/types";
 export const seigenKoui2: Question = {
   id: "q200",
   topicId: "q39",
+  addedAt: "2026-12-25",
   verified: true,
   source: {
     level: "primary",

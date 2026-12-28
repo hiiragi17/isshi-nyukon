@@ -385,3 +385,22 @@ describe("照合の証跡(source / lawVersion)", () => {
       (byLevel.get("secondary")?.length ?? 0)).toBe(QUESTIONS.length);
   });
 });
+
+describe("追加日(addedAt。#939)", () => {
+  it("同じ topicId の2問目以降は addedAt を持つ", () => {
+    const missing = QUESTIONS.filter(
+      (q) => q.topicId !== q.id && !q.addedAt,
+    ).map((q) => q.id);
+    expect(missing).toEqual([]);
+  });
+
+  it("addedAt は YYYY-MM-DD の実在する日付", () => {
+    const bad = QUESTIONS.filter(
+      (q) =>
+        q.addedAt !== undefined &&
+        (!/^\d{4}-\d{2}-\d{2}$/.test(q.addedAt) ||
+          new Date(`${q.addedAt}T00:00:00Z`).toISOString().slice(0, 10) !== q.addedAt),
+    ).map((q) => q.id);
+    expect(bad).toEqual([]);
+  });
+});

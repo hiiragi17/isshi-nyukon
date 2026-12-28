@@ -5,6 +5,7 @@ export const fudousanTouki2: Question = {
   id: "q108",
   revision: 3,
   topicId: "q46",
+  addedAt: "2026-09-08",
   verified: true,
   source: {
     level: "primary",

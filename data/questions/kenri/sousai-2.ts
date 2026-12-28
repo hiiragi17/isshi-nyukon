@@ -4,6 +4,7 @@ import type { Question } from "@/types";
 export const sousai2: Question = {
   id: "q316",
   topicId: "q278",
+  addedAt: "2026-12-28",
   verified: true,
   source: {
     level: "primary",

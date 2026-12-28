@@ -4,6 +4,7 @@ import type { Question } from "@/types";
 export const igon3: Question = {
   id: "q259",
   topicId: "q62",
+  addedAt: "2026-12-26",
   verified: true,
   source: {
     level: "primary",

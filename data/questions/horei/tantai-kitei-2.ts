@@ -13,6 +13,7 @@ export const tantaiKitei2: Question = {
   id: "q98",
   revision: 3,
   topicId: "q69",
+  addedAt: "2026-09-03",
   verified: true,
   source: {
     level: "primary",

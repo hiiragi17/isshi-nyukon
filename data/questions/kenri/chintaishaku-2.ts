@@ -4,6 +4,7 @@ import type { Question } from "@/types";
 export const chintaishaku2: Question = {
   id: "q106",
   topicId: "q43",
+  addedAt: "2026-09-07",
   revision: 2,
   verified: true,
   source: {

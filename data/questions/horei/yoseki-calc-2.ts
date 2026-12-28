@@ -4,6 +4,7 @@ import type { Question } from "@/types";
 export const yosekiCalc2: Question = {
   id: "q156",
   topicId: "q10",
+  addedAt: "2026-11-09",
   verified: true,
   source: {
     level: "primary",

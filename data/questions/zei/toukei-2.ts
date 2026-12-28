@@ -21,6 +21,7 @@ import type { Question } from "@/types";
 export const toukei2: Question = {
   id: "q124",
   topicId: "q123",
+  addedAt: "2026-10-02",
   // 令和7年度版に差し替え、2026-10-05に原文と照合して承認。
   revision: 2,
   verified: true,

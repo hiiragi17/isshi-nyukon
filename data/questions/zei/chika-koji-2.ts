@@ -63,6 +63,7 @@ export const chikaKoji2: Question = {
   id: "q112",
   revision: 3,
   topicId: "q30",
+  addedAt: "2026-09-11",
   verified: true,
   source: {
     level: "primary",

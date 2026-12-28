@@ -13,6 +13,7 @@ export const koteiShisanzei2: Question = {
   id: "q110",
   revision: 2,
   topicId: "q28",
+  addedAt: "2026-09-09",
   verified: true,
   source: {
     level: "primary",

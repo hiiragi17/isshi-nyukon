@@ -13,6 +13,7 @@ export const kubunShoyuu2: Question = {
   id: "q109",
   revision: 3,
   topicId: "q58",
+  addedAt: "2026-09-09",
   verified: true,
   source: {
     level: "primary",

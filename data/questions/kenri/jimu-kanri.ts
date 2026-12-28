@@ -4,6 +4,7 @@ import type { Question } from "@/types";
 export const jimuKanri: Question = {
   id: "q272",
   topicId: "q143",
+  addedAt: "2026-12-26",
   verified: true,
   source: {
     level: "primary",

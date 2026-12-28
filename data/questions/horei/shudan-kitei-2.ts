@@ -9,6 +9,7 @@ import type { Question } from "@/types";
 export const shudanKitei2: Question = {
   id: "q99",
   topicId: "q49",
+  addedAt: "2026-09-03",
   verified: true,
   source: {
     level: "primary",

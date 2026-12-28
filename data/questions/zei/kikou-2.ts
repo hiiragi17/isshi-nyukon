@@ -47,6 +47,7 @@ export const kikou2: Question = {
   id: "q113",
   revision: 3,
   topicId: "q54",
+  addedAt: "2026-09-13",
   verified: true,
   source: {
     level: "primary",
