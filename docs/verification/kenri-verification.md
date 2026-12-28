@@ -6806,9 +6806,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 Aは、贈与の目的である物を、贈与の目的として特定した時の状態で引き渡すことを約したものと推定される。 | ○ | 551条1項 | ✅(AI) |
 | 4 AB間の贈与が負担付贈与である場合、Aは、その負担の限度において、売主と同じく担保の責任を負う。 | ○ | 551条2項 | ✅(AI) |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-28。hiiragi17 の指示「Trueにしてレビュー通ったらマージして」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## q346 地役権の承継と消滅(民法282条・286条・292条・293条)。Issue #848
 
@@ -6831,9 +6831,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 甲土地がAとDの共有である場合、Aのために地役権の時効の完成猶予があっても、その効力はDのためには生じない。 | ×(誤り) | 292条 | ✅(AI) |
 | 4 Aが地役権の一部だけを行使していない場合、時効によって、地役権の全部が消滅する。 | ×(誤り) | 293条 | ✅(AI) |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-28。hiiragi17 の指示「Trueにしてレビュー通ったらマージして」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## q347 寄託物の使用と返還(民法658条・663条・664条の2)。Issue #848
 
@@ -6854,9 +6854,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 返還の時期を定めた場合でも、Bは、やむを得ない事由がないのに、その期限前に返還をすることができる。 | ×(誤り) | 663条2項 | ✅(AI) | — |
 | 4 寄託物の損傷によって生じた損害の賠償は、Aが返還を受けた時から1年以内に請求しなければならない。 | ○ | 664条の2第1項 | ✅(AI) | 1年。664条の2第1項の原文と一致 |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-28。hiiragi17 の指示「Trueにしてレビュー通ったらマージして」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## q348 詐害行為取消請求の範囲と効力(民法424条・424条の7・424条の8・425条)。Issue #848
 
@@ -6879,9 +6879,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 AがCに対する詐害行為取消請求の訴えを起こす場合、被告はBである。 | ×(誤り) | 424条の7第1項1号 | ✅(AI) |
 | 4 Aの請求を認容する確定判決は、Bに対しては、その効力を有しない。 | ×(誤り) | 425条 | ✅(AI) |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-28。hiiragi17 の指示「Trueにしてレビュー通ったらマージして」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## q349 組合の財産と損益分配(民法667条の2・667条の3・674条・676条)。Issue #848
 
@@ -6904,9 +6904,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 組合員Aは、清算前であっても、組合財産の分割を求めることができる。 | ×(誤り) | 676条3項 | ✅(AI) |
 | 4 Bが出資の履行をしない場合、Aは、これを理由として、組合契約を解除することができる。 | ×(誤り) | 667条の2第2項 | ✅(AI) |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-28。hiiragi17 の指示「Trueにしてレビュー通ったらマージして」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## 出典
 
