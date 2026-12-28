@@ -62,7 +62,7 @@ export const dairiKoui2: Question = {
       ],
       correct: true,
       reasons: [
-        { text: "本人が知っていた事情は、代理人の不知を理由に主張できないから", correct: true },
+        { text: "本人が知っていた事情について、代理人が知らなかったことを主張できないから", correct: true },
         { text: "事情を知っていたかは、常に代理人だけを基準にするから", correct: false },
         { text: "本人が知っていた事情があると、代理権がなくなるから", correct: false },
       ],
