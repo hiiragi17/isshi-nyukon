@@ -337,6 +337,16 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q249 の答えは施行規則で決まるので、版は施行規則のもの。読み物は法律の版を記録している。",
   },
+  "q70/q358": {
+    diff: {"revisionId":{"reading":undefined,"question":"403AC0000000090_20230614_505AC0000000053"},"verifiedAgainst":{"reading":undefined,"question":"2023-06-14"},"driftChecked":{"reading":"unchecked","question":"checked"}},
+    reason:
+      "読み物が引用した原文には版の記載がなく、版を記録していない。q358 は 2026-04-01 時点で取得した版(2023-06-14 施行)で照合した。",
+  },
+  "q20/q355": {
+    diff: {"driftChecked":{"reading":"unchecked","question":"checked"}},
+    reason:
+      "読み物は版の記載のない提示原文を引用しているので unchecked のまま。q355 は 2026-04-01 時点で取得した版の条文で照合して checked。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {
