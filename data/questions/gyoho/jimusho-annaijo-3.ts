@@ -5,6 +5,7 @@ export const jimushoAnnaijo3: Question = {
   id: "q174",
   revision: 3,
   topicId: "q33",
+  addedAt: "2026-11-19",
   verified: true,
   source: {
     level: "primary",

@@ -35,6 +35,7 @@ import type { Question } from "@/types";
 export const hachishuSonota2: Question = {
   id: "q117",
   topicId: "q36",
+  addedAt: "2026-09-15",
   verified: true,
   source: {
     level: "primary",

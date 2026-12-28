@@ -5,6 +5,7 @@ export const kokudoTodokede2: Question = {
   id: "q93",
   revision: 3,
   topicId: "q25",
+  addedAt: "2026-08-21",
   verified: true,
   source: {
     level: "primary",

@@ -56,6 +56,7 @@ export const juugyoushaHyoushiki2: Question = {
   id: "q120",
   revision: 3,
   topicId: "q38",
+  addedAt: "2026-09-16",
   verified: true,
   source: {
     level: "primary",

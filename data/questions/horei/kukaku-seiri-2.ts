@@ -5,6 +5,7 @@ export const kukakuSeiri2: Question = {
   id: "q101",
   revision: 3,
   topicId: "q50",
+  addedAt: "2026-09-04",
   verified: true,
   source: {
     level: "primary",

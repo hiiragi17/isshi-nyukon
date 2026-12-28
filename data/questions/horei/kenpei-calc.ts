@@ -4,6 +4,7 @@ import type { Question } from "@/types";
 export const kenpeiCalc: Question = {
   id: "q154",
   topicId: "q9",
+  addedAt: "2026-11-09",
   verified: true,
   source: {
     level: "primary",

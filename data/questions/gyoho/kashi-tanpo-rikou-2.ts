@@ -96,6 +96,7 @@ export const kashiTanpoRikou2: Question = {
   id: "q122",
   revision: 3,
   topicId: "q35",
+  addedAt: "2026-09-16",
   verified: true,
   source: {
     level: "primary",

@@ -5,6 +5,7 @@ export const baikaiKeiyaku2: Question = {
   id: "q83",
   revision: 3,
   topicId: "q14",
+  addedAt: "2026-08-10",
   verified: true,
   source: {
     level: "primary",
