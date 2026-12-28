@@ -217,6 +217,9 @@ export const TOPIC_LOW_PRIORITY: ReadonlySet<string> = new Set([
   "q297",
   "q298",
   "q299",
+  // 権利関係: ときどき1問出る小粒論点(#848)
+  "q327", // 取消しと追認
+  "q328", // 解除の方法と効果
 ]);
 
 /**
