@@ -5,16 +5,18 @@ export const saikenJouto2: Question = {
   id: "q356",
   topicId: "q60",
   addedAt: "2026-12-28",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "2026-12-28 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と見比べて作問した(AIの下書き照合。人は確認していない)。kenri-verification.md q356 参照",
+    level: "primary",
+    answerLevel: "primary",
+    note: "2026-12-28 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と4肢・理由・解説・レッスンを見比べた。hiiragi17 の指示「#992はtrueにしてマージ」で verified を true にした。確認したのは AI のみで、人は原文を確認していない。kenri-verification.md q356 参照",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    driftChecked: "not_required",
+    note: "照合に用いた版が試験の法令基準日(2026-04-01)時点で施行されている版である。",
   },
   category: "権利関係(民法)",
   topic: "債権譲渡と債務者の保護",
@@ -37,7 +39,7 @@ export const saikenJouto2: Question = {
         { text: "知っている譲受人にも、債務者は支払を拒めないから", correct: false },
       ],
       explanation:
-        "その通り。悪意の譲受人には支払を断れます(民法466条3項)。",
+        "その通り。特約を知る譲受人には支払を断れます(民法466条3項)。ただし、払わずにいて、相当の期間を定めた譲渡人への支払の催告にも応じないと、断れなくなります(同条4項)。",
     },
     {
       segments: [
