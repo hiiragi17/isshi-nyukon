@@ -8,6 +8,7 @@ export const neteitouken2: Question = {
   verified: false,
   source: {
     level: "unverified",
+    answerLevel: "primary",
     note: "2026-12-29 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と見比べて作問した(AIの下書き照合。人は確認していない)。kenri-verification.md q368 参照",
   },
   lawVersion: {

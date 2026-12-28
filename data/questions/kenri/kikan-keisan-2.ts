@@ -8,6 +8,7 @@ export const kikanKeisan2: Question = {
   verified: false,
   source: {
     level: "unverified",
+    answerLevel: "primary",
     note: "2026-12-29 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と見比べて作問した(AIの下書き照合。人は確認していない)。kenri-verification.md q366 参照",
   },
   lawVersion: {
@@ -28,7 +29,7 @@ export const kikanKeisan2: Question = {
   choices: [
     {
       segments: [
-        "4月1日の午前10時に、その時から10日間という期間を定めた場合、その期間は、4月11日の終了をもって満了する。",
+        "4月1日の午前10時に、その時から10日間という期間を定め、4月11日が日曜日その他の休日でない場合、その期間は、4月11日の終了をもって満了する。",
       ],
       correct: true,
       reasons: [
