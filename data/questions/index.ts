@@ -685,6 +685,6 @@ const RAW_QUESTIONS: Question[] = [
 
 /**
  * アプリが参照する問題。読み込み境界で verified を正規化し、未指定は
- * false(未検証=本番非表示)に倒す(fail-closed)。配列の順序は保つ。
+ * false(未検証)に倒す(fail-closed)。出題の絞り込みには使わない。配列の順序は保つ。
  */
 export const QUESTIONS: Question[] = RAW_QUESTIONS.map(normalizeQuestion);

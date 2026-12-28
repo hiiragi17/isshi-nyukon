@@ -6561,9 +6561,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 Aの療養看護に努めた者は、特別縁故者として、清算後に残る相続財産の分与を家庭裁判所に請求することができる。 | ○ | 958条の2第1項 | ✅(AI) | — |
 | 4 特別縁故者による分与の請求は、相続の開始があったことを知った時から3か月以内にしなければならない。 | ×(誤り) | 958条の2第2項 | ✅(AI) | 3か月。958条の2第2項の原文と一致 |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-28。hiiragi17 の指示「trueにしてマージ」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## q336 遺贈の効力(民法985条・986条・990条・994条)。Issue #848
 
@@ -6586,9 +6586,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 Bが包括受遺者である場合でも、Bは、Aの債務を承継しない。 | ×(誤り) | 990条 | ✅(AI) |
 | 4 Bが特定の土地の遺贈を受ける場合、Bは、Aの死亡後、いつでも遺贈の放棄をすることができる。 | ○ | 986条1項 | ✅(AI) |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-28。hiiragi17 の指示「trueにしてマージ」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## q337 遺言執行者(民法1007条・1011条・1012条・1013条)。Issue #848
 
@@ -6611,9 +6611,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 Dが、遺言の執行を妨げて甲土地をEに売却した場合、Eが遺言執行者の存在を知らなくても、Dは、その無効をEに対抗することができる。 | ×(誤り) | 1013条2項 | ✅(AI) |
 | 4 Cは、遺言の内容を実現するため、相続財産の管理その他遺言の執行に必要な一切の行為をする権利義務を有する。 | ○ | 1012条1項 | ✅(AI) |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-28。hiiragi17 の指示「trueにしてマージ」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## q338 不法行為(動物占有者の責任・正当防衛・胎児。民法718条・720条・721条)。Issue #848
 
@@ -6634,9 +6634,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 Dの不法行為から自己の権利を守るため、Eがやむを得ずFに損害を加えた場合、Eは賠償責任を負わないが、Fは、Dに対して損害賠償を請求することができる。 | ○ | 720条1項 | ✅(AI) |
 | 4 不法行為の時に胎児であった者は、損害賠償の請求権を取得することはない。 | ×(誤り) | 721条 | ✅(AI) |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-28。hiiragi17 の指示「trueにしてマージ」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## q339 分割債権と不可分債務(民法427条・430条・431条・436条・440条)。Issue #848
 
@@ -6661,9 +6661,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 不可分債務が可分債務に変わった場合でも、各債務者は、引き続き全部について履行の責任を負う。 | ×(誤り) | 431条 | ✅(AI) | — |
 | 4 不可分債務の債務者の1人であるAとDとの間に混同があった場合、Aは、弁済をしたものとみなされる。 | ×(誤り) | 430条・440条 | ✅(AI) | — |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-28。hiiragi17 の指示「trueにしてマージ」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## 出典
 
