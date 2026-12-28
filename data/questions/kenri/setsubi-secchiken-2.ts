@@ -5,18 +5,16 @@ export const setsubiSecchiken2: Question = {
   id: "q360",
   topicId: "q127",
   addedAt: "2026-12-28",
-  verified: true,
+  verified: false,
   source: {
-    level: "primary",
-    answerLevel: "primary",
-    note: "2026-12-28 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と4肢・理由・解説・レッスンを見比べた。hiiragi17 の指示「#998はtrueにしてレビューが通ったらマージ」で verified を true にした。確認したのは AI のみで、人は原文を確認していない。kenri-verification.md q360 参照",
+    level: "unverified",
+    note: "2026-12-28 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と見比べた。その後、肢3・肢4の解説を直したので未確認に戻した。確認したのは AI のみで、人は原文を確認していない。kenri-verification.md q360 参照",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "not_required",
-    note: "照合に用いた版の施行日(令和8年4月1日)が試験の法令基準日(2026-04-01)と一致する。",
+    driftChecked: "unchecked",
   },
   category: "権利関係(民法)",
   topic: "設備の設置権の通知と償金",
@@ -67,7 +65,7 @@ export const setsubiSecchiken2: Question = {
         { text: "使えるのは管を通す部分だけで、工事には使えないから", correct: false },
       ],
       explanation:
-        "その通り。工事などのために土地を使えます(民法213条の2第4項)。",
+        "その通り。工事などのために土地を使えます。ただし、住家に立ち入るには居住者の承諾が必要です(民法213条の2第4項・209条1項)。",
     },
     {
       segments: [
@@ -80,7 +78,7 @@ export const setsubiSecchiken2: Question = {
         { text: "他の分割者の土地に設置する場合は、必ず償金が必要だから", correct: false },
       ],
       explanation:
-        "その通り。分割した当事者の土地で解決します(民法213条の3第1項)。",
+        "その通り。分割者の土地だけに設置でき、設置の償金は不要です。土地の使用で生じた損害の償金は別です(民法213条の3第1項・213条の2第4項)。",
     },
   ],
 };
