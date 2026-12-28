@@ -3,16 +3,18 @@ import type { Question } from "@/types";
 /** q327 取消しと追認(民法120条・124条・125条・126条)。Issue #848 */
 export const torikeshiTsuinin: Question = {
   id: "q327",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "2026-12-28 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と見比べて作問した(AIの下書き照合。人は確認していない)。kenri-verification.md q327 参照",
+    level: "primary",
+    answerLevel: "primary",
+    note: "2026-12-28 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と4肢・理由・解説・レッスンを見比べた。hiiragi17 の指示「Trueにして」で verified を true にした。確認したのは AI のみで、人は原文を確認していない。kenri-verification.md q327 参照",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    driftChecked: "not_required",
+    note: "照合に用いた版の施行日(令和8年4月1日)が試験の法令基準日(2026-04-01)と一致する。",
   },
   category: "権利関係(民法)",
   topic: "取消しと追認",
