@@ -224,6 +224,8 @@ export const TOPIC_LOW_PRIORITY: ReadonlySet<string> = new Set([
   "q331", // 占有者の果実と損害賠償
   "q332", // 債務不履行の損害賠償
   "q334", // 配偶者短期居住権
+  "q335", // 相続人の不存在
+  "q339", // 分割債権と不可分債務
 ]);
 
 /**

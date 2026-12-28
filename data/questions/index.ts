@@ -129,6 +129,11 @@ import { hyokenDairi2 } from "./kenri/hyoken-dairi-2";
 import { teitouken2 } from "./kenri/teitouken-2";
 import { jikoKeiyaku } from "./kenri/jiko-keiyaku";
 import { teitouken3 } from "./kenri/teitouken-3";
+import { souzokuninFusonzai } from "./kenri/souzokunin-fusonzai";
+import { izouKouryoku } from "./kenri/izou-kouryoku";
+import { igonShikkousha } from "./kenri/igon-shikkousha";
+import { fuhouKoui2 } from "./kenri/fuhou-koui-2";
+import { bunkatsuFukabun } from "./kenri/bunkatsu-fukabun";
 import { fuufuZaisan } from "./kenri/fuufu-zaisan";
 import { senyuuKajitsu } from "./kenri/senyuu-kajitsu";
 import { songaiBaishou } from "./kenri/songai-baishou";
@@ -671,10 +676,15 @@ const RAW_QUESTIONS: Question[] = [
   songaiBaishou,
   sourinKankei3,
   haiguushaTankiKyojuu,
+  souzokuninFusonzai,
+  izouKouryoku,
+  igonShikkousha,
+  fuhouKoui2,
+  bunkatsuFukabun,
 ];
 
 /**
  * アプリが参照する問題。読み込み境界で verified を正規化し、未指定は
- * false(未検証=本番非表示)に倒す(fail-closed)。配列の順序は保つ。
+ * false(未検証)に倒す(fail-closed)。出題の絞り込みには使わない。配列の順序は保つ。
  */
 export const QUESTIONS: Question[] = RAW_QUESTIONS.map(normalizeQuestion);
