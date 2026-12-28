@@ -72,7 +72,7 @@ export const kaijoKouka: Question = {
     {
       segments: [
         "Aが解除をした場合、",
-        "Aは、BとCに損害が生じたことを理由とする損害賠償を請求することはできなくなる。",
+        "BとCの債務不履行によってAに損害が生じていても、Aは、その損害の賠償を請求することはできなくなる。",
       ],
       correct: false,
       wrongIndex: 1,
@@ -82,7 +82,7 @@ export const kaijoKouka: Question = {
         { text: "損害賠償を請求できるのは、解除をしなかった場合に限られるから", correct: false },
       ],
       explanation:
-        "誤り。解除をしても、損害賠償は請求できます(民法545条4項)。",
+        "誤り。解除をしても、損害を受けたAは損害賠償を請求できます(民法545条4項)。",
     },
   ],
 };
