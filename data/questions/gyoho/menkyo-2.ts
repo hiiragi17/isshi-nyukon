@@ -5,6 +5,7 @@ export const menkyo2: Question = {
   id: "q86",
   revision: 2,
   topicId: "q15",
+  addedAt: "2026-08-10",
   verified: true,
   source: {
     level: "primary",

@@ -5,6 +5,7 @@ export const hoshouKyoukai2: Question = {
   id: "q88",
   revision: 3,
   topicId: "q32",
+  addedAt: "2026-08-10",
   verified: true,
   source: {
     level: "primary",
