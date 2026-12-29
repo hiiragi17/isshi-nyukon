@@ -358,6 +358,11 @@ import { kouhakuHou } from "./horei/kouhaku-hou";
 import { yuukyuuTochi } from "./horei/yuukyuu-tochi";
 import { toshiSakigai } from "./horei/toshi-sakigai";
 import { shinsaSeikyuu } from "./horei/shinsa-seikyuu";
+import { sonotaHouki2 } from "./horei/sonota-houki-2";
+import { kouhakuHou2 } from "./horei/kouhaku-hou-2";
+import { yuukyuuTochi2 } from "./horei/yuukyuu-tochi-2";
+import { toshiSakigai2 } from "./horei/toshi-sakigai-2";
+import { shinsaSeikyuu2 } from "./horei/shinsa-seikyuu-2";
 import { yousekiRitsu } from "./horei/youseki-ritsu";
 import { kenchikuKyoutei2 } from "./horei/kenchiku-kyoutei-2";
 import { kanteiHyouka3 } from "./zei/kantei-hyouka-3";
@@ -791,6 +796,11 @@ const RAW_QUESTIONS: Question[] = [
   menkyoJouken2,
   gyoumuGensoku2,
   menkyoShou2,
+  sonotaHouki2,
+  kouhakuHou2,
+  yuukyuuTochi2,
+  toshiSakigai2,
+  shinsaSeikyuu2,
 ];
 
 /**
