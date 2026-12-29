@@ -16,7 +16,7 @@ export const menkyoShou2: Question = {
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
     driftChecked: "not_required",
-    note: "照合に用いた版の施行日(令和8年4月1日)が試験の法令基準日(2026-04-01)と一致する。",
+    note: "照合に用いた版の施行日(令和8年4月1日)が試験の法令基準日(2026-04-01)と一致する。revisionId は施行規則の版。法7条1項の版は 327AC1000000176_20260401_507AC0000000068。",
   },
   category: "宅建業法",
   topic: "免許証の書換え・再交付・返納",
