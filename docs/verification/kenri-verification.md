@@ -7531,9 +7531,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 約定利率が法定利率を超えるときは、金銭債務の不履行による損害賠償の額は、約定利率によって定める。 | ○ | 419条1項ただし書 | ✅(AI) | — |
 | 4 金銭債務の損害賠償の額を定める法定利率は、債務者が実際に支払をする時点の法定利率による。 | ×(誤り) | 419条1項 | ✅(AI) | — |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-29。hiiragi17 の指示「trueにしてマージ」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## q376 動産の付合・混和と償金(民法243条・244条・245条・248条)。Issue #848
 
@@ -7556,9 +7556,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 所有者を異にする物が混和して識別することができなくなった場合には、動産の付合に関する規定が準用される。 | ○ | 245条 | ✅(AI) |
 | 4 付合により自分の動産の所有権を失って損失を受けた者は、不当利得の規定に従い、その償金を請求することができる。 | ○ | 248条 | ✅(AI) |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-29。hiiragi17 の指示「trueにしてマージ」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## q377 親権者の財産管理と特別代理人(民法824条・826条2項・827条)。Issue #848
 
@@ -7579,9 +7579,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 BとCの利益が相反する行為について、Aは、BとCの両方を代理してすることができる。 | ×(誤り) | 826条2項 | ✅(AI) |
 | 4 AとBの利益が相反する行為については、Cが、Bのための特別代理人になる者を選任する。 | ×(誤り) | 826条1項 | ✅(AI) |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-29。hiiragi17 の指示「trueにしてマージ」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## q378 指定による弁済の充当(民法488条1項〜4項・489条・491条)。Issue #848
 
@@ -7602,9 +7602,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 充当の指定は、相手方に対する意思表示によってする。 | ○ | 488条3項 | ✅(AI) |
 | 4 AもBも指定をしないときは、弁済期にない債務があっても、利率の低い債務から先に充当する。 | ×(誤り) | 488条4項1号 | ✅(AI) |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-29。hiiragi17 の指示「trueにしてマージ」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## q379 第三者の権利の発生と解除(民法537条・538条・539条)。Issue #848
 
@@ -7625,9 +7625,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 Cの権利が発生した後、AがCに対する債務を履行しないときは、Bは、Cの承諾を得ないで契約を解除することができる。 | ×(誤り) | 538条2項 | ✅(AI) |
 | 4 Aは、Bとの契約に基づく抗弁があっても、Cに対しては、その抗弁を主張することができない。 | ×(誤り) | 539条 | ✅(AI) |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-29。hiiragi17 の指示「trueにしてマージ」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## 出典
 
