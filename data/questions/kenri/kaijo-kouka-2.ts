@@ -7,9 +7,8 @@ export const kaijoKouka2: Question = {
   addedAt: "2026-12-29",
   verified: true,
   source: {
-    level: "primary",
-    answerLevel: "primary",
-    note: "2026-12-29 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と4肢・理由・解説・レッスンを見比べた。hiiragi17 の指示「trueにしてレビュー通ったらマージして」で verified を true にした。確認したのは AI のみで、人は原文を確認していない。kenri-verification.md q382 参照",
+    level: "secondary",
+    note: "2026-12-29 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と4肢・理由・解説・レッスンを見比べた。hiiragi17 の指示「trueにしてレビュー通ったらマージして」で verified を true にした。確認したのは AI のみで、人は原文を確認していない。解除前の第三者に登記が必要とする点は判例によるもので、判例原文は取得していないため level は secondary。kenri-verification.md q382 参照",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
