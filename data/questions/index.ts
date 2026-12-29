@@ -380,6 +380,11 @@ import { tekiyouJogai } from "./gyoho/tekiyou-jogai";
 import { menkyoJouken } from "./gyoho/menkyo-jouken";
 import { gyoumuGensoku } from "./gyoho/gyoumu-gensoku";
 import { menkyoShou } from "./gyoho/menkyo-shou";
+import { shidouKensa2 } from "./gyoho/shidou-kensa-2";
+import { tekiyouJogai2 } from "./gyoho/tekiyou-jogai-2";
+import { menkyoJouken2 } from "./gyoho/menkyo-jouken-2";
+import { gyoumuGensoku2 } from "./gyoho/gyoumu-gensoku-2";
+import { menkyoShou2 } from "./gyoho/menkyo-shou-2";
 import { koukokuKisei3 } from "./gyoho/koukoku-kisei-3";
 import { menkyoYohi2 } from "./gyoho/menkyo-yohi-2";
 import { chintaiKoukoku2 } from "./gyoho/chintai-koukoku-2";
@@ -781,6 +786,11 @@ const RAW_QUESTIONS: Question[] = [
   souzokuninFusonzai2,
   bunkatsuFukabun2,
   sentakuSaiken2,
+  shidouKensa2,
+  tekiyouJogai2,
+  menkyoJouken2,
+  gyoumuGensoku2,
+  menkyoShou2,
 ];
 
 /**
