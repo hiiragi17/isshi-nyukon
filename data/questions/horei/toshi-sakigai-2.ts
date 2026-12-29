@@ -12,7 +12,7 @@ export const toshiSakigai2: Question = {
   },
   lawVersion: {
     revisionId: "343AC0000000100_20250604_507AC0000000051",
-    verifiedAgainst: "2026-04-01",
+    verifiedAgainst: "2025-06-04",
     examBasisDate: "2026-04-01",
     driftChecked: "unchecked",
   },

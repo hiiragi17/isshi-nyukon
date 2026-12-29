@@ -12,7 +12,7 @@ export const sonotaHouki2: Question = {
   },
   lawVersion: {
     revisionId: "349AC0000000068_20250601_504AC0000000068",
-    verifiedAgainst: "2026-04-01",
+    verifiedAgainst: "2025-06-01",
     examBasisDate: "2026-04-01",
     driftChecked: "unchecked",
     note: "revisionId は生産緑地法の版。景観法の版は 416AC0000000110_20251001_507AC0000000025。 自然公園法の版は 332AC0000000161_20250601_504AC0000000068。",

@@ -12,7 +12,7 @@ export const yuukyuuTochi2: Question = {
   },
   lawVersion: {
     revisionId: "349AC1000000092_20250601_504AC0000000068",
-    verifiedAgainst: "2026-04-01",
+    verifiedAgainst: "2025-06-01",
     examBasisDate: "2026-04-01",
     driftChecked: "unchecked",
   },

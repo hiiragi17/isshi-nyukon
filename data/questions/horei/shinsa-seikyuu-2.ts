@@ -12,7 +12,7 @@ export const shinsaSeikyuu2: Question = {
   },
   lawVersion: {
     revisionId: "343AC0000000100_20250604_507AC0000000051",
-    verifiedAgainst: "2026-04-01",
+    verifiedAgainst: "2025-06-04",
     examBasisDate: "2026-04-01",
     driftChecked: "unchecked",
     note: "revisionId は都市計画法の版。建築基準法の版は 325AC0000000201_20260401_507AC0000000068。",
