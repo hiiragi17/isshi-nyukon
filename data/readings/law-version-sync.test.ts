@@ -357,6 +357,11 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "読み物は公正競争規約に依拠し(e-Gov の版と基準日の記録がない)、q402 は宅建業法の条文に依拠する。q402 は照合に用いた版の施行日が基準日と一致するので not_required。読み物は当時の記録のまま。",
   },
+  "q34/q409": {
+    diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "q409 は照合に用いた版の施行日が基準日と一致するので not_required。読み物は当時の記録のまま。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {
