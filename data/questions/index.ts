@@ -129,6 +129,11 @@ import { hyokenDairi2 } from "./kenri/hyoken-dairi-2";
 import { teitouken2 } from "./kenri/teitouken-2";
 import { jikoKeiyaku } from "./kenri/jiko-keiyaku";
 import { teitouken3 } from "./kenri/teitouken-3";
+import { songaiBaishou2 } from "./kenri/songai-baishou-2";
+import { haiguushaTankiKyojuu2 } from "./kenri/haiguusha-tanki-kyojuu-2";
+import { souzokuninFusonzai2 } from "./kenri/souzokunin-fusonzai-2";
+import { bunkatsuFukabun2 } from "./kenri/bunkatsu-fukabun-2";
+import { sentakuSaiken2 } from "./kenri/sentaku-saiken-2";
 import { chijouken2 } from "./kenri/chijouken-2";
 import { torikeshiTsuinin2 } from "./kenri/torikeshi-tsuinin-2";
 import { kaijoKouka2 } from "./kenri/kaijo-kouka-2";
@@ -771,6 +776,11 @@ const RAW_QUESTIONS: Question[] = [
   kaijoKouka2,
   fuufuZaisan2,
   senyuuKajitsu2,
+  songaiBaishou2,
+  haiguushaTankiKyojuu2,
+  souzokuninFusonzai2,
+  bunkatsuFukabun2,
+  sentakuSaiken2,
 ];
 
 /**
