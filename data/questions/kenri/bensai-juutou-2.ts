@@ -69,8 +69,8 @@ export const bensaiJuutou2: Question = {
     },
     {
       segments: [
-        "AもBも指定をしないときは、弁済期にない債務があっても、",
-        "利率の低い債務から先に充当する。",
+        "AもBも指定をしないときで、弁済期にある債務と弁済期にない債務があるときは、",
+        "弁済期にない債務から先に充当する。",
       ],
       correct: false,
       wrongIndex: 1,
