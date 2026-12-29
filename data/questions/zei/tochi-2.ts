@@ -5,10 +5,11 @@ export const tochi2: Question = {
   id: "q405",
   topicId: "q55",
   addedAt: "2026-12-29",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "2026-12-29 に AI が土地の一般知識と q55 の記述を見比べて作問した(照合すべき条文のない分野。人は確認していない)。zei-verification.md q405 参照",
+    level: "secondary",
+    answerLevel: "secondary",
+    note: "2026-12-29 に AI が土地の一般知識と q55 の記述を見比べて作問した(照合すべき条文のない分野で、一次ソースはない)。4肢・理由・解説・レッスンを見比べ、hiiragi17 の指示「tureにして」(true にする指示)で verified を true にした。確認したのは AI のみで、人は確認していない。zei-verification.md q405 参照",
   },
   lawVersion: {
     driftChecked: "unchecked",
