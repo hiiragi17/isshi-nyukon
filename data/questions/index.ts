@@ -363,6 +363,11 @@ import { kouhakuHou2 } from "./horei/kouhaku-hou-2";
 import { yuukyuuTochi2 } from "./horei/yuukyuu-tochi-2";
 import { toshiSakigai2 } from "./horei/toshi-sakigai-2";
 import { shinsaSeikyuu2 } from "./horei/shinsa-seikyuu-2";
+import { koukokuKaishi2 } from "./gyoho/koukoku-kaishi-2";
+import { koukokuKisei4 } from "./gyoho/koukoku-kisei-4";
+import { chintaiKoukoku3 } from "./gyoho/chintai-koukoku-3";
+import { yousekiRitsu2 } from "./horei/youseki-ritsu-2";
+import { houteiSouzokubun2 } from "./kenri/houtei-souzokubun-2";
 import { yousekiRitsu } from "./horei/youseki-ritsu";
 import { kenchikuKyoutei2 } from "./horei/kenchiku-kyoutei-2";
 import { kanteiHyouka3 } from "./zei/kantei-hyouka-3";
@@ -801,6 +806,11 @@ const RAW_QUESTIONS: Question[] = [
   yuukyuuTochi2,
   toshiSakigai2,
   shinsaSeikyuu2,
+  koukokuKaishi2,
+  koukokuKisei4,
+  chintaiKoukoku3,
+  yousekiRitsu2,
+  houteiSouzokubun2,
 ];
 
 /**
