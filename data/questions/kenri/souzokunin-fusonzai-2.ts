@@ -69,7 +69,7 @@ export const souzokuninFusonzai2: Question = {
         { text: "残った財産は、分与せず債権者に配るから", correct: false },
       ],
       explanation:
-        "誤り。特別の縁故がある人として分与を受けられます(民法958条の2第1項)。",
+        "誤り。家庭裁判所が相当と認めれば、特別の縁故がある人として分与を受けられます(民法958条の2第1項)。",
     },
     {
       segments: [
