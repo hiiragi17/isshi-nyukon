@@ -1,0 +1,84 @@
+import type { Question } from "@/types";
+
+/** q403 容積率(建築基準法52条)。Issue #848 */
+export const yousekiRitsu2: Question = {
+  id: "q403",
+  topicId: "q10",
+  addedAt: "2026-12-29",
+  verified: false,
+  source: {
+    level: "unverified",
+    note: "2026-12-29 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と見比べて作問した(AIの下書き照合。人は確認していない)。horei-verification.md q403 参照",
+  },
+  lawVersion: {
+    revisionId: "325AC0000000201_20260401_507AC0000000068",
+    verifiedAgainst: "2026-04-01",
+    examBasisDate: "2026-04-01",
+    driftChecked: "unchecked",
+  },
+  category: "法令上の制限",
+  topic: "容積率",
+  law: "建築基準法52条",
+  scenario:
+    "建築物の容積率に関する次の記述を、建築基準法に基づいて判定せよ。特定行政庁の許可や指定による特例は、記述にあるものを除き考えないものとする。",
+  lesson: [
+    "前面道路。幅員が12m未満のときは、幅員に法定の数値を乗じた値以下という制限も受ける。道路が2以上あるときは幅員が最大のもの(52条2項)。",
+    "延べ面積。政令で定める昇降機の昇降路や、共同住宅の共用の廊下・階段の床面積は算入しない(52条6項)。住宅の地階で天井が地盤面から1m以下のものは、住宅部分の合計の3分の1まで算入しない(同条3項)。",
+  ],
+  choices: [
+    {
+      segments: [
+        "前面道路の幅員が12メートル未満である建築物の容積率は、都市計画で定められた限度のほか、前面道路の幅員に法定の数値を乗じた値以下でなければならない。",
+      ],
+      correct: true,
+      reasons: [
+        { text: "12m未満の道路では、幅員による制限も受けるから", correct: true },
+        { text: "幅員による制限は、4m未満の道路だけだから", correct: false },
+        { text: "都市計画の限度があれば、幅員の制限はないから", correct: false },
+      ],
+      explanation:
+        "その通り(52条2項)。",
+    },
+    {
+      segments: [
+        "建築物の地階で天井が地盤面からの高さ1メートル以下にある住宅の用途の部分の床面積は、住宅の用途の部分の床面積の合計の3分の1を限度として、容積率の算定の延べ面積に算入しない。",
+      ],
+      correct: true,
+      reasons: [
+        { text: "住宅の地階は、3分の1まで算入しないから", correct: true },
+        { text: "住宅の地階は、すべて算入するから", correct: false },
+        { text: "住宅の地階は、面積にかかわらず算入しないから", correct: false },
+      ],
+      explanation:
+        "その通り。老人ホームなどもない住宅の場合です(52条3項)。",
+    },
+    {
+      segments: [
+        "政令で定める昇降機の昇降路の部分の床面積は、容積率の算定の基礎となる延べ面積に算入しない。",
+      ],
+      correct: true,
+      reasons: [
+        { text: "昇降路の部分は、算入しないと定められているから", correct: true },
+        { text: "昇降路は、3分の1だけ算入しないから", correct: false },
+        { text: "建築物の床面積は、すべて算入するから", correct: false },
+      ],
+      explanation:
+        "その通り(52条6項1号)。",
+    },
+    {
+      segments: [
+        "前面道路が2つある建築物の敷地では、",
+        "前面道路の幅員による容積率の制限は、幅員の小さいほうを基準にする。",
+      ],
+      correct: false,
+      wrongIndex: 1,
+      reasons: [
+        { text: "前面道路が2以上なら、幅員の最大のものが基準だから", correct: true },
+        { text: "安全のため、小さいほうを基準にするから", correct: false },
+        { text: "2つの幅員の平均を基準にするから", correct: false },
+      ],
+      explanation:
+        "誤り。大きいほうが基準です(52条2項)。",
+    },
+  ],
+};
