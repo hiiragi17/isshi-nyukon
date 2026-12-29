@@ -347,30 +347,15 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "読み物は版の記載のない提示原文を引用しているので unchecked のまま。q355 は 2026-04-01 時点で取得した版の条文で照合して checked。",
   },
-  "q10/q403": {
-    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q403 は 2026-12-29 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
-  },
   "q6/q401": {
-    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"327AC1000000176_20260401_507AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2026-04-01"},"driftChecked":{"reading":"checked","question":"unchecked"}},
+    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"327AC1000000176_20260401_507AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2026-04-01"},"driftChecked":{"reading":"checked","question":"not_required"}},
     reason:
-      "読み物は公正競争規約に依拠し(e-Gov の版と基準日の記録がない)、q401 は宅建業法の条文に依拠する。q401 は 2026-12-29 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
-  },
-  "q73/q400": {
-    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q400 は 2026-12-29 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
+      "読み物は公正競争規約に依拠し(e-Gov の版と基準日の記録がない)、q401 は宅建業法の条文に依拠する。q401 は照合に用いた版の施行日が基準日と一致するので not_required。読み物は当時の記録のまま。",
   },
   "q11/q402": {
-    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"327AC1000000176_20260401_507AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2026-04-01"},"driftChecked":{"reading":"checked","question":"unchecked"}},
+    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"327AC1000000176_20260401_507AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2026-04-01"},"driftChecked":{"reading":"checked","question":"not_required"}},
     reason:
-      "読み物は公正競争規約に依拠し(e-Gov の版と基準日の記録がない)、q402 は宅建業法の条文に依拠する。q402 は 2026-12-29 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
-  },
-  "q23/q404": {
-    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q404 は 2026-12-29 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
+      "読み物は公正競争規約に依拠し(e-Gov の版と基準日の記録がない)、q402 は宅建業法の条文に依拠する。q402 は照合に用いた版の施行日が基準日と一致するので not_required。読み物は当時の記録のまま。",
   },
 };
 
