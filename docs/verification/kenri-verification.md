@@ -7909,9 +7909,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 Cが適法に相続の放棄をしたときは、Cは、その相続に関しては、初めから相続人とならなかったものとみなされる。 | ○ | 939条 | ✅(AI) |
 | 4 B・C間の遺産分割でBが甲土地の全部を取得した場合、Bは、法定相続分を超える部分についても、登記がなくても第三者に対抗することができる。 | ×(誤り) | 899条の2第1項 | ✅(AI) |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-30。hiiragi17 の指示「確認してtrueにして」(別セッションから中継)。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## 出典
 

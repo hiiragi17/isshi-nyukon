@@ -362,31 +362,6 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q409 は照合に用いた版の施行日が基準日と一致するので not_required。読み物は当時の記録のまま。",
   },
-  "q36/q410": {
-    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q410 は 2026-12-30 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
-  },
-  "q38/q412": {
-    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q412 は 2026-12-30 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
-  },
-  "q72/q413": {
-    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q413 は 2026-12-30 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
-  },
-  "q37/q411": {
-    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q411 は 2026-12-30 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
-  },
-  "q22/q414": {
-    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q414 は 2026-12-30 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
-  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {
