@@ -382,6 +382,11 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q424 の revisionId は宅建業法、読み物は施行規則の版。",
   },
+  "q73/q435": {
+    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q435 は追加時点で未照合。読み物は当時の記録のまま。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {
