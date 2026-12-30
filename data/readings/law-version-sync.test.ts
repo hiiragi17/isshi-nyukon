@@ -81,6 +81,31 @@ function normalize(diff: LawVersionDiff): LawVersionDiff {
  * (または食い違いが解消したなら消す)。理由のない登録はしない。
  */
 const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason: string }> = {
+  "q59/q452": {
+    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q452 は照合の承認を待つ下書き。読み物は当時の記録のまま。",
+  },
+  "q60/q453": {
+    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q453 は照合の承認を待つ下書き。読み物は当時の記録のまま。",
+  },
+  "q44/q450": {
+    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q450 は照合の承認を待つ下書き。読み物は当時の記録のまま。",
+  },
+  "q45/q451": {
+    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q451 は照合の承認を待つ下書き。読み物は当時の記録のまま。",
+  },
+  "q64/q454": {
+    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q454 は照合の承認を待つ下書き。読み物は当時の記録のまま。",
+  },
   "q20/q440": {
     diff: {"driftChecked":{"reading":"unchecked","question":"checked"}},
     reason:
