@@ -2538,9 +2538,9 @@ Refs #291, #280
 | 3 機構は、住宅融資保険法による保険を行う。 | ○ | 13条1項3号 | ✅(AI) |
 | 4 機構は、証券化支援事業の買取型において、住宅を購入する者に対して、直接、住宅ローンを貸し付ける。 | ×(誤り) | 13条1項1号 | ✅(AI) |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-30。hiiragi17 の指示「次の５問は確認してtrueにしてまたレビューを通してからマージ」(別セッションから中継)。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## 出典(一次ソース)
 

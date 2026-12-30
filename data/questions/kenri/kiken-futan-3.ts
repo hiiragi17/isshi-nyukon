@@ -5,16 +5,18 @@ export const kikenFutan3: Question = {
   id: "q415",
   topicId: "q61",
   addedAt: "2026-12-30",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "2026-12-30 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と見比べて作問した(AIの下書き照合。人は確認していない)。kenri-verification.md q415 参照",
+    level: "primary",
+    answerLevel: "primary",
+    note: "2026-12-30 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と4肢・理由・解説・レッスンを見比べた。hiiragi17 の指示「次の５問は確認してtrueにしてまたレビューを通してからマージ」(別セッションから中継)で verified を true にした。確認したのは AI のみで、人は原文を確認していない。kenri-verification.md q415 参照",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    driftChecked: "not_required",
+    note: "照合に用いた版の施行日(令和8年4月1日)が試験の法令基準日(2026-04-01)と一致する。",
   },
   category: "権利関係(民法)",
   topic: "同時履行の抗弁と危険の移転",
@@ -23,7 +25,7 @@ export const kikenFutan3: Question = {
     "AがBに建物を売却する契約に関する次の記述を判定せよ。なお、特約はないものとする。",
   lesson: [
     "同時履行。相手方が債務の履行を提供するまでは、自分の債務の履行を拒める。相手方の債務が弁済期にないときは拒めない(533条)。",
-    "危険。双方に帰責事由がない履行不能なら、債権者は反対給付を拒める。債権者に帰責事由があれば拒めない(536条)。引渡し後の滅失等では、買主は代金の支払を拒めない(567条)。",
+    "危険。双方に帰責事由がない履行不能なら、債権者は反対給付を拒める。債権者に帰責事由があれば拒めない(536条)。引渡し後や、買主が受領を拒んだ後に、双方の帰責事由なく滅失等したときは、買主は代金の支払を拒めない(567条)。",
   ],
   choices: [
     {

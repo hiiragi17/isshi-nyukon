@@ -5,16 +5,18 @@ export const menkyoYohi3: Question = {
   id: "q418",
   topicId: "q65",
   addedAt: "2026-12-30",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "2026-12-30 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と見比べて作問した(AIの下書き照合。人は確認していない)。gyoho-verification.md q418 参照",
+    level: "primary",
+    answerLevel: "primary",
+    note: "2026-12-30 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と4肢・理由・解説・レッスンを見比べた。hiiragi17 の指示「次の５問は確認してtrueにしてまたレビューを通してからマージ」(別セッションから中継)で verified を true にした。確認したのは AI のみで、人は原文を確認していない。gyoho-verification.md q418 参照",
   },
   lawVersion: {
     revisionId: "327AC1000000176_20260401_507AC0000000068",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    driftChecked: "not_required",
+    note: "照合に用いた版の施行日(令和8年4月1日)が試験の法令基準日(2026-04-01)と一致する。",
   },
   category: "宅建業法",
   topic: "宅建業の意味・免許の要否",
@@ -23,7 +25,7 @@ export const menkyoYohi3: Question = {
     "宅地建物取引業の免許に関する次の記述を判定せよ。",
   lesson: [
     "宅建業。宅地建物の売買・交換、又は売買・交換・貸借の代理・媒介を業として行うこと(2条2号)。自ら貸借するのは含まれない。",
-    "適用の除外。国と地方公共団体には適用しない(78条1項)。信託会社は免許は不要だが、国土交通大臣への届出が必要(77条)。",
+    "適用の除外。国と地方公共団体には適用しない(78条1項)。信託会社(政令で定めるものを除く)は免許は不要だが、国土交通大臣への届出が必要(77条)。",
   ],
   choices: [
     {

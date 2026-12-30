@@ -363,24 +363,19 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
       "q409 は照合に用いた版の施行日が基準日と一致するので not_required。読み物は当時の記録のまま。",
   },
   "q7/q417": {
-    diff: {"revisionId":{"reading":"325AC0000000201_20260401_507AC0000000068","question":"343AC0000000100_20250604_507AC0000000051"},"verifiedAgainst":{"reading":"2026-04-01","question":"2025-06-04"},"driftChecked":{"reading":"checked","question":"unchecked"}},
+    diff: {"revisionId":{"reading":"325AC0000000201_20260401_507AC0000000068","question":"343AC0000000100_20250604_507AC0000000051"},"verifiedAgainst":{"reading":"2026-04-01","question":"2025-06-04"}},
     reason:
-      "q417は 2026-12-30 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。問題の revisionId は都市計画法、読み物は建築基準法の版。読み物は当時の記録のまま。",
-  },
-  "q54/q416": {
-    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q416は 2026-12-30 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
+      "問題の revisionId と verifiedAgainst は都市計画法の版、読み物は建築基準法の版。",
   },
   "q78/q419": {
-    diff: {"revisionId":{"reading":"332M50004000012_20260401_507M60000802002","question":"327AC1000000176_20260401_507AC0000000068"},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    diff: {"revisionId":{"reading":"332M50004000012_20260401_507M60000802002","question":"327AC1000000176_20260401_507AC0000000068"}},
     reason:
-      "q419は 2026-12-30 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。問題の revisionId は宅建業法、読み物は施行規則の版。読み物は当時の記録のまま。",
+      "問題の revisionId は宅建業法、読み物は施行規則の版。",
   },
-  "q61/q415": {
-    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
+  "q65/q418": {
+    diff: {"driftChecked":{"reading":"unchecked","question":"not_required"}},
     reason:
-      "q415は 2026-12-30 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
+      "q418 は版の施行日が基準日と一致するので not_required。読み物は当時の記録のまま。",
   },
 };
 
