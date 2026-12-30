@@ -5,16 +5,18 @@ export const toshiSakigai3: Question = {
   id: "q443",
   topicId: "q288",
   addedAt: "2026-12-30",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "2026-12-30 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と見比べて作問した(AIの下書き照合。人は確認していない)。horei-verification.md q443 参照",
+    level: "primary",
+    answerLevel: "primary",
+    note: "2026-12-30 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と4肢・理由・解説・レッスンを見比べた。hiiragi17 の指示「次の5問 q440〜q444 を進めてください。これまでと同じく原文を確認して verified: true にし、レビューが通ったらマージまでお願いします。」(別セッションから Allow で送付)で verified を true にした。確認したのは AI のみで、人は原文を確認していない。horei-verification.md q443 参照",
   },
   lawVersion: {
     revisionId: "343AC0000000100_20250604_507AC0000000051",
     verifiedAgainst: "2025-06-04",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    driftChecked: "checked",
+    note: "e-Gov 法令API v2 に asof=2026-04-01(法令基準日)を指定して取得した版で照合した。版の施行日(2025-06-04)が基準日と一致しないため checked とする。",
   },
   category: "法令上の制限",
   topic: "都市計画事業の制限と先買い",
@@ -22,7 +24,7 @@ export const toshiSakigai3: Question = {
   scenario:
     "都市計画の区域内などの土地について、次の記述を判定せよ。",
   lesson: [
-    "予定区域。建築などには知事等の許可が要る。国は、知事等との協議の成立で許可があったとみなす(52条の2)。土地の所有者は、原則として施行予定者に時価での買取りを請求できる(52条の4)。",
+    "予定区域。建築などには原則として知事等の許可が要る。国は、知事等との協議の成立で許可があったとみなす(52条の2)。土地の所有者は、原則として施行予定者に時価での買取りを請求できる(52条の4)。",
     "先買いと買取請求。事業予定地では、公告の日の翌日から10日を過ぎた後、土地を有償で譲るには知事等への届出が要る(57条2項)。収用の手続が保留された事業地の土地の所有者は、原則として時価での買取りを請求できる(68条)。",
   ],
   choices: [
@@ -71,7 +73,7 @@ export const toshiSakigai3: Question = {
     },
     {
       segments: [
-        "市街地開発事業等予定区域内で国が建築物の建築を行おうとする場合は、",
+        "市街地開発事業等予定区域内で国が、許可を要する建築物の建築を行おうとする場合は、",
         "都道府県知事等と協議をすることなく、建築することができる。",
       ],
       correct: false,

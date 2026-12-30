@@ -5,16 +5,18 @@ export const shakuchiShakka3: Question = {
   id: "q440",
   topicId: "q20",
   addedAt: "2026-12-30",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "2026-12-30 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と見比べて作問した(AIの下書き照合。人は確認していない)。kenri-verification.md q440 参照",
+    level: "primary",
+    answerLevel: "primary",
+    note: "2026-12-30 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と4肢・理由・解説・レッスンを見比べた。hiiragi17 の指示「次の5問 q440〜q444 を進めてください。これまでと同じく原文を確認して verified: true にし、レビューが通ったらマージまでお願いします。」(別セッションから Allow で送付)で verified を true にした。確認したのは AI のみで、人は原文を確認していない。kenri-verification.md q440 参照",
   },
   lawVersion: {
     revisionId: "403AC0000000090_20230614_505AC0000000053",
     verifiedAgainst: "2023-06-14",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    driftChecked: "checked",
+    note: "e-Gov 法令API v2 に asof=2026-04-01(法令基準日)を指定して取得した版で照合した。版の施行日(2023-06-14)が基準日と一致しないため checked とする。",
   },
   category: "権利関係(民法)",
   topic: "建物賃貸借の更新・解約と対抗力",
@@ -23,7 +25,7 @@ export const shakuchiShakka3: Question = {
     "建物の賃貸借(定期建物賃貸借や一時使用目的のものではない。)について、次の記述を判定せよ。",
   lesson: [
     "更新と転借人。期間満了後も賃借人が使い続け、賃貸人が遅滞なく異議を述べないときは、更新拒絶の通知をしていても更新とみなす(26条2項)。賃貸借が期間満了や解約申入れで終わるときは、転借人に通知しないと対抗できない(34条1項)。",
-    "同居者と借地上の建物。居住用の建物の賃借人が相続人なしに死亡すると、事実上の夫婦や養親子だった同居者が承継する。1月以内に反対の意思を示したときは除く(36条1項)。借地権の満了には明渡し期限の許与がある(35条1項)。",
+    "同居者と借地上の建物。居住用の建物の賃借人が相続人なしに死亡すると、事実上の夫婦や養親子だった同居者が承継する。1月以内に反対の意思を示したときは除く(36条1項)。借地権の満了を1年前まで知らなかった建物の賃借人には、裁判所が明渡し期限を許与できる(35条1項)。",
   ],
   choices: [
     {
