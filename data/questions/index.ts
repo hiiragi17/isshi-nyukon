@@ -368,6 +368,11 @@ import { koukokuKisei4 } from "./gyoho/koukoku-kisei-4";
 import { chintaiKoukoku3 } from "./gyoho/chintai-koukoku-3";
 import { yousekiRitsu2 } from "./horei/youseki-ritsu-2";
 import { houteiSouzokubun2 } from "./kenri/houtei-souzokubun-2";
+import { hachishuSonota3 } from "./gyoho/hachishu-sonota-3";
+import { kyoutakushoSetsumei3 } from "./gyoho/kyoutakusho-setsumei-3";
+import { juugyoushaHyoushiki3 } from "./gyoho/juugyousha-hyoushiki-3";
+import { menkyoTodokede3 } from "./gyoho/menkyo-todokede-3";
+import { souzokuTouki3 } from "./kenri/souzoku-touki-3";
 import { tochi2 } from "./zei/tochi-2";
 import { zoyozei2 } from "./zei/zoyozei-2";
 import { jutakuLoanKoujo2 } from "./zei/jutaku-loan-koujo-2";
@@ -821,6 +826,11 @@ const RAW_QUESTIONS: Question[] = [
   jutakuLoanKoujo2,
   menkyo3,
   kantokuShobun3,
+  hachishuSonota3,
+  kyoutakushoSetsumei3,
+  juugyoushaHyoushiki3,
+  menkyoTodokede3,
+  souzokuTouki3,
 ];
 
 /**
