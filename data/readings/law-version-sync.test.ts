@@ -362,6 +362,21 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q409 は照合に用いた版の施行日が基準日と一致するので not_required。読み物は当時の記録のまま。",
   },
+  "q7/q417": {
+    diff: {"revisionId":{"reading":"325AC0000000201_20260401_507AC0000000068","question":"343AC0000000100_20250604_507AC0000000051"},"verifiedAgainst":{"reading":"2026-04-01","question":"2025-06-04"}},
+    reason:
+      "問題の revisionId と verifiedAgainst は都市計画法の版、読み物は建築基準法の版。",
+  },
+  "q78/q419": {
+    diff: {"revisionId":{"reading":"332M50004000012_20260401_507M60000802002","question":"327AC1000000176_20260401_507AC0000000068"}},
+    reason:
+      "問題の revisionId は宅建業法、読み物は施行規則の版。",
+  },
+  "q65/q418": {
+    diff: {"driftChecked":{"reading":"unchecked","question":"not_required"}},
+    reason:
+      "q418 は版の施行日が基準日と一致するので not_required。読み物は当時の記録のまま。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {
