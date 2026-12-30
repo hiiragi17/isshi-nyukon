@@ -377,6 +377,11 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q418 は版の施行日が基準日と一致するので not_required。読み物は当時の記録のまま。",
   },
+  "q90/q424": {
+    diff: {"revisionId":{"reading":"332M50004000012_20260401_507M60000802002","question":"327AC1000000176_20260401_507AC0000000068"}},
+    reason:
+      "q424 の revisionId は宅建業法、読み物は施行規則の版。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {
