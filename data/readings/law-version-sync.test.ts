@@ -81,6 +81,26 @@ function normalize(diff: LawVersionDiff): LawVersionDiff {
  * (または食い違いが解消したなら消す)。理由のない登録はしない。
  */
 const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason: string }> = {
+  "q66/q455": {
+    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q455 は照合の承認を待つ下書き。読み物は当時の記録のまま。",
+  },
+  "q67/q456": {
+    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q456 は照合の承認を待つ下書き。読み物は当時の記録のまま。",
+  },
+  "q79/q458": {
+    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q458 は照合の承認を待つ下書き。読み物は当時の記録のまま。",
+  },
+  "q70/q457": {
+    diff: {"revisionId":{"reading":undefined,"question":"403AC0000000090_20230614_505AC0000000053"},"verifiedAgainst":{"reading":undefined,"question":"2023-06-14"}},
+    reason:
+      "読み物は原文の版の記録がなく unchecked。q457 は asof=2026-04-01 で取得した版を記録している。",
+  },
   "q20/q440": {
     diff: {"driftChecked":{"reading":"unchecked","question":"checked"}},
     reason:
