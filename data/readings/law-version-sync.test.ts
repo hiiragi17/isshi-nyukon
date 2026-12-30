@@ -86,6 +86,31 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q440 は 2026-12-30 に asof=2026-04-01 の版と見比べて checked にした。読み物は当時の記録のまま。",
   },
+  "q10/q447": {
+    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q447 は人の承認を待つ下書き。読み物は当時の記録のまま。",
+  },
+  "q23/q449": {
+    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q449 は人の承認を待つ下書き。読み物は当時の記録のまま。",
+  },
+  "q1/q448": {
+    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q448 は人の承認を待つ下書き。読み物は当時の記録のまま。",
+  },
+  "q41/q445": {
+    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q445 は人の承認を待つ下書き。読み物は当時の記録のまま。",
+  },
+  "q39/q446": {
+    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    reason:
+      "q446 は人の承認を待つ下書き。読み物は当時の記録のまま。",
+  },
   "q11/q311": {
     diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"327AC1000000176_20260401_507AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2026-04-01"},"driftChecked":{"reading":"checked","question":"not_required"}},
     reason:
