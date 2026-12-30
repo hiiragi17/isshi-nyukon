@@ -4,7 +4,7 @@ import type { Question } from "@/types";
 export const fuzaisha3: Question = {
   id: "q465",
   topicId: "q177",
-  addedAt: "2026-12-30",
+  addedAt: "2026-12-31",
   verified: true,
   source: {
     level: "primary",
