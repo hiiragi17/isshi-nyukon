@@ -5,16 +5,18 @@ export const hyokenDairi3: Question = {
   id: "q422",
   topicId: "q63",
   addedAt: "2026-12-30",
-  verified: false,
+  verified: true,
   source: {
-    level: "unverified",
-    note: "2026-12-30 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と見比べて作問した(AIの下書き照合。人は確認していない)。kenri-verification.md q422 参照",
+    level: "primary",
+    answerLevel: "primary",
+    note: "2026-12-30 に AI が e-Gov 法令API v2(asof=2026-04-01)から取得した原文と4肢・理由・解説・レッスンを見比べた。hiiragi17 の指示「trueにしてマージ」で verified を true にした。確認したのは AI のみで、人は原文を確認していない。kenri-verification.md q422 参照",
   },
   lawVersion: {
     revisionId: "129AC0000000089_20260401_506AC0000000033",
     verifiedAgainst: "2026-04-01",
     examBasisDate: "2026-04-01",
-    driftChecked: "unchecked",
+    driftChecked: "not_required",
+    note: "照合に用いた版の施行日(令和8年4月1日)が試験の法令基準日(2026-04-01)と一致する。",
   },
   category: "権利関係(民法)",
   topic: "表見代理・復代理",
@@ -23,7 +25,7 @@ export const hyokenDairi3: Question = {
     "代理に関する次の記述を判定せよ。",
   lesson: [
     "復代理。委任による代理人は、本人の許諾かやむを得ない事由がなければ選任できない。法定代理人は、自己の責任で選任できる。復代理人は、本人を代表する(104条〜106条)。",
-    "代理権の消滅後。消滅の事実を知らない第三者に対しては、本人が責任を負う。ただし、第三者に過失があるときは負わない(112条1項)。",
+    "代理権の消滅後。消滅の事実を知らない第三者との間で、元の代理権の範囲内の行為がされたときは、本人が責任を負う。ただし、第三者に過失があるときは負わない(112条1項)。",
   ],
   choices: [
     {

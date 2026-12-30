@@ -377,30 +377,10 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q418 は版の施行日が基準日と一致するので not_required。読み物は当時の記録のまま。",
   },
-  "q9/q420": {
-    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q420は 2026-12-30 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
-  },
-  "q27/q421": {
-    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q421は 2026-12-30 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
-  },
   "q90/q424": {
-    diff: {"revisionId":{"reading":"332M50004000012_20260401_507M60000802002","question":"327AC1000000176_20260401_507AC0000000068"},"driftChecked":{"reading":"not_required","question":"unchecked"}},
+    diff: {"revisionId":{"reading":"332M50004000012_20260401_507M60000802002","question":"327AC1000000176_20260401_507AC0000000068"}},
     reason:
-      "q424は 2026-12-30 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
-  },
-  "q76/q423": {
-    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q423は 2026-12-30 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
-  },
-  "q63/q422": {
-    diff: {"driftChecked":{"reading":"not_required","question":"unchecked"}},
-    reason:
-      "q422は 2026-12-30 に AI が原文と見比べて作問し、まだ承認を受けていないので unchecked。読み物は当時の記録のまま。",
+      "q424 の revisionId は宅建業法、読み物は施行規則の版。",
   },
 };
 

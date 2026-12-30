@@ -7957,9 +7957,9 @@ Issue #493 の残り(設備設置権・設備使用権)。承認者(hiiragi17)�
 | 3 復代理人は、その権限内の行為について、本人を代表する。 | ○ | 106条1項 | ✅(AI) |
 | 4 代理権が消滅した後に、元の代理人がその代理権の範囲内の行為をした場合、本人は、相手方が過失により消滅を知らなかったときでも、責任を負う。 | ×(誤り) | 112条1項ただし書 | ✅(AI) |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-30。hiiragi17 の指示「trueにしてマージ」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## 出典
 

@@ -2561,9 +2561,9 @@ Refs #291, #280
 | 3 法人の合併によって不動産を取得した場合、不動産取得税は課されない。 | ○ | 73条の7第2号 | ✅(AI) |
 | 4 家屋を改築して、その家屋の価格が増加した場合でも、不動産取得税は課されない。 | ×(誤り) | 73条の2第3項 | ✅(AI) |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-30。hiiragi17 の指示「trueにしてマージ」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## 出典(一次ソース)
 

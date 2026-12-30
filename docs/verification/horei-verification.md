@@ -5362,9 +5362,9 @@ hiiragi17 が貼り付けた下書き(時点の表と「誰が」の表)を、�
 | 3 建築物の敷地が、建蔽率の限度が異なる2つの地域にわたる場合、建蔽率の限度は、各地域の限度に敷地の面積の割合を乗じたものの合計となる。 | ○ | 53条2項 | ✅(AI) | — |
 | 4 巡査派出所には、建蔽率の制限が適用される。 | ×(誤り) | 53条6項2号 | ✅(AI) | — |
 
-- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: false` / `source.level: unverified` / `driftChecked: unchecked`。
+- AI が原文と見比べて作問した。人は原文を確認していない。記録は `verified: true` / `source.level: primary` / `driftChecked: not_required`。
 
-承認: ☐ verified / ☐ 要修正
+承認: ☑ verified(2026-12-30。hiiragi17 の指示「trueにしてマージ」。確認したのは AI のみで、人は原文を確認していない) / ☐ 要修正
 
 ## 出典
 
