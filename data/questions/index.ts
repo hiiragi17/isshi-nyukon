@@ -373,6 +373,11 @@ import { seigenKoui3 } from "./kenri/seigen-koui-3";
 import { yousekiRitsu3 } from "./horei/youseki-ritsu-3";
 import { nijuuJouto4 } from "./kenri/nijuu-jouto-4";
 import { houteiSouzokubun3 } from "./kenri/houtei-souzokubun-3";
+import { shouhiTaishaku3 } from "./kenri/shouhi-taishaku-3";
+import { saikenshaDaii3 } from "./kenri/saikensha-daii-3";
+import { sagaiKoui3 } from "./kenri/sagai-koui-3";
+import { kaimodoshi3 } from "./kenri/kaimodoshi-3";
+import { gyoumuGensoku3 } from "./gyoho/gyoumu-gensoku-3";
 import { fuzaisha3 } from "./kenri/fuzaisha-3";
 import { keiyakuSeiritsu3 } from "./kenri/keiyaku-seiritsu-3";
 import { houritsuKoui3 } from "./kenri/houritsu-koui-3";
@@ -941,6 +946,11 @@ const RAW_QUESTIONS: Question[] = [
   houritsuKoui3,
   saimuHikiuke3,
   souzokuShounin3,
+  shouhiTaishaku3,
+  saikenshaDaii3,
+  sagaiKoui3,
+  kaimodoshi3,
+  gyoumuGensoku3,
 ];
 
 /**
