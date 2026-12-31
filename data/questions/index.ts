@@ -373,6 +373,26 @@ import { seigenKoui3 } from "./kenri/seigen-koui-3";
 import { yousekiRitsu3 } from "./horei/youseki-ritsu-3";
 import { nijuuJouto4 } from "./kenri/nijuu-jouto-4";
 import { houteiSouzokubun3 } from "./kenri/houtei-souzokubun-3";
+import { menkyoShou4 } from "./gyoho/menkyo-shou-4";
+import { coolingOffHyoushiki4 } from "./gyoho/cooling-off-hyoushiki-4";
+import { gyoushaMeibo6 } from "./gyoho/gyousha-meibo-6";
+import { menkyoTodokede5 } from "./gyoho/menkyo-todokede-5";
+import { kantokuShobun5 } from "./gyoho/kantoku-shobun-5";
+import { eigyouHoshoukin4 } from "./gyoho/eigyou-hoshoukin-4";
+import { gyoumuGensoku4 } from "./gyoho/gyoumu-gensoku-4";
+import { menkyoJouken4 } from "./gyoho/menkyo-jouken-4";
+import { shidouKensa4 } from "./gyoho/shidou-kensa-4";
+import { hachishuSeigen5 } from "./gyoho/hachishu-seigen-5";
+import { takkenshi5 } from "./gyoho/takkenshi-5";
+import { menkyo5 } from "./gyoho/menkyo-5";
+import { gyomuKinshi4 } from "./gyoho/gyomu-kinshi-4";
+import { chintaiKoukoku5 } from "./gyoho/chintai-koukoku-5";
+import { shoyuukenRyuuho4 } from "./gyoho/shoyuuken-ryuuho-4";
+import { menkyoYohi4 } from "./gyoho/menkyo-yohi-4";
+import { koukokuKisei5 } from "./gyoho/koukoku-kisei-5";
+import { coolingOff4 } from "./gyoho/cooling-off-4";
+import { kyoutakushoSetsumei4 } from "./gyoho/kyoutakusho-setsumei-4";
+import { hachishuSonota4 } from "./gyoho/hachishu-sonota-4";
 import { neteitouken5 } from "./kenri/neteitouken-5";
 import { souzokuShounin5 } from "./kenri/souzoku-shounin-5";
 import { saimuFurikou5 } from "./kenri/saimu-furikou-5";
@@ -1181,6 +1201,26 @@ const RAW_QUESTIONS: Question[] = [
   saimuFurikou5,
   souzokuShounin5,
   neteitouken5,
+  hachishuSonota4,
+  kyoutakushoSetsumei4,
+  coolingOff4,
+  koukokuKisei5,
+  menkyoYohi4,
+  shoyuukenRyuuho4,
+  chintaiKoukoku5,
+  gyomuKinshi4,
+  menkyo5,
+  takkenshi5,
+  hachishuSeigen5,
+  shidouKensa4,
+  menkyoJouken4,
+  gyoumuGensoku4,
+  eigyouHoshoukin4,
+  kantokuShobun5,
+  menkyoTodokede5,
+  gyoushaMeibo6,
+  coolingOffHyoushiki4,
+  menkyoShou4,
 ];
 
 /**
