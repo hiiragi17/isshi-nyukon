@@ -69,7 +69,7 @@ export const dairiKoui4: Question = {
         { text: "代理人の善意だけで判断されるから", correct: false },
       ],
       explanation:
-        "本人が知っていた事情は、代理人が知らなくても主張できません。根拠: 101条3項",
+        "本人が知っていた事情については、代理人が知らなかったことを主張できません。根拠: 101条3項",
     },
     {
       segments: [
