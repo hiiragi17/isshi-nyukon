@@ -3,7 +3,7 @@ import type { Question } from "@/types";
 /** q579 遺産分割(協議・分割の効力・処分された財産)(民法906条の2・907条・909条)。Issue #1196 */
 export const souzokuTouki5: Question = {
   id: "q579",
-  topicId: "q22",
+  topicId: "q214",
   addedAt: "2026-12-31",
   verified: true,
   source: {
