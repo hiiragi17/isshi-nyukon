@@ -34,7 +34,7 @@ export const kiyobunTokubetsuJueki3: Question = {
       ],
       correct: true,
       reasons: [
-        { text: "10年前に分割請求をしていれば、例外だから", correct: true },
+        { text: "10年を経過する前に分割請求をしていれば、例外だから", correct: true },
         { text: "10年を過ぎると、どんな場合も適用されないから", correct: false },
         { text: "寄与分は、期間の制限を受けないから", correct: false },
       ],

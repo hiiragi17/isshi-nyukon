@@ -58,7 +58,7 @@ export const souzokuKekkaku3: Question = {
     },
     {
       segments: [
-        "被相続人は、遺言で、推定相続人の廃除の取消しの意思を表示することは、",
+        "被相続人は、遺言で、推定相続人の廃除の取消しの意思を表示",
         "することができない。",
       ],
       correct: false,
