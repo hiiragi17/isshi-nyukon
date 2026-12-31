@@ -79,7 +79,7 @@ export const takkenshi6: Question = {
       correct: false,
       wrongIndex: 1,
       reasons: [
-        { text: "1年を超えると講習が必要だから", correct: true },
+        { text: "初めての交付で合格から1年超なら講習が必要だから", correct: true },
         { text: "講習は更新のときだけだから", correct: false },
         { text: "合格者は免除されるから", correct: false },
       ],
