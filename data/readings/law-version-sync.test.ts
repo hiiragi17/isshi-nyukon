@@ -377,6 +377,16 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q409 は照合に用いた版の施行日が基準日と一致するので not_required。読み物は当時の記録のまま。",
   },
+  "q20/q556": {
+    diff: {"driftChecked":{"reading":"unchecked","question":"checked"}},
+    reason:
+      "読み物は版の記載のない提示原文を引用しているので unchecked のまま。q556 は 2026-04-01 時点で取得した版の条文で照合して checked。",
+  },
+  "q70/q567": {
+    diff: {"revisionId":{"reading":undefined,"question":"403AC0000000090_20230614_505AC0000000053"},"verifiedAgainst":{"reading":undefined,"question":"2023-06-14"},"driftChecked":{"reading":"unchecked","question":"checked"}},
+    reason:
+      "読み物が引用した原文には版の記載がなく、版を記録していない。q567 は 2026-04-01 時点で取得した版(2023-06-14 施行)で照合した。",
+  },
   "q34/q508": {
     diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
     reason:

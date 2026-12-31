@@ -373,6 +373,26 @@ import { seigenKoui3 } from "./kenri/seigen-koui-3";
 import { yousekiRitsu3 } from "./horei/youseki-ritsu-3";
 import { nijuuJouto4 } from "./kenri/nijuu-jouto-4";
 import { houteiSouzokubun3 } from "./kenri/houtei-souzokubun-3";
+import { juugyoushaHyoushiki4 } from "./gyoho/juugyousha-hyoushiki-4";
+import { menkyo4 } from "./gyoho/menkyo-4";
+import { shakuchi4 } from "./kenri/shakuchi-4";
+import { bensai4 } from "./kenri/bensai-4";
+import { kikenFutan4 } from "./kenri/kiken-futan-4";
+import { bunkatsuFukabun4 } from "./kenri/bunkatsu-fukabun-4";
+import { souzokuninFusonzai4 } from "./kenri/souzokunin-fusonzai-4";
+import { senyuuKajitsu4 } from "./kenri/senyuu-kajitsu-4";
+import { fuufuZaisan4 } from "./kenri/fuufu-zaisan-4";
+import { torikeshiTsuinin4 } from "./kenri/torikeshi-tsuinin-4";
+import { mukenDairi4 } from "./kenri/muken-dairi-4";
+import { daisanshaKeiyaku3 } from "./kenri/daisansha-keiyaku-3";
+import { houritsuKoui4 } from "./kenri/houritsu-koui-4";
+import { shakuchiShakka4 } from "./kenri/shakuchi-shakka-4";
+import { sagiKyouhaku4 } from "./kenri/sagi-kyouhaku-4";
+import { ishiHyouji4 } from "./kenri/ishi-hyouji-4";
+import { setsubiSecchiken4 } from "./kenri/setsubi-secchiken-4";
+import { sentakuSaiken3 } from "./kenri/sentaku-saiken-3";
+import { kondou3 } from "./kenri/kondou-3";
+import { zouyo3 } from "./kenri/zouyo-3";
 import { baikaiKeiyaku5 } from "./gyoho/baikai-keiyaku-5";
 import { sanjunanaJou4 } from "./gyoho/sanjunana-jou-4";
 import { bensaiJuutou4 } from "./kenri/bensai-juutou-4";
@@ -1101,6 +1121,26 @@ const RAW_QUESTIONS: Question[] = [
   bensaiJuutou4,
   sanjunanaJou4,
   baikaiKeiyaku5,
+  zouyo3,
+  kondou3,
+  sentakuSaiken3,
+  setsubiSecchiken4,
+  ishiHyouji4,
+  sagiKyouhaku4,
+  shakuchiShakka4,
+  houritsuKoui4,
+  daisanshaKeiyaku3,
+  mukenDairi4,
+  torikeshiTsuinin4,
+  fuufuZaisan4,
+  senyuuKajitsu4,
+  souzokuninFusonzai4,
+  bunkatsuFukabun4,
+  kikenFutan4,
+  bensai4,
+  shakuchi4,
+  menkyo4,
+  juugyoushaHyoushiki4,
 ];
 
 /**
