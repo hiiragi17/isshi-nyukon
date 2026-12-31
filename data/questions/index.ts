@@ -373,6 +373,26 @@ import { seigenKoui3 } from "./kenri/seigen-koui-3";
 import { yousekiRitsu3 } from "./horei/youseki-ritsu-3";
 import { nijuuJouto4 } from "./kenri/nijuu-jouto-4";
 import { houteiSouzokubun3 } from "./kenri/houtei-souzokubun-3";
+import { daisanshaKeiyaku4 } from "./kenri/daisansha-keiyaku-4";
+import { songaiBaishou5 } from "./kenri/songai-baishou-5";
+import { torikeshiTsuinin5 } from "./kenri/torikeshi-tsuinin-5";
+import { tenpu4 } from "./kenri/tenpu-4";
+import { kinsenSaimu4 } from "./kenri/kinsen-saimu-4";
+import { saikenshaDaii4 } from "./kenri/saikensha-daii-4";
+import { tetsuke4 } from "./kenri/tetsuke-4";
+import { senyuuUttae4 } from "./kenri/senyuu-uttae-4";
+import { kikanKeisan4 } from "./kenri/kikan-keisan-4";
+import { keiyakuSeiritsu5 } from "./kenri/keiyaku-seiritsu-5";
+import { teitouken5 } from "./kenri/teitouken-5";
+import { ishiHyouji5 } from "./kenri/ishi-hyouji-5";
+import { mukenDairi5 } from "./kenri/muken-dairi-5";
+import { sagiKyouhaku5 } from "./kenri/sagi-kyouhaku-5";
+import { setsubiSecchiken5 } from "./kenri/setsubi-secchiken-5";
+import { chiekiken5 } from "./kenri/chiekiken-5";
+import { sentakuSaiken4 } from "./kenri/sentaku-saiken-4";
+import { kondou4 } from "./kenri/kondou-4";
+import { zouyo4 } from "./kenri/zouyo-4";
+import { nijuuJouto5 } from "./kenri/nijuu-jouto-5";
 import { menkyoShou4 } from "./gyoho/menkyo-shou-4";
 import { coolingOffHyoushiki4 } from "./gyoho/cooling-off-hyoushiki-4";
 import { gyoushaMeibo6 } from "./gyoho/gyousha-meibo-6";
@@ -1221,6 +1241,26 @@ const RAW_QUESTIONS: Question[] = [
   gyoushaMeibo6,
   coolingOffHyoushiki4,
   menkyoShou4,
+  nijuuJouto5,
+  zouyo4,
+  kondou4,
+  sentakuSaiken4,
+  chiekiken5,
+  setsubiSecchiken5,
+  sagiKyouhaku5,
+  mukenDairi5,
+  ishiHyouji5,
+  teitouken5,
+  keiyakuSeiritsu5,
+  kikanKeisan4,
+  senyuuUttae4,
+  tetsuke4,
+  saikenshaDaii4,
+  kinsenSaimu4,
+  tenpu4,
+  torikeshiTsuinin5,
+  songaiBaishou5,
+  daisanshaKeiyaku4,
 ];
 
 /**
