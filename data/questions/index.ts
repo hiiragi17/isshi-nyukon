@@ -373,6 +373,26 @@ import { seigenKoui3 } from "./kenri/seigen-koui-3";
 import { yousekiRitsu3 } from "./horei/youseki-ritsu-3";
 import { nijuuJouto4 } from "./kenri/nijuu-jouto-4";
 import { houteiSouzokubun3 } from "./kenri/houtei-souzokubun-3";
+import { shinkenRiekiSouhan5 } from "./kenri/shinken-rieki-souhan-5";
+import { kinsenSaimu5 } from "./kenri/kinsen-saimu-5";
+import { sousai5 } from "./kenri/sousai-5";
+import { bensaiTeikyou5 } from "./kenri/bensai-teikyou-5";
+import { kaimodoshi5 } from "./kenri/kaimodoshi-5";
+import { sagaiKoui5 } from "./kenri/sagai-koui-5";
+import { saikenshaDaii5 } from "./kenri/saikensha-daii-5";
+import { tetsuke5 } from "./kenri/tetsuke-5";
+import { saimuHikiuke5 } from "./kenri/saimu-hikiuke-5";
+import { houritsuKoui5 } from "./kenri/houritsu-koui-5";
+import { bensai5 } from "./kenri/bensai-5";
+import { shutokuJikou5 } from "./kenri/shutoku-jikou-5";
+import { hyokenDairi5 } from "./kenri/hyoken-dairi-5";
+import { kikenFutan5 } from "./kenri/kiken-futan-5";
+import { keiyakuFutekigou5 } from "./kenri/keiyaku-futekigou-5";
+import { souzokuKekkaku4 } from "./kenri/souzoku-kekkaku-4";
+import { teikeiYakkan4 } from "./kenri/teikei-yakkan-4";
+import { dairiKoui4 } from "./kenri/dairi-koui-4";
+import { kiyobunTokubetsuJueki4 } from "./kenri/kiyobun-tokubetsu-jueki-4";
+import { shakuchiKyoka4 } from "./kenri/shakuchi-kyoka-4";
 import { kantokuShobun6 } from "./gyoho/kantoku-shobun-6";
 import { gyoushaMeibo7 } from "./gyoho/gyousha-meibo-7";
 import { menkyoTodokede6 } from "./gyoho/menkyo-todokede-6";
@@ -1301,6 +1321,26 @@ const RAW_QUESTIONS: Question[] = [
   menkyoTodokede6,
   gyoushaMeibo7,
   kantokuShobun6,
+  shakuchiKyoka4,
+  kiyobunTokubetsuJueki4,
+  dairiKoui4,
+  teikeiYakkan4,
+  souzokuKekkaku4,
+  keiyakuFutekigou5,
+  kikenFutan5,
+  hyokenDairi5,
+  shutokuJikou5,
+  bensai5,
+  houritsuKoui5,
+  saimuHikiuke5,
+  tetsuke5,
+  saikenshaDaii5,
+  sagaiKoui5,
+  kaimodoshi5,
+  bensaiTeikyou5,
+  sousai5,
+  kinsenSaimu5,
+  shinkenRiekiSouhan5,
 ];
 
 /**
