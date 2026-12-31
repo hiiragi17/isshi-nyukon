@@ -373,6 +373,31 @@ import { seigenKoui3 } from "./kenri/seigen-koui-3";
 import { yousekiRitsu3 } from "./horei/youseki-ritsu-3";
 import { nijuuJouto4 } from "./kenri/nijuu-jouto-4";
 import { houteiSouzokubun3 } from "./kenri/houtei-souzokubun-3";
+import { shinkenRiekiSouhan4 } from "./kenri/shinken-rieki-souhan-4";
+import { tekiyouJogai4 } from "./gyoho/tekiyou-jogai-4";
+import { gyoushaMeibo5 } from "./gyoho/gyousha-meibo-5";
+import { menkyoTodokede4 } from "./gyoho/menkyo-todokede-4";
+import { kaijoKouka4 } from "./kenri/kaijo-kouka-4";
+import { sousai4 } from "./kenri/sousai-4";
+import { isanBunkatsu4 } from "./kenri/isan-bunkatsu-4";
+import { souzokuShounin4 } from "./kenri/souzoku-shounin-4";
+import { fuzaisha4 } from "./kenri/fuzaisha-4";
+import { shakka4 } from "./kenri/shakka-4";
+import { shiyouTaishaku4 } from "./kenri/shiyou-taishaku-4";
+import { shutokuJikou4 } from "./kenri/shutoku-jikou-4";
+import { ukeoiInin4 } from "./kenri/ukeoi-inin-4";
+import { hyokenDairi4 } from "./kenri/hyoken-dairi-4";
+import { saikenJouto4 } from "./kenri/saiken-jouto-4";
+import { fuhouKoui4 } from "./kenri/fuhou-koui-4";
+import { shoumetsuJikou4 } from "./kenri/shoumetsu-jikou-4";
+import { chintaishaku4 } from "./kenri/chintaishaku-4";
+import { saimuFurikou4 } from "./kenri/saimu-furikou-4";
+import { seigenKoui4 } from "./kenri/seigen-koui-4";
+import { neteitouken4 } from "./kenri/neteitouken-4";
+import { kyouyuu4 } from "./kenri/kyouyuu-4";
+import { rentaiSaimu4 } from "./kenri/rentai-saimu-4";
+import { kantokuShobun4 } from "./gyoho/kantoku-shobun-4";
+import { kumiai4 } from "./kenri/kumiai-4";
 import { kinsenSaimu3 } from "./kenri/kinsen-saimu-3";
 import { teikeiYakkan3 } from "./kenri/teikei-yakkan-3";
 import { bensaiTeikyou3 } from "./kenri/bensai-teikyou-3";
@@ -1011,6 +1036,31 @@ const RAW_QUESTIONS: Question[] = [
   bensaiTeikyou3,
   chintaiKoukoku4,
   bensaiJuutou3,
+  neteitouken4,
+  kyouyuu4,
+  rentaiSaimu4,
+  kantokuShobun4,
+  kumiai4,
+  seigenKoui4,
+  saimuFurikou4,
+  chintaishaku4,
+  shoumetsuJikou4,
+  fuhouKoui4,
+  saikenJouto4,
+  hyokenDairi4,
+  ukeoiInin4,
+  shutokuJikou4,
+  shiyouTaishaku4,
+  shakka4,
+  fuzaisha4,
+  souzokuShounin4,
+  isanBunkatsu4,
+  sousai4,
+  kaijoKouka4,
+  menkyoTodokede4,
+  gyoushaMeibo5,
+  tekiyouJogai4,
+  shinkenRiekiSouhan4,
 ];
 
 /**
