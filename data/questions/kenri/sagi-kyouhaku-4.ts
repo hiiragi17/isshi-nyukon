@@ -1,6 +1,6 @@
 import type { Question } from "@/types";
 
-/** q555 詐欺・強迫(取消し後に保護される第三者)(民法96条)。Issue #1196 */
+/** q555 詐欺・強迫(取消し前の第三者の保護)(民法96条)。Issue #1196 */
 export const sagiKyouhaku4: Question = {
   id: "q555",
   topicId: "q2",
@@ -19,7 +19,7 @@ export const sagiKyouhaku4: Question = {
     note: "照合に用いた版の施行日(令和8年4月1日)が試験の法令基準日(2026-04-01)と一致する。",
   },
   category: "権利関係(民法)",
-  topic: "詐欺・強迫(取消し後に保護される第三者)",
+  topic: "詐欺・強迫(取消し前の第三者の保護)",
   law: "民法96条",
   scenario:
     "Aが自分の所有する甲土地をBに売り、Bがこれを事情を知らず過失もないDに転売した場合などに関して、次の記述を判定せよ。",
