@@ -43,8 +43,8 @@ export const shiyouTaishaku5: Question = {
     },
     {
       segments: [
-        "Bが死亡した場合でも、甲建物の使用貸借は終了せず、",
-        "Bの相続人が借主の地位を承継する。",
+        "Bが死亡した場合、",
+        "甲建物の使用貸借は終了せず、Bの相続人が借主の地位を承継する。",
       ],
       correct: false,
       wrongIndex: 1,

@@ -58,8 +58,8 @@ export const saikenJouto5: Question = {
     },
     {
       segments: [
-        "AがBに通知をしないときは、",
-        "CがAに代わって通知をすれば、Bに対抗することができる。",
+        "AがBに通知をせず、Bも承諾していない場合でも、",
+        "CがAの代理人としてではなく自分の名でBに通知をすれば、Bに譲渡を対抗することができる。",
       ],
       correct: false,
       wrongIndex: 1,
@@ -69,7 +69,7 @@ export const saikenJouto5: Question = {
         { text: "通知はいらないから", correct: false },
       ],
       explanation:
-        "誤り。通知は譲渡人Aがしなければなりません(467条1項)。",
+        "誤り。通知は譲渡人Aがする必要があり、Cが自分の名で通知しても対抗できません(467条1項)。",
     },
     {
       segments: [
