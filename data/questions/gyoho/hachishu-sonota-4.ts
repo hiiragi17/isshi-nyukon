@@ -73,7 +73,7 @@ export const hachishuSonota4: Question = {
     },
     {
       segments: [
-        "AがBとの特約で、催告期間を20日とした場合でも、",
+        "割賦販売の契約で、AがBとの特約により催告期間を20日とした場合でも、",
         "Bが宅建業者でないときは、その特約は有効である。",
       ],
       correct: false,
