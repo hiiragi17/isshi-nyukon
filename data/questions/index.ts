@@ -373,6 +373,26 @@ import { seigenKoui3 } from "./kenri/seigen-koui-3";
 import { yousekiRitsu3 } from "./horei/youseki-ritsu-3";
 import { nijuuJouto4 } from "./kenri/nijuu-jouto-4";
 import { houteiSouzokubun3 } from "./kenri/houtei-souzokubun-3";
+import { kantokuShobun6 } from "./gyoho/kantoku-shobun-6";
+import { gyoushaMeibo7 } from "./gyoho/gyousha-meibo-7";
+import { menkyoTodokede6 } from "./gyoho/menkyo-todokede-6";
+import { hoshouKyoukai6 } from "./gyoho/hoshou-kyoukai-6";
+import { eigyouHoshoukin5 } from "./gyoho/eigyou-hoshoukin-5";
+import { hachishuSeigen6 } from "./gyoho/hachishu-seigen-6";
+import { takkenshi6 } from "./gyoho/takkenshi-6";
+import { baikaiKeiyaku6 } from "./gyoho/baikai-keiyaku-6";
+import { sanjunanaJou5 } from "./gyoho/sanjunana-jou-5";
+import { jimushoAnnaijo6 } from "./gyoho/jimusho-annaijo-6";
+import { gyoumuGensoku5 } from "./gyoho/gyoumu-gensoku-5";
+import { menkyoJouken5 } from "./gyoho/menkyo-jouken-5";
+import { shidouKensa5 } from "./gyoho/shidou-kensa-5";
+import { menkyoYohi5 } from "./gyoho/menkyo-yohi-5";
+import { koukokuKisei6 } from "./gyoho/koukoku-kisei-6";
+import { coolingOff5 } from "./gyoho/cooling-off-5";
+import { kyoutakushoSetsumei5 } from "./gyoho/kyoutakusho-setsumei-5";
+import { hachishuSonota5 } from "./gyoho/hachishu-sonota-5";
+import { juugyoushaHyoushiki5 } from "./gyoho/juugyousha-hyoushiki-5";
+import { juugyoushaMeibo4 } from "./gyoho/juugyousha-meibo-4";
 import { daisanshaKeiyaku4 } from "./kenri/daisansha-keiyaku-4";
 import { songaiBaishou5 } from "./kenri/songai-baishou-5";
 import { torikeshiTsuinin5 } from "./kenri/torikeshi-tsuinin-5";
@@ -1261,6 +1281,26 @@ const RAW_QUESTIONS: Question[] = [
   torikeshiTsuinin5,
   songaiBaishou5,
   daisanshaKeiyaku4,
+  juugyoushaMeibo4,
+  juugyoushaHyoushiki5,
+  hachishuSonota5,
+  kyoutakushoSetsumei5,
+  coolingOff5,
+  koukokuKisei6,
+  menkyoYohi5,
+  shidouKensa5,
+  menkyoJouken5,
+  gyoumuGensoku5,
+  jimushoAnnaijo6,
+  sanjunanaJou5,
+  baikaiKeiyaku6,
+  takkenshi6,
+  hachishuSeigen6,
+  eigyouHoshoukin5,
+  hoshouKyoukai6,
+  menkyoTodokede6,
+  gyoushaMeibo7,
+  kantokuShobun6,
 ];
 
 /**

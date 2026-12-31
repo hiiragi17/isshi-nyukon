@@ -81,6 +81,26 @@ function normalize(diff: LawVersionDiff): LawVersionDiff {
  * (または食い違いが解消したなら消す)。理由のない登録はしない。
  */
 const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason: string }> = {
+  "q34/q649": {
+    diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "問題は 2026-12-31 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
+  "q65/q636": {
+    diff: {"driftChecked":{"reading":"unchecked","question":"not_required"}},
+    reason:
+      "問題は 2026-12-31 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
+  "q31/q645": {
+    diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "問題は 2026-12-31 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
+  "q6/q635": {
+    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"327AC1000000176_20260401_507AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2026-04-01"},"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "問題は 2026-12-31 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
   "q34/q605": {
     diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
     reason:
