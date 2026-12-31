@@ -467,6 +467,31 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "q424 の revisionId は宅建業法、読み物は施行規則の版。",
   },
+  "q7/q670": {
+    diff: {"revisionId":{"reading":"325AC0000000201_20260401_507AC0000000068","question":"343AC0000000100_20250604_507AC0000000051"},"verifiedAgainst":{"reading":"2026-04-01","question":"2025-06-04"}},
+    reason:
+      "問題の revisionId と verifiedAgainst は都市計画法の版、読み物は建築基準法の版。",
+  },
+  "q47/q673": {
+    diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "q673 は版の施行日が基準日と一致するので not_required。読み物は当時の記録のまま。",
+  },
+  "q28/q684": {
+    diff: {"revisionId":{"reading":"325AC0000000226_20260605_508AC0000000031","question":"325AC0000000226_20260401_508AC0000000002"},"verifiedAgainst":{"reading":"2026-06-05","question":"2026-04-01"},"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "q684 は基準日版の地方税法に依拠する新規の問題。読み物は当時の記録のまま。",
+  },
+  "q52/q686": {
+    diff: {"revisionId":{"reading":"332AC0000000026_20260625_508AC0000000012","question":"332AC0000000026_20260401_508AC0000000012"},"verifiedAgainst":{"reading":"2026-06-25","question":"2026-04-01"},"driftChecked":{"reading":"analysed","question":"not_required"}},
+    reason:
+      "q686 は基準日版の租税特別措置法に依拠する新規の問題。読み物は当時の記録のまま。",
+  },
+  "q57/q689": {
+    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"337AC0000000134_20250601_504AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2025-06-01"}},
+    reason:
+      "読み物は公正競争規約、q689 は景品表示法の版を記録している。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {

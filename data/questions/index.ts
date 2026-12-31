@@ -373,6 +373,26 @@ import { seigenKoui3 } from "./kenri/seigen-koui-3";
 import { yousekiRitsu3 } from "./horei/youseki-ritsu-3";
 import { nijuuJouto4 } from "./kenri/nijuu-jouto-4";
 import { houteiSouzokubun3 } from "./kenri/houtei-souzokubun-3";
+import { keihinSochi2 } from "./zei/keihin-sochi-2";
+import { kikou4 } from "./zei/kikou-4";
+import { chikaKoji4 } from "./zei/chika-koji-4";
+import { joutoShotoku4 } from "./zei/jouto-shotoku-4";
+import { inshizei4 } from "./zei/inshizei-4";
+import { koteiShisanzei4 } from "./zei/kotei-shisanzei-4";
+import { fudousanShutokuzei4 } from "./zei/fudousan-shutokuzei-4";
+import { jutakuLoanKoujo3 } from "./zei/jutaku-loan-koujo-3";
+import { zoyozei3 } from "./zei/zoyozei-3";
+import { tourokuMenkyozei3 } from "./zei/touroku-menkyozei-3";
+import { shinsaSeikyuu4 } from "./horei/shinsa-seikyuu-4";
+import { toshiSakigai4 } from "./horei/toshi-sakigai-4";
+import { yuukyuuTochi4 } from "./horei/yuukyuu-tochi-4";
+import { kouhakuHou4 } from "./horei/kouhaku-hou-4";
+import { kenchikuKyoutei4 } from "./horei/kenchiku-kyoutei-4";
+import { sonotaHouki4 } from "./horei/sonota-houki-4";
+import { kenchikuKakunin4 } from "./horei/kenchiku-kakunin-4";
+import { yousekiRitsu4 } from "./horei/youseki-ritsu-4";
+import { kenpeiYoseki4 } from "./horei/kenpei-yoseki-4";
+import { youtoChiiki4 } from "./horei/youto-chiiki-4";
 import { shinkenRiekiSouhan5 } from "./kenri/shinken-rieki-souhan-5";
 import { kinsenSaimu5 } from "./kenri/kinsen-saimu-5";
 import { sousai5 } from "./kenri/sousai-5";
@@ -1341,6 +1361,26 @@ const RAW_QUESTIONS: Question[] = [
   sousai5,
   kinsenSaimu5,
   shinkenRiekiSouhan5,
+  youtoChiiki4,
+  kenpeiYoseki4,
+  yousekiRitsu4,
+  kenchikuKakunin4,
+  sonotaHouki4,
+  kenchikuKyoutei4,
+  kouhakuHou4,
+  yuukyuuTochi4,
+  toshiSakigai4,
+  shinsaSeikyuu4,
+  tourokuMenkyozei3,
+  zoyozei3,
+  jutakuLoanKoujo3,
+  fudousanShutokuzei4,
+  koteiShisanzei4,
+  inshizei4,
+  joutoShotoku4,
+  chikaKoji4,
+  kikou4,
+  keihinSochi2,
 ];
 
 /**
