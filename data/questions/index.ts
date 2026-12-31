@@ -373,6 +373,26 @@ import { seigenKoui3 } from "./kenri/seigen-koui-3";
 import { yousekiRitsu3 } from "./horei/youseki-ritsu-3";
 import { nijuuJouto4 } from "./kenri/nijuu-jouto-4";
 import { houteiSouzokubun3 } from "./kenri/houtei-souzokubun-3";
+import { baikaiKeiyaku5 } from "./gyoho/baikai-keiyaku-5";
+import { sanjunanaJou4 } from "./gyoho/sanjunana-jou-4";
+import { bensaiJuutou4 } from "./kenri/bensai-juutou-4";
+import { kaimodoshi4 } from "./kenri/kaimodoshi-4";
+import { shouhiTaishaku4 } from "./kenri/shouhi-taishaku-4";
+import { saimuHikiuke4 } from "./kenri/saimu-hikiuke-4";
+import { chijouken4 } from "./kenri/chijouken-4";
+import { kitaku4 } from "./kenri/kitaku-4";
+import { teitoukenKouryoku4 } from "./kenri/teitouken-kouryoku-4";
+import { sagaiKoui4 } from "./kenri/sagai-koui-4";
+import { joukenKigen5 } from "./kenri/jouken-kigen-5";
+import { hoshou4 } from "./kenri/hoshou-4";
+import { keiyakuFutekigou4 } from "./kenri/keiyaku-futekigou-4";
+import { haiguushaTankiKyojuu4 } from "./kenri/haiguusha-tanki-kyojuu-4";
+import { songaiBaishou4 } from "./kenri/songai-baishou-4";
+import { souzokuTouki4 } from "./kenri/souzoku-touki-4";
+import { bukkenHendo4 } from "./kenri/bukken-hendo-4";
+import { keiyakuSeiritsu4 } from "./kenri/keiyaku-seiritsu-4";
+import { shoyuushaFumeiTochi4 } from "./kenri/shoyuusha-fumei-tochi-4";
+import { chiekiken4 } from "./kenri/chiekiken-4";
 import { shinkenRiekiSouhan4 } from "./kenri/shinken-rieki-souhan-4";
 import { tekiyouJogai4 } from "./gyoho/tekiyou-jogai-4";
 import { gyoushaMeibo5 } from "./gyoho/gyousha-meibo-5";
@@ -1061,6 +1081,26 @@ const RAW_QUESTIONS: Question[] = [
   gyoushaMeibo5,
   tekiyouJogai4,
   shinkenRiekiSouhan4,
+  chiekiken4,
+  shoyuushaFumeiTochi4,
+  keiyakuSeiritsu4,
+  bukkenHendo4,
+  souzokuTouki4,
+  songaiBaishou4,
+  haiguushaTankiKyojuu4,
+  keiyakuFutekigou4,
+  hoshou4,
+  joukenKigen5,
+  sagaiKoui4,
+  teitoukenKouryoku4,
+  kitaku4,
+  chijouken4,
+  saimuHikiuke4,
+  shouhiTaishaku4,
+  kaimodoshi4,
+  bensaiJuutou4,
+  sanjunanaJou4,
+  baikaiKeiyaku5,
 ];
 
 /**
