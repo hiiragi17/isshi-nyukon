@@ -1,6 +1,6 @@
 import type { Question } from "@/types";
 
-/** q616 詐欺・強迫(第三者の詐欺・強迫と追認)(民法96条・120条・121条)。Issue #1196 */
+/** q616 詐欺・強迫(第三者の詐欺・強迫と取消し)(民法96条・120条・121条)。Issue #1196 */
 export const sagiKyouhaku5: Question = {
   id: "q616",
   topicId: "q2",
@@ -19,7 +19,7 @@ export const sagiKyouhaku5: Question = {
     note: "照合に用いた版の施行日(令和8年4月1日)が試験の法令基準日(2026-04-01)と一致する。",
   },
   category: "権利関係(民法)",
-  topic: "詐欺・強迫(第三者の詐欺・強迫と追認)",
+  topic: "詐欺・強迫(第三者の詐欺・強迫と取消し)",
   law: "民法96条・120条・121条",
   scenario:
     "詐欺や強迫による意思表示に関して、次の記述を判定せよ。",
