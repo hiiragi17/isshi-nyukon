@@ -373,6 +373,7 @@ import { seigenKoui3 } from "./kenri/seigen-koui-3";
 import { yousekiRitsu3 } from "./horei/youseki-ritsu-3";
 import { nijuuJouto4 } from "./kenri/nijuu-jouto-4";
 import { houteiSouzokubun3 } from "./kenri/houtei-souzokubun-3";
+import { shakuchi4 } from "./kenri/shakuchi-4";
 import { bensai4 } from "./kenri/bensai-4";
 import { kikenFutan4 } from "./kenri/kiken-futan-4";
 import { bunkatsuFukabun4 } from "./kenri/bunkatsu-fukabun-4";
@@ -1135,6 +1136,7 @@ const RAW_QUESTIONS: Question[] = [
   bunkatsuFukabun4,
   kikenFutan4,
   bensai4,
+  shakuchi4,
 ];
 
 /**
