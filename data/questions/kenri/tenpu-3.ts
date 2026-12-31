@@ -1,6 +1,6 @@
 import type { Question } from "@/types";
 
-/** q481 付合・加工(権利の消滅と帰属)(民法244条・246条・247条)。Issue #1096 */
+/** q481 付合・加工(権利の消滅と帰属)(民法246条・247条)。Issue #1096 */
 export const tenpu3: Question = {
   id: "q481",
   topicId: "q281",
@@ -20,7 +20,7 @@ export const tenpu3: Question = {
   },
   category: "権利関係(民法)",
   topic: "付合・加工(権利の消滅と帰属)",
-  law: "民法244条・246条・247条",
+  law: "民法246条・247条",
   scenario:
     "所有者を異にする物が一体となった場合などについて、次の記述を判定せよ。",
   lesson: [
