@@ -373,6 +373,7 @@ import { seigenKoui3 } from "./kenri/seigen-koui-3";
 import { yousekiRitsu3 } from "./horei/youseki-ritsu-3";
 import { nijuuJouto4 } from "./kenri/nijuu-jouto-4";
 import { houteiSouzokubun3 } from "./kenri/houtei-souzokubun-3";
+import { hanshuuhou5 } from "./gyoho/hanshuuhou-5";
 import { coolingOffHyoushiki5 } from "./gyoho/cooling-off-hyoushiki-5";
 import { shoyuukenRyuuho5 } from "./gyoho/shoyuuken-ryuuho-5";
 import { juugyoushaMeibo5 } from "./gyoho/juugyousha-meibo-5";
@@ -1399,6 +1400,7 @@ const RAW_QUESTIONS: Question[] = [
   juugyoushaMeibo5,
   shoyuukenRyuuho5,
   coolingOffHyoushiki5,
+  hanshuuhou5,
 ];
 
 /**
