@@ -537,6 +537,31 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "読み物は民法、q703 は不動産登記法5条の版を記録している。",
   },
+  "q8/q720": {
+    diff: {"revisionId":{"reading":"343AC0000000100_20250604_507AC0000000051","question":"349AC1000000092_20250601_504AC0000000068"},"verifiedAgainst":{"reading":"2025-06-04","question":"2025-06-01"}},
+    reason:
+      "読み物は都市計画法、q720 は国土利用計画法の版を記録している。",
+  },
+  "q7/q717": {
+    diff: {"revisionId":{"reading":"325AC0000000201_20260401_507AC0000000068","question":"343AC0000000100_20250604_507AC0000000051"},"verifiedAgainst":{"reading":"2026-04-01","question":"2025-06-04"}},
+    reason:
+      "読み物は建築基準法、q717 は都市計画法の版を記録している。",
+  },
+  "q47/q719": {
+    diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "q719 は版の施行日が基準日と一致するので not_required。",
+  },
+  "q28/q729": {
+    diff: {"driftChecked":{"reading":"checked","question":"not_required"},"revisionId":{"reading":"325AC0000000226_20260605_508AC0000000031","question":"325AC0000000226_20260401_508AC0000000002"},"verifiedAgainst":{"reading":"2026-06-05","question":"2026-04-01"}},
+    reason:
+      "読み物は後の版、q729 は基準日の版で照合した。",
+  },
+  "q52/q727": {
+    diff: {"driftChecked":{"reading":"analysed","question":"not_required"},"revisionId":{"reading":"332AC0000000026_20260625_508AC0000000012","question":"332AC0000000026_20260401_508AC0000000012"},"verifiedAgainst":{"reading":"2026-06-25","question":"2026-04-01"}},
+    reason:
+      "読み物は後の版、q727 は基準日の版で照合した。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {
