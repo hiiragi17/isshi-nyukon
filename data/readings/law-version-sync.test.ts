@@ -568,7 +568,7 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
       "読み物は建築基準法、q745 は建築基準法施行令の版を記録している。",
   },
   "q57/q749": {
-    diff: {"examBasisDate":{"question":"2026-04-01"},"revisionId":{"question":"337AC0000000134_20250601_504AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2025-06-01"}},
+    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"337AC0000000134_20250601_504AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2025-06-01"}},
     reason:
       "読み物は以前の照合の記録、q749 は基準日の版の景品表示法で照合した。",
   },
