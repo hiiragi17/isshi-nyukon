@@ -34,7 +34,7 @@ export const shakuchiShakka5: Question = {
       ],
       correct: true,
       reasons: [
-        { text: "通知期間内の通知が終了の対抗要件だから", correct: true },
+        { text: "原則として通知期間内の通知がないと対抗できないから", correct: true },
         { text: "通知なしでも当然に対抗できるから", correct: false },
         { text: "通知は1か月前でよいから", correct: false },
       ],
