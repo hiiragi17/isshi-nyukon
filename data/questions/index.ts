@@ -373,6 +373,26 @@ import { seigenKoui3 } from "./kenri/seigen-koui-3";
 import { yousekiRitsu3 } from "./horei/youseki-ritsu-3";
 import { nijuuJouto4 } from "./kenri/nijuu-jouto-4";
 import { houteiSouzokubun3 } from "./kenri/houtei-souzokubun-3";
+import { keihinSochi3 } from "./zei/keihin-sochi-3";
+import { boukaChiiki2 } from "./horei/bouka-chiiki-2";
+import { moridoKisei6 } from "./horei/morido-kisei-6";
+import { kokudoTodokede7 } from "./horei/kokudo-todokede-7";
+import { hinanShisetsu2 } from "./horei/hinan-shisetsu-2";
+import { joukenKigen6 } from "./kenri/jouken-kigen-6";
+import { kumiai5 } from "./kenri/kumiai-5";
+import { fudousanTouki6 } from "./kenri/fudousan-touki-6";
+import { sentakuSaiken5 } from "./kenri/sentaku-saiken-5";
+import { bunkatsuFukabun5 } from "./kenri/bunkatsu-fukabun-5";
+import { souzokuninFusonzai5 } from "./kenri/souzokunin-fusonzai-5";
+import { haiguushaTankiKyojuu5 } from "./kenri/haiguusha-tanki-kyojuu-5";
+import { senyuuKajitsu5 } from "./kenri/senyuu-kajitsu-5";
+import { fuufuZaisan5 } from "./kenri/fuufu-zaisan-5";
+import { kondou5 } from "./kenri/kondou-5";
+import { fuzaisha5 } from "./kenri/fuzaisha-5";
+import { kanriKanrishaHoushiki5 } from "./gyoho/kanri-kanrisha-houshiki-5";
+import { koukokuKaishi5 } from "./gyoho/koukoku-kaishi-5";
+import { kashiTanpoRikou5 } from "./gyoho/kashi-tanpo-rikou-5";
+import { eigyouHoshoukin6 } from "./gyoho/eigyou-hoshoukin-6";
 import { koteiShisanzei5 } from "./zei/kotei-shisanzei-5";
 import { kikou5 } from "./zei/kikou-5";
 import { joutoShotoku5 } from "./zei/jouto-shotoku-5";
@@ -1461,6 +1481,26 @@ const RAW_QUESTIONS: Question[] = [
   joutoShotoku5,
   kikou5,
   koteiShisanzei5,
+  eigyouHoshoukin6,
+  kashiTanpoRikou5,
+  koukokuKaishi5,
+  kanriKanrishaHoushiki5,
+  fuzaisha5,
+  kondou5,
+  fuufuZaisan5,
+  senyuuKajitsu5,
+  haiguushaTankiKyojuu5,
+  souzokuninFusonzai5,
+  bunkatsuFukabun5,
+  sentakuSaiken5,
+  fudousanTouki6,
+  kumiai5,
+  joukenKigen6,
+  hinanShisetsu2,
+  kokudoTodokede7,
+  moridoKisei6,
+  boukaChiiki2,
+  keihinSochi3,
 ];
 
 /**
