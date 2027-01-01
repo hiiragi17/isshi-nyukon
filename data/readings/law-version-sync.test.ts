@@ -492,6 +492,51 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "読み物は公正競争規約、q689 は景品表示法の版を記録している。",
   },
+  "q5/q690": {
+    diff: {"revisionId":{"reading":undefined,"question":"327AC1000000176_20260401_507AC0000000068"},"verifiedAgainst":{"reading":"2024-07-01","question":"2026-04-01"},"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "読み物は報酬告示、q690 は宅建業法46条・47条の版を記録している。",
+  },
+  "q78/q698": {
+    diff: {"revisionId":{"reading":"332M50004000012_20260401_507M60000802002","question":"327AC1000000176_20260401_507AC0000000068"}},
+    reason:
+      "読み物は施行規則、q698 は宅建業法37条の2の版を記録している。",
+  },
+  "q75/q696": {
+    diff: {"revisionId":{"reading":"327AC1000000176_20260401_507AC0000000068","question":"332M50004000012_20260401_507M60000802002"}},
+    reason:
+      "読み物は宅建業法、q696 は施行規則17条の2の版を記録している。",
+  },
+  "q6/q694": {
+    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"327AC1000000176_20260401_507AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2026-04-01"},"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "読み物は表示規約、q694 は宅建業法の版を記録している。",
+  },
+  "q11/q695": {
+    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"327AC1000000176_20260401_507AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2026-04-01"},"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "読み物は表示規約、q695 は宅建業法の版を記録している。",
+  },
+  "q20/q704": {
+    diff: {"driftChecked":{"reading":"unchecked","question":"checked"}},
+    reason:
+      "読み物は未照合、q704 は基準日を指定して取得した版で照合した。",
+  },
+  "q70/q706": {
+    diff: {"revisionId":{"reading":undefined,"question":"403AC0000000090_20230614_505AC0000000053"},"verifiedAgainst":{"reading":undefined,"question":"2023-06-14"},"driftChecked":{"reading":"unchecked","question":"checked"}},
+    reason:
+      "読み物は未照合、q706 は借地借家法の版を記録している。",
+  },
+  "q71/q707": {
+    diff: {"revisionId":{"reading":undefined,"question":"403AC0000000090_20230614_505AC0000000053"},"verifiedAgainst":{"reading":undefined,"question":"2023-06-14"},"driftChecked":{"reading":"unchecked","question":"checked"}},
+    reason:
+      "読み物は未照合、q707 は借地借家法の版を記録している。",
+  },
+  "q1/q703": {
+    diff: {"revisionId":{"reading":"129AC0000000089_20260401_506AC0000000033","question":"416AC0000000123_20260401_506AC0000000030"}},
+    reason:
+      "読み物は民法、q703 は不動産登記法5条の版を記録している。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {
