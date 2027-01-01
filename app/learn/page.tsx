@@ -15,6 +15,8 @@ import { byCategoryPriority, byTopicPriority } from "@/lib/categories";
 import { INK, CARD, AI_BLUE, MUTED, LINE, SERIF, SANS, RADIUS } from "@/lib/tokens";
 import { page, col, outlineButton } from "@/lib/gameStyles";
 import { Eyebrow } from "@/components/Eyebrow";
+import { searchReadings, searchTerms } from "@/lib/readingSearch";
+import type { Reading } from "@/types";
 
 export default function LearnIndexPage() {
   const router = useRouter();
@@ -26,6 +28,36 @@ export default function LearnIndexPage() {
   // 分野が増えたときにたたむ操作自体は使えるようにしておく
   const [openCats, setOpenCats] = useState<Set<string>>(
     () => new Set(categories),
+  );
+
+  const [query, setQuery] = useState("");
+  const searching = searchTerms(query).length > 0;
+  const hits = searchReadings(readings, query);
+
+  const readingCard = (r: Reading, note: string, snippet?: string) => (
+    <button
+      key={r.topicId}
+      onClick={() => router.push(`/learn/${r.topicId}`)}
+      style={{
+        textAlign: "left",
+        width: "100%",
+        background: CARD,
+        border: `1px solid ${LINE}`,
+        borderRadius: RADIUS,
+        padding: "12px 16px",
+        cursor: "pointer",
+      }}
+    >
+      <div style={{ fontFamily: SERIF, fontSize: 14.5, fontWeight: 700, color: INK }}>
+        {r.title}
+      </div>
+      <div style={{ fontSize: 11.5, color: MUTED, marginTop: 2 }}>{note}</div>
+      {snippet && (
+        <div style={{ fontSize: 12, color: INK, marginTop: 6, lineHeight: 1.7 }}>
+          {snippet}
+        </div>
+      )}
+    </button>
   );
 
   const toggleCatOpen = (cat: string) => {
@@ -70,10 +102,45 @@ export default function LearnIndexPage() {
           </p>
         </div>
 
+        {readings.length > 0 && (
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="語句や条番号で探す(例: 手付金、35条)"
+            aria-label="参考書を検索"
+            style={{
+              width: "100%",
+              boxSizing: "border-box",
+              minHeight: 44,
+              padding: "8px 16px",
+              marginBottom: 16,
+              background: CARD,
+              color: INK,
+              border: `1px solid ${LINE}`,
+              borderRadius: RADIUS,
+              fontFamily: SANS,
+              // 16px未満だと iOS が入力時に画面を拡大する
+              fontSize: 16,
+            }}
+          />
+        )}
+
         {readings.length === 0 ? (
           <p style={{ color: MUTED, fontSize: 13, textAlign: "center" }}>
             まだ読み物がありません。
           </p>
+        ) : searching ? (
+          <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+            <p role="status" style={{ color: MUTED, fontSize: 12, margin: 0 }}>
+              {hits.length === 0
+                ? "見つかりませんでした。別の語で探してください。"
+                : `${hits.length}件の読み物が見つかりました。`}
+            </p>
+            {hits.map((h) =>
+              readingCard(h.reading, `${h.reading.category} ・ ${h.reading.law}`, h.snippet),
+            )}
+          </div>
         ) : (
           <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
             {categories.map((cat, catIdx) => {
@@ -146,41 +213,7 @@ export default function LearnIndexPage() {
                         marginTop: 8,
                       }}
                     >
-                      {catReadings.map((r) => (
-                        <button
-                          key={r.topicId}
-                          onClick={() => router.push(`/learn/${r.topicId}`)}
-                          style={{
-                            textAlign: "left",
-                            width: "100%",
-                            background: CARD,
-                            border: `1px solid ${LINE}`,
-                            borderRadius: RADIUS,
-                            padding: "12px 16px",
-                            cursor: "pointer",
-                          }}
-                        >
-                          <div
-                            style={{
-                              fontFamily: SERIF,
-                              fontSize: 14.5,
-                              fontWeight: 700,
-                              color: INK,
-                            }}
-                          >
-                            {r.title}
-                          </div>
-                          <div
-                            style={{
-                              fontSize: 11.5,
-                              color: MUTED,
-                              marginTop: 2,
-                            }}
-                          >
-                            {r.law}
-                          </div>
-                        </button>
-                      ))}
+                      {catReadings.map((r) => readingCard(r, r.law))}
                     </div>
                   )}
                 </div>
