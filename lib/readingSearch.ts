@@ -37,8 +37,16 @@ function bodyTexts(r: Reading): string[] {
       s.heading,
       s.subtitle ?? "",
       ...s.body,
-      ...(s.quote?.lines.flatMap((l) => [l.text, ...tableTexts(l.tableAfter)]) ?? []),
+      ...(s.quote?.lines.flatMap((l) => [
+        // 見出し(「品確法94条2項」など)と本文は、続けて1つの文字列にする
+        `${l.label ?? ""} ${l.text}`.trim(),
+        ...tableTexts(l.tableAfter),
+      ]) ?? []),
+      s.quote?.cite ?? "",
       ...tableTexts(s.table),
+      ...(s.diagram?.nodes.flatMap((n) => [n.label, n.sub]) ?? []),
+      ...(s.diagram?.edges.map((e) => e.label) ?? []),
+      ...(s.flow?.nodes.map((n) => n.text) ?? []),
     ]),
   ];
 }

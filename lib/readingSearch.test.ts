@@ -46,4 +46,16 @@ describe("searchReadings", () => {
     };
     expect(searchReadings([r], "三千平方メートル")).toHaveLength(1);
   });
+  it("引用の見出し・出典・図・フロー図の文字も探す", () => {
+    const r = reading("e", "担保責任", "品確法", "本文。");
+    r.sections[0].quote = { cite: "品確法94条", lines: [{ label: "94条2項", text: "前項の規定。" }] };
+    r.sections[0].diagram = {
+      nodes: [{ id: "a", x: 0, y: 0, label: "売主", sub: "業者" }],
+      edges: [{ from: "a", to: "a", label: "引渡し" }],
+    };
+    r.sections[0].flow = { start: "x", nodes: [{ id: "x", kind: "terminal", text: "免責", positive: true }] };
+    for (const q of ["94条2項", "品確法94条", "業者", "引渡し", "免責"]) {
+      expect(searchReadings([r], q), q).toHaveLength(1);
+    }
+  });
 });
