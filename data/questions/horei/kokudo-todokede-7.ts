@@ -57,13 +57,13 @@ export const kokudoTodokede7: Question = {
     },
     {
       segments: [
-        "都市計画区域外の9,000㎡の土地を売買する契約は、",
+        "一団の土地の一部ではない、都市計画区域外の9,000㎡の土地を売買する契約は、",
         "事後届出が必要である。",
       ],
       correct: false,
       wrongIndex: 1,
       reasons: [
-        { text: "都市計画区域外は10,000㎡未満なら届出不要だから", correct: true },
+        { text: "都市計画区域外の10,000㎡未満で、一団の土地でもないから", correct: true },
         { text: "5,000㎡以上なら必要だから", correct: false },
         { text: "面積にかかわらず必要だから", correct: false },
       ],
