@@ -373,6 +373,26 @@ import { seigenKoui3 } from "./kenri/seigen-koui-3";
 import { yousekiRitsu3 } from "./horei/youseki-ritsu-3";
 import { nijuuJouto4 } from "./kenri/nijuu-jouto-4";
 import { houteiSouzokubun3 } from "./kenri/houtei-souzokubun-3";
+import { tourokuMenkyozei6 } from "./zei/touroku-menkyozei-6";
+import { sonotaHouki6 } from "./horei/sonota-houki-6";
+import { shinsaSeikyuu6 } from "./horei/shinsa-seikyuu-6";
+import { kouhakuHou6 } from "./horei/kouhaku-hou-6";
+import { kenchikuKyoutei6 } from "./horei/kenchiku-kyoutei-6";
+import { shakuchiKyoka5 } from "./kenri/shakuchi-kyoka-5";
+import { daisanshaKeiyaku5 } from "./kenri/daisansha-keiyaku-5";
+import { tenpu5 } from "./kenri/tenpu-5";
+import { senyuuUttae5 } from "./kenri/senyuu-uttae-5";
+import { kikanKeisan5 } from "./kenri/kikan-keisan-5";
+import { benzaiDaii5 } from "./kenri/benzai-daii-5";
+import { bensaiJuutou5 } from "./kenri/bensai-juutou-5";
+import { shouhiTaishaku5 } from "./kenri/shouhi-taishaku-5";
+import { chijouken5 } from "./kenri/chijouken-5";
+import { kitaku5 } from "./kenri/kitaku-5";
+import { teitoukenKouryoku5 } from "./kenri/teitouken-kouryoku-5";
+import { hachishuSonota6 } from "./gyoho/hachishu-sonota-6";
+import { juugyoushaHyoushiki6 } from "./gyoho/juugyousha-hyoushiki-6";
+import { menkyo6 } from "./gyoho/menkyo-6";
+import { gyomuKinshi5 } from "./gyoho/gyomu-kinshi-5";
 import { keihinSochi3 } from "./zei/keihin-sochi-3";
 import { boukaChiiki2 } from "./horei/bouka-chiiki-2";
 import { moridoKisei6 } from "./horei/morido-kisei-6";
@@ -1501,6 +1521,26 @@ const RAW_QUESTIONS: Question[] = [
   moridoKisei6,
   boukaChiiki2,
   keihinSochi3,
+  gyomuKinshi5,
+  menkyo6,
+  juugyoushaHyoushiki6,
+  hachishuSonota6,
+  teitoukenKouryoku5,
+  kitaku5,
+  chijouken5,
+  shouhiTaishaku5,
+  bensaiJuutou5,
+  benzaiDaii5,
+  kikanKeisan5,
+  senyuuUttae5,
+  tenpu5,
+  daisanshaKeiyaku5,
+  shakuchiKyoka5,
+  kenchikuKyoutei6,
+  kouhakuHou6,
+  shinsaSeikyuu6,
+  sonotaHouki6,
+  tourokuMenkyozei6,
 ];
 
 /**
