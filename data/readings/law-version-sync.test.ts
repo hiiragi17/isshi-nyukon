@@ -562,6 +562,21 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "読み物は後の版、q727 は基準日の版で照合した。",
   },
+  "q69/q745": {
+    diff: {"revisionId":{"reading":"325AC0000000201_20260401_507AC0000000068","question":"325CO0000000338_20251201_507CO0000000377"},"verifiedAgainst":{"reading":"2026-04-01","question":"2025-12-01"},"driftChecked":{"reading":"unchecked","question":"checked"}},
+    reason:
+      "読み物は建築基準法、q745 は建築基準法施行令の版を記録している。",
+  },
+  "q57/q749": {
+    diff: {"examBasisDate":{"question":"2026-04-01"},"revisionId":{"question":"337AC0000000134_20250601_504AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2025-06-01"}},
+    reason:
+      "読み物は以前の照合の記録、q749 は基準日の版の景品表示法で照合した。",
+  },
+  "q31/q730": {
+    diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "q730 は版の施行日が基準日と一致するため not_required。",
+  },
 };
 
 describe("読み物と同じ論点の問題の lawVersion(#426)", () => {
