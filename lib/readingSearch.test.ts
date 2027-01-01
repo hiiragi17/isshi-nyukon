@@ -36,4 +36,14 @@ describe("searchReadings", () => {
   it("本文で当たった箇所を抜き出す", () => {
     expect(searchReadings(list, "未完成")[0].snippet).toContain("未完成物件");
   });
+  it("条文の引用に付いた表の中も探す", () => {
+    const r = reading("d", "開発許可", "都市計画法29条", "本文。");
+    r.sections[0].quote = {
+      cite: "施行令19条",
+      lines: [
+        { text: "次の表のとおり。", tableAfter: { headers: ["区域"], rows: [["三千平方メートル"]] } },
+      ],
+    };
+    expect(searchReadings([r], "三千平方メートル")).toHaveLength(1);
+  });
 });

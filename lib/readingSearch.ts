@@ -2,7 +2,7 @@
  * 参考書モードの読み物を、語句で探す。
  * 空白で区切った語をすべて含む読み物を返す(AND)。全角・半角と大小文字は区別しない。
  */
-import type { Reading } from "@/types";
+import type { Reading, ReadingTable } from "@/types";
 
 export type ReadingHit = {
   reading: Reading;
@@ -27,6 +27,9 @@ function find(text: string, term: string): number {
   return -1;
 }
 
+const tableTexts = (t?: ReadingTable) =>
+  t ? [...t.headers, ...t.rows.flat(), t.caption ?? ""] : [];
+
 function bodyTexts(r: Reading): string[] {
   return [
     ...(r.summary ?? []),
@@ -34,8 +37,8 @@ function bodyTexts(r: Reading): string[] {
       s.heading,
       s.subtitle ?? "",
       ...s.body,
-      ...(s.quote?.lines.map((l) => l.text) ?? []),
-      ...(s.table ? [...s.table.headers, ...s.table.rows.flat()] : []),
+      ...(s.quote?.lines.flatMap((l) => [l.text, ...tableTexts(l.tableAfter)]) ?? []),
+      ...tableTexts(s.table),
     ]),
   ];
 }
