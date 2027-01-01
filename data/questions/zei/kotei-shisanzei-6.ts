@@ -58,7 +58,7 @@ export const koteiShisanzei6: Question = {
     {
       segments: [
         "同一の者が同一の市町村内に所有する土地の課税標準となるべき額が25万円の場合、",
-        "財政上の特別の必要がなくても、固定資産税が課される。",
+        "財政上その他特別の必要がなくても、固定資産税が課される。",
       ],
       correct: false,
       wrongIndex: 1,
