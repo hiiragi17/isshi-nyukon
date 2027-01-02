@@ -48,12 +48,12 @@ export const shoyuukenRyuuho6: Question = {
       correct: false,
       wrongIndex: 1,
       reasons: [
-        { text: "10分の3を超える支払を受けるまでに登記が必要だから", correct: true },
+        { text: "引渡し(受領額が10分の3以下なら超えるまで)までに登記が必要だから", correct: true },
         { text: "代金の半分を超えると解除が必要だから", correct: false },
         { text: "抵当権を設定する場合は留保が義務だから", correct: false },
       ],
       explanation:
-        "10分の3を超えて支払を受けたら、登記が必要です。根拠: 43条1項",
+        "10分の5を受け取っているので、全額払いを待てず、引渡しまでに登記が必要です。根拠: 43条1項",
     },
     {
       segments: [
