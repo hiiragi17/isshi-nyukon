@@ -64,7 +64,7 @@ export const menkyoTodokede8: Question = {
         { text: "役員が変わるときだけ届け出るから", correct: false },
       ],
       explanation:
-        "政令で定める使用人が変われば、30日以内に届け出ます。根拠: 9条・4条1項2号",
+        "政令で定める使用人が変われば、30日以内に届け出ます。根拠: 9条・4条1項2号・3号",
     },
     {
       segments: [
