@@ -81,6 +81,31 @@ function normalize(diff: LawVersionDiff): LawVersionDiff {
  * (または食い違いが解消したなら消す)。理由のない登録はしない。
  */
 const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason: string }> = {
+  "q12/q771": {
+    diff: {"revisionId":{"reading":"327AC1000000176_20260401_507AC0000000068","question":"332M50004000012_20260401_507M60000802002"}},
+    reason:
+      "読み物は宅建業法(法律)の版、q771 は施行規則の版を記録している。",
+  },
+  "q28/q785": {
+    diff: {"revisionId":{"reading":"325AC0000000226_20260605_508AC0000000031","question":"325AC0000000226_20260401_508AC0000000002"},"verifiedAgainst":{"reading":"2026-06-05","question":"2026-04-01"},"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "問題は 2027-01-01 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
+  "q52/q786": {
+    diff: {"revisionId":{"reading":"332AC0000000026_20260625_508AC0000000012","question":"332AC0000000026_20260401_508AC0000000012"},"verifiedAgainst":{"reading":"2026-06-25","question":"2026-04-01"},"driftChecked":{"reading":"analysed","question":"not_required"}},
+    reason:
+      "問題は 2027-01-01 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
+  "q57/q788": {
+    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"337AC0000000134_20250601_504AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2025-06-01"}},
+    reason:
+      "問題は 2027-01-01 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
+  "q31/q774": {
+    diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "問題は 2027-01-01 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
   "q34/q649": {
     diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
     reason:
