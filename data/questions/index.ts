@@ -373,6 +373,26 @@ import { seigenKoui3 } from "./kenri/seigen-koui-3";
 import { yousekiRitsu3 } from "./horei/youseki-ritsu-3";
 import { nijuuJouto4 } from "./kenri/nijuu-jouto-4";
 import { houteiSouzokubun3 } from "./kenri/houtei-souzokubun-3";
+import { keihinSochi5 } from "./zei/keihin-sochi-5";
+import { zoyozei8 } from "./zei/zoyozei-8";
+import { joutoShotoku7 } from "./zei/jouto-shotoku-7";
+import { koteiShisanzei7 } from "./zei/kotei-shisanzei-7";
+import { fudousanShutokuzei8 } from "./zei/fudousan-shutokuzei-8";
+import { inshizei8 } from "./zei/inshizei-8";
+import { gyoushaMeibo9 } from "./gyoho/gyousha-meibo-9";
+import { menkyoYohi7 } from "./gyoho/menkyo-yohi-7";
+import { gyomuKinshi7 } from "./gyoho/gyomu-kinshi-7";
+import { tekiyouJogai7 } from "./gyoho/tekiyou-jogai-7";
+import { menkyoTodokede8 } from "./gyoho/menkyo-todokede-8";
+import { menkyo8 } from "./gyoho/menkyo-8";
+import { kantokuShobun8 } from "./gyoho/kantoku-shobun-8";
+import { jimushoAnnaijo8 } from "./gyoho/jimusho-annaijo-8";
+import { hoshouKyoukai8 } from "./gyoho/hoshou-kyoukai-8";
+import { eigyouHoshoukin8 } from "./gyoho/eigyou-hoshoukin-8";
+import { sanjunanaJou8 } from "./gyoho/sanjunana-jou-8";
+import { baikaiKeiyaku8 } from "./gyoho/baikai-keiyaku-8";
+import { takkenshi10 } from "./gyoho/takkenshi-10";
+import { juuyouJikou13 } from "./gyoho/juuyou-jikou-13";
 import { jutakuLoanKoujo7 } from "./zei/jutaku-loan-koujo-7";
 import { kikou7 } from "./zei/kikou-7";
 import { tourokuMenkyozei8 } from "./zei/touroku-menkyozei-8";
@@ -1661,6 +1681,26 @@ const RAW_QUESTIONS: Question[] = [
   tourokuMenkyozei8,
   kikou7,
   jutakuLoanKoujo7,
+  juuyouJikou13,
+  takkenshi10,
+  baikaiKeiyaku8,
+  sanjunanaJou8,
+  eigyouHoshoukin8,
+  hoshouKyoukai8,
+  jimushoAnnaijo8,
+  kantokuShobun8,
+  menkyo8,
+  menkyoTodokede8,
+  tekiyouJogai7,
+  gyomuKinshi7,
+  menkyoYohi7,
+  gyoushaMeibo9,
+  inshizei8,
+  fudousanShutokuzei8,
+  koteiShisanzei7,
+  joutoShotoku7,
+  zoyozei8,
+  keihinSochi5,
 ];
 
 /**
