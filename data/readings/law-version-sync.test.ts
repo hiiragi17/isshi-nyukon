@@ -116,6 +116,46 @@ const LAW_VERSION_SYNC_EXCEPTIONS: Record<string, { diff: LawVersionDiff; reason
     reason:
       "問題は 2027-01-02 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
   },
+  "q12/q830": {
+    diff: {"revisionId":{"reading":"327AC1000000176_20260401_507AC0000000068","question":"332M50004000012_20260401_507M60000802002"}},
+    reason:
+      "問題は 2027-01-02 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
+  "q34/q837": {
+    diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "問題は 2027-01-02 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
+  "q28/q846": {
+    diff: {"revisionId":{"reading":"325AC0000000226_20260605_508AC0000000031","question":"325AC0000000226_20260401_508AC0000000002"},"verifiedAgainst":{"reading":"2026-06-05","question":"2026-04-01"},"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "問題は 2027-01-02 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
+  "q52/q847": {
+    diff: {"revisionId":{"reading":"332AC0000000026_20260625_508AC0000000012","question":"332AC0000000026_20260401_508AC0000000012"},"verifiedAgainst":{"reading":"2026-06-25","question":"2026-04-01"},"driftChecked":{"reading":"analysed","question":"not_required"}},
+    reason:
+      "問題は 2027-01-02 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
+  "q77/q848": {
+    diff: {"revisionId":{"reading":"325AC0000000073_20260401_506AC0000000008","question":"332AC0000000026_20260401_508AC0000000012"}},
+    reason:
+      "問題は 2027-01-02 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
+  "q57/q849": {
+    diff: {"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"337AC0000000134_20250601_504AC0000000068"},"verifiedAgainst":{"reading":"2024-10-01","question":"2025-06-01"}},
+    reason:
+      "問題は 2027-01-02 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
+  "q65/q842": {
+    diff: {"driftChecked":{"reading":"unchecked","question":"not_required"}},
+    reason:
+      "問題は 2027-01-02 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
+  "q31/q834": {
+    diff: {"driftChecked":{"reading":"checked","question":"not_required"}},
+    reason:
+      "問題は 2027-01-02 に asof=2026-04-01(法令基準日)の版で照合した。読み物は当時の記録のまま。",
+  },
   "q56/q825": {
     diff: {"driftChecked":{"reading":"unchecked","question":"checked"},"examBasisDate":{"reading":undefined,"question":"2026-04-01"},"revisionId":{"reading":undefined,"question":"325CO0000000338_20251201_507CO0000000377"},"verifiedAgainst":{"reading":undefined,"question":"2025-12-01"}},
     reason:
