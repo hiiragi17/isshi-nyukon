@@ -4,7 +4,7 @@ import type { Question } from "@/types";
 export const coolingOff6: Question = {
   id: "q777",
   topicId: "q4",
-  addedAt: "2027-01-01",
+  addedAt: "2027-01-02",
   verified: true,
   source: {
     level: "primary",

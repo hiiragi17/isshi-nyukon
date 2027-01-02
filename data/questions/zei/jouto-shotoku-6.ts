@@ -4,7 +4,7 @@ import type { Question } from "@/types";
 export const joutoShotoku6: Question = {
   id: "q786",
   topicId: "q52",
-  addedAt: "2027-01-01",
+  addedAt: "2027-01-02",
   verified: true,
   source: {
     level: "primary",
