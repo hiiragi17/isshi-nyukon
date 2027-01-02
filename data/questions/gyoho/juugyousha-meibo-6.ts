@@ -51,7 +51,7 @@ export const juugyoushaMeibo6: Question = {
         { text: "免許権者の承認が必要だから", correct: false },
       ],
       explanation:
-        "必要なときに紙や画面で表示できれば、電子データで代えられます。根拠: 規則17条の2第3項",
+        "必要なときに事務所で紙に明確に表示できれば、電子データで代えられます。根拠: 規則17条の2第3項",
     },
     {
       segments: [
