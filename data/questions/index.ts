@@ -373,6 +373,26 @@ import { seigenKoui3 } from "./kenri/seigen-koui-3";
 import { yousekiRitsu3 } from "./horei/youseki-ritsu-3";
 import { nijuuJouto4 } from "./kenri/nijuu-jouto-4";
 import { houteiSouzokubun3 } from "./kenri/houtei-souzokubun-3";
+import { jutakuLoanKoujo7 } from "./zei/jutaku-loan-koujo-7";
+import { kikou7 } from "./zei/kikou-7";
+import { tourokuMenkyozei8 } from "./zei/touroku-menkyozei-8";
+import { chikaKoji7 } from "./zei/chika-koji-7";
+import { mokuzou3 } from "./zei/mokuzou-3";
+import { jutakuLoanKoujo6 } from "./zei/jutaku-loan-koujo-6";
+import { hachishuSeigen8 } from "./gyoho/hachishu-seigen-8";
+import { shoyuukenRyuuho7 } from "./gyoho/shoyuuken-ryuuho-7";
+import { koukokuKaishi6 } from "./gyoho/koukoku-kaishi-6";
+import { coolingOff7 } from "./gyoho/cooling-off-7";
+import { kashiTanpoRikou7 } from "./gyoho/kashi-tanpo-rikou-7";
+import { menkyoShou6 } from "./gyoho/menkyo-shou-6";
+import { gyoumuGensoku6 } from "./gyoho/gyoumu-gensoku-6";
+import { menkyoJouken6 } from "./gyoho/menkyo-jouken-6";
+import { chintaiKoukoku7 } from "./gyoho/chintai-koukoku-7";
+import { hanshuuhou6 } from "./gyoho/hanshuuhou-6";
+import { kanriKanrishaHoushiki6 } from "./gyoho/kanri-kanrisha-houshiki-6";
+import { coolingOffHyoushiki6 } from "./gyoho/cooling-off-hyoushiki-6";
+import { juugyoushaMeibo6 } from "./gyoho/juugyousha-meibo-6";
+import { kyoutakushoSetsumei6 } from "./gyoho/kyoutakusho-setsumei-6";
 import { inshizei7 } from "./zei/inshizei-7";
 import { zoyozei7 } from "./zei/zoyozei-7";
 import { zoyozei6 } from "./zei/zoyozei-6";
@@ -1621,6 +1641,26 @@ const RAW_QUESTIONS: Question[] = [
   zoyozei6,
   zoyozei7,
   inshizei7,
+  kyoutakushoSetsumei6,
+  juugyoushaMeibo6,
+  coolingOffHyoushiki6,
+  kanriKanrishaHoushiki6,
+  hanshuuhou6,
+  chintaiKoukoku7,
+  menkyoJouken6,
+  gyoumuGensoku6,
+  menkyoShou6,
+  kashiTanpoRikou7,
+  coolingOff7,
+  koukokuKaishi6,
+  shoyuukenRyuuho7,
+  hachishuSeigen8,
+  jutakuLoanKoujo6,
+  mokuzou3,
+  chikaKoji7,
+  tourokuMenkyozei8,
+  kikou7,
+  jutakuLoanKoujo7,
 ];
 
 /**
